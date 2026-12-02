@@ -114,5 +114,5 @@ fetch(REMOTE+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(functio
 setInterval(function(){if(document.hidden)return;fetch(REMOTE+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(o){if(o.updatedAt&&o.updatedAt>(D.updatedAt||'')&&adopt(o)){try{localStorage.setItem('barca-remote',JSON.stringify(o))}catch(x){}var y=window.scrollY;render();window.scrollTo(0,y)}}).catch(function(){})},300000);
 
 setTimeout(function(){document.getElementById('splash').classList.add('hide')},/nosplash/.test(location.search)?0:900);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+if('serviceWorker' in navigator){var hadC=!!navigator.serviceWorker.controller,rl=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(hadC&&!rl){rl=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update&&r.update()}).catch(function(){})}
 })();
