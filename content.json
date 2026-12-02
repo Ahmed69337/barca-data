@@ -1,5 +1,5 @@
 {
- "CHECKED": "اتحدّث الأربعاء 2 ديسمبر 2026 الساعة 7:38 م بتوقيت القاهرة",
+ "CHECKED": "اتحدّث الأربعاء 2 ديسمبر 2026 الساعة 7:41 م بتوقيت القاهرة",
  "sources": {
   "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
   "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
@@ -17,6 +17,16 @@
   "انتقالات (إشاعة)"
  ],
  "news": [
+  {
+   "id": 72,
+   "category": "انتقالات (إشاعة)",
+   "title": "إشاعة: برشلونة ممكن ياخد مدافع من البوندسليجا بـ60 مليون يورو",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Yahoo Sports بتنقل إن برشلونة يقدر يضم مدافع من البوندسليجا بـ60 مليون يورو، لكن إدارة النادي مش مقتنعة بالصفقة لحد دلوقتي. ده تقرير وإشاعة مش خبر رسمي.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/barcelona-sign-bundesliga-defender-60-173200599.html",
+   "photo": "flick"
+  },
   {
    "id": 69,
    "category": "الفريق",
@@ -1157,7 +1167,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Ga%C3%BAcho_2016.jpg"
   }
  },
- "updatedAt": "2026-12-02T17:37:46.371Z",
+ "updatedAt": "2026-12-02T17:41:02.433Z",
  "stories": [
   {
    "id": 1,
