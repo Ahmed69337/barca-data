@@ -1,5 +1,5 @@
 {
- "CHECKED": "اتحدّث الأربعاء 2 ديسمبر 2026 الساعة 7:41 م بتوقيت القاهرة",
+ "CHECKED": "الأربعاء  2 ديسمبر 2026 في 8:53 م بتوقيت مكة",
  "sources": {
   "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
   "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
@@ -25,7 +25,7 @@
    "summary": "Yahoo Sports بتنقل إن برشلونة يقدر يضم مدافع من البوندسليجا بـ60 مليون يورو، لكن إدارة النادي مش مقتنعة بالصفقة لحد دلوقتي. ده تقرير وإشاعة مش خبر رسمي.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-sign-bundesliga-defender-60-173200599.html",
-   "photo": "flick"
+   "photo": "pedri"
   },
   {
    "id": 69,
@@ -35,7 +35,7 @@
    "summary": "موندو ديبورتيفو بتقول إن فليك هيستعيد أليخاندرو بالدي لماتش الليلة قدام أتلتيكو مدريد، وده بيدّي الدفاع نفَس بعد الغيابات الأخيرة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258331/novedad-recibir-atletico.html",
-   "photo": "flick"
+   "photo": "simeone"
   },
   {
    "id": 70,
@@ -45,7 +45,7 @@
    "summary": "موقع Managing Barça بينقل إن مفاوضات ضم مدافع برازيلي بقيمة 15 مليون يورو قربت تخلص. ده تقرير مش تأكيد رسمي من النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/e15m-brazilian-defender-closing-in-on-barcelona-move/",
-   "photo": "flick"
+   "photo": "ericgarcia"
   },
   {
    "id": 71,
@@ -55,7 +55,7 @@
    "summary": "إنريكي سيريسو قبل ماتش الليلة قال إن الكلام عن مستقبل ألفاريز وبرشلونة خلاص بقى من الماضي وإن الوقت جه نكمّل.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/atletico-madrid-president-insists-julian-171200247.html",
-   "photo": "flick"
+   "photo": "alvarez"
   },
   {
    "id": 13,
@@ -65,7 +65,7 @@
    "summary": "حسب Yahoo Sports، رئيس برشلونة لابورتا قال لريال مدريد يسيب برشلونة في حاله، وعلق على واقعة ضربة جزاء بيلينغهام قبل مباراة أتلتيكو.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/laporta-tells-real-madrid-leave-145900621.html",
-   "photo": "flick"
+   "photo": "bellingham"
   },
   {
    "id": 14,
@@ -75,7 +75,7 @@
    "summary": "Mundo Deportivo نقلت رد لابورتا على ريال مدريد، وإنه طلب إن كل طرف يهتم بشؤونه ويسيبهم في حالهم.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258358/laporta-responde-madrid-palo-aguante-vela-dejen-paz.html",
-   "photo": "flick"
+   "photo": "laporta"
   },
   {
    "id": 15,
@@ -85,7 +85,7 @@
    "summary": "Yahoo Sports بتقول إن غيابات الدفاع بتخلي فليك مضطر يعتمد على جيرارد مارتين، اللي كان واثق في تطوره وقت الصيف.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-defensive-injuries-leave-hansi-132000264.html",
-   "photo": "pedri"
+   "photo": "flick"
   },
   {
    "id": 16,
@@ -105,7 +105,7 @@
    "summary": "Yahoo Sports نقلت كلام مدافع سابق في برشلونة بيمدح أسلوب فليك، وبينبّه لمخاطر أسلوب اللعب في دوري الأبطال.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/former-barcelona-defender-praises-flick-130000820.html",
-   "photo": "flick"
+   "photo": "olmo"
   },
   {
    "id": 18,
@@ -115,7 +115,7 @@
    "summary": "The Athletic بتحلل مباراة الليلة. أتلتيكو خسر 2-1 قدام برشلونة الشهر اللي فات، لكن في أسباب تخلي الفريق حذر قبل الإعادة على كامب نو.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
-   "photo": "pedri"
+   "photo": "simeone"
   },
   {
    "id": 19,
@@ -125,7 +125,7 @@
    "summary": "بعد خسارة ريال قدام ألافيس، بقى متأخر 6 نقاط عن برشلونة في الليجا. المقال بيحلل مشاكل الفريق تحت قيادة مورينيو.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7828356/2026/12/02/real-madrid-la-liga-mourinho-real-sociedad-alaves/",
-   "photo": "flick"
+   "photo": "nico"
   },
   {
    "id": 20,
@@ -135,7 +135,7 @@
    "summary": "Managing Barça بتقول إن نيمار كسر صمته وحكى وجهة نظره في النزاع القانوني مع إدارة النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/neymar-opens-up-on-legal-battle-with-barcelona-board/",
-   "photo": "terstegen"
+   "photo": "neymar"
   },
   {
    "id": 21,
@@ -145,7 +145,7 @@
    "summary": "RT عربي نقلت تصريحات نيمار عن انتقاله للهلال السعودي صيف 2023، وإنه حاول يرجع لبرشلونة.",
    "source": "RT عربي",
    "href": "https://rtarabic.com/sport/1859471-%D8%A8%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%88%D8%B6%D8%AD%D9%83%D8%A9-%D8%B9%D8%B1%D9%8A%D8%B6%D8%A9-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/",
-   "photo": "terstegen"
+   "photo": "yamal3"
   },
   {
    "id": 22,
@@ -155,7 +155,7 @@
    "summary": "Mundo Deportivo نقلت تصريح نيمار إنه ماكانش عايز يمشي من برشلونة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258085/neymar-nunca-quise-irme-barca.html",
-   "photo": "terstegen"
+   "photo": "campnou"
   },
   {
    "id": 23,
@@ -165,7 +165,7 @@
    "summary": "CNN بالعربية بتقول إن نيمار كشف سبب رحيله عن برشلونة لباريس سان جيرمان سنة 2017، وتكلم عن علاقته بمبابي وانضمامه للهلال.",
    "source": "CNN بالعربية",
    "href": "https://arabic.cnn.com/sport/article/2026/12/01/neymar-mbappe-al-hilal",
-   "photo": "terstegen"
+   "photo": "pedri"
   },
   {
    "id": 24,
@@ -175,7 +175,7 @@
    "summary": "Managing Barça بتنقل كلام نيمار عن مغادرته برشلونة، والفريق كان لسه فيه ثنائي هجومي من أشهر ثنائيات النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/neymar-breaks-silence-on-barcelona-exit/",
-   "photo": "terstegen"
+   "photo": "spainteam"
   },
   {
    "id": 25,
@@ -185,7 +185,7 @@
    "summary": "Managing Barça بتقول إن لاعب وسط من برشلونة توّج بجائزة أفضل لاعب في شهر نوفمبر من رابطة الليجا بعد شهر ممتاز.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/barcelona-midfielder-officially-wins-2026-november-la-liga-award/",
-   "photo": "pedri"
+   "photo": "yamal2"
   },
   {
    "id": 26,
@@ -195,7 +195,7 @@
    "summary": "Mundo Deportivo أعلنت تجديد بيتو مع برشلونة لحد 2029.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258323/oficial-pito-renueva-barca-2029.html",
-   "photo": "pedri"
+   "photo": "rodri"
   },
   {
    "id": 27,
@@ -205,7 +205,7 @@
    "summary": "Mundo Deportivo نقلت إن لجنة الحكام ترى إن حكم ماتش ديبورتيفو وبرشلونة كان لازم يحتسب ضربة جزاء لبرشلونة بسبب لمسة يد لأوباميانغ.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258059/cta-indica-penalti-manos-aubameyang-deportivo-barca.html",
-   "photo": "raphinha"
+   "photo": "cubarsi"
   },
   {
    "id": 28,
@@ -215,7 +215,7 @@
    "summary": "Mundo Deportivo نقلت تبرير أوباميانغ لاحتفاله بعد هدفه في مرمى برشلونة ضد ناديه السابق.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257705/aubameyang-justifica-celebrar-gol-barca.html",
-   "photo": "raphinha"
+   "photo": "gavi"
   },
   {
    "id": 29,
@@ -235,7 +235,7 @@
    "summary": "Mundo Deportivo بتقول إن النادي أعلن رسميًا عن إصابة دي يونغ.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257837/barca-confirma-lesion-jong-gemelo-interno.html",
-   "photo": "dejong"
+   "photo": "yamal3"
   },
   {
    "id": 31,
@@ -245,7 +245,7 @@
    "summary": "عنوان Mundo Deportivo: دي يونغ غايب حتى 2027. التفاصيل في المقال.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html",
-   "photo": "dejong"
+   "photo": "yamal"
   },
   {
    "id": 32,
@@ -255,7 +255,7 @@
    "summary": "Mundo Deportivo بتقول إن غياب بيرنال اتأكد، وإنه لسه ما رجعش يتدرب.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257777/bernal-no-entrena-recibir-atletico.html",
-   "photo": "pedri"
+   "photo": "kounde"
   },
   {
    "id": 33,
@@ -265,7 +265,7 @@
    "summary": "Mundo Deportivo نقلت إن فليك شايف رودري ممكن يبدأ، وتكلم عن حالة المصابين في الفريق.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257896/flick-ve-rodri-titular-analiza-enfermeria-cule.html",
-   "photo": "flick"
+   "photo": "rodri"
   },
   {
    "id": 34,
@@ -275,7 +275,7 @@
    "summary": "Mundo Deportivo نقلت كلام فليك عن احترامه لشغل مدرب أتلتيكو قبل ماتش الليلة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257889/flick-respeto-trabajo-haciendo-simeone.html",
-   "photo": "flick"
+   "photo": "simeone"
   },
   {
    "id": 35,
@@ -285,7 +285,7 @@
    "summary": "Mundo Deportivo نقلت إن فليك اعتبر قضية ألفاريز ماضي، وركز في كلامه على رافينيا ووصفه بإنه مذهل.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257874/flick-califica-caso-julian-pasado-centra-raphinha-increible.html",
-   "photo": "flick"
+   "photo": "raphinha"
   },
   {
    "id": 36,
@@ -295,7 +295,7 @@
    "summary": "عنوان Mundo Deportivo: التشكيل المتوقع. التشكيلة الرسمية بتظهر قبل الماتش.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257902/flick-probo-once-cambio-recibir-atletico.html",
-   "photo": "pedri"
+   "photo": "alvarez"
   },
   {
    "id": 37,
@@ -305,7 +305,7 @@
    "summary": "Mundo Deportivo نشرت قراءة المحلل لوبو كاراسكو للمباراة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004257996/claves-barca-atletico-lobo-carrasco.html",
-   "photo": "pedri"
+   "photo": "campnou"
   },
   {
    "id": 38,
@@ -315,7 +315,7 @@
    "summary": "Mundo Deportivo بتقول إن برشلونة بيدخل الماتش عشان يوسع الفارق، وإن وجود ألفاريز في الكامب نو ليه حساسية خاصة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258114/barca-dar-golpe-liga-atletico-morbo-julian-alvarez.html",
-   "photo": "raphinha"
+   "photo": "fermin"
   },
   {
    "id": 39,
@@ -325,7 +325,7 @@
    "summary": "Mundo Deportivo ذكرت إن الحكم اتحدد لماتش الأربعاء، والموضوع فيه حساسية بين الناديين.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257898/hay-colegiado-barca-atletico-madrid-miercoles.html",
-   "photo": "flick"
+   "photo": "simeone"
   },
   {
    "id": 40,
@@ -365,7 +365,7 @@
    "summary": "Mundo Deportivo نقلت تصريح يامال إن الفريق هيقاتل على لقب دوري الأبطال.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257414/lamine-yamal.html",
-   "photo": "yamal"
+   "photo": "yamal2"
   },
   {
    "id": 44,
@@ -375,7 +375,7 @@
    "summary": "RT عربي بتقول إن يامال تكلم عن الهدف اللي هيقاتل عشانه بعد ما فاز بجايزتين.",
    "source": "RT عربي",
    "href": "https://rtarabic.com/sport/1859393-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%AA%D9%8A%D9%86-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%B0%D9%8A-%D8%B3%D9%8A%D9%82%D8%A7%D8%AA%D9%84-%D9%85%D9%86-%D8%A3%D8%AC%D9%84%D9%87/",
-   "photo": "yamal"
+   "photo": "yamal3"
   },
   {
    "id": 45,
@@ -395,7 +395,7 @@
    "summary": "عنوان Mundo Deportivo عن أرقام رافينيا هذا الموسم. المقال فيه المقارنة بالتفصيل.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257306/raphinha-messi-cristiano-toda-europa.html",
-   "photo": "raphinha"
+   "photo": "raphinha2"
   },
   {
    "id": 47,
@@ -405,7 +405,7 @@
    "summary": "Mundo Deportivo بتنقل اهتمام الإعلام البرازيلي برافينيا وأدائه.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257375/brasil-alucinan-raphinha-barca.html",
-   "photo": "raphinha"
+   "photo": "fermin"
   },
   {
    "id": 48,
@@ -415,7 +415,7 @@
    "summary": "Mundo Deportivo نقلت تصريح رافينيا بعد هاتريك ديبورتيفو.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257074/raphinha-hat-trick-perfecto-le-cogiendo-gusto-goles.html",
-   "photo": "raphinha"
+   "photo": "pedri"
   },
   {
    "id": 49,
@@ -425,7 +425,7 @@
    "summary": "Mundo Deportivo بتقول إن هاتريك ديبورتيفو زوّد فارقه في سباق البيتشيتشي.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257040/raphinha-recupera-gol-distanciarse-pichichi-superar-ronaldinho.html",
-   "photo": "raphinha"
+   "photo": "spainteam"
   },
   {
    "id": 50,
@@ -445,7 +445,7 @@
    "summary": "ملخص أوروبي من The Guardian لجولة نهاية الأسبوع، وفيه فوز برشلونة الكبير على ديبورتيفو.",
    "source": "The Guardian",
    "href": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-   "photo": "raphinha"
+   "photo": "olmo"
   },
   {
    "id": 52,
@@ -455,7 +455,7 @@
    "summary": "Mundo Deportivo بتقول إن داني أولمو رجع أساسي وسجل هدف برأسه.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257208/inteligencia-olmo-volvio-mandar-coruna.html",
-   "photo": "pedri"
+   "photo": "yamal3"
   },
   {
    "id": 53,
@@ -465,7 +465,7 @@
    "summary": "Mundo Deportivo نقلت إن جوان جارسيا تألق في الفوز الكبير على ديبورتيفو واعترف بأخطاء.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257369/joan-garcia-brillo-goleada-azulgrana.html",
-   "photo": "terstegen"
+   "photo": "nico"
   },
   {
    "id": 54,
@@ -475,7 +475,7 @@
    "summary": "عنوان Mundo Deportivo: الفريق ماشي في اتجاه كسر أرقام الأهداف. الأرقام في المقال.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257132/brutal-barca-camino-destrozar-todos-records-goles.html",
-   "photo": "lewandowski"
+   "photo": "cubarsi"
   },
   {
    "id": 55,
@@ -485,7 +485,7 @@
    "summary": "Mundo Deportivo نقلت خبر غرامة اليويفا على برشلونة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257610/multa-uefa-barca.html",
-   "photo": "flick"
+   "photo": "fermin"
   },
   {
    "id": 56,
@@ -495,7 +495,7 @@
    "summary": "Mundo Deportivo بتقول إن منصة الصحافة في ملعب كامب نو هتتسمى \"تريبونا بويال\".",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
-   "photo": "pedri"
+   "photo": "campnou"
   },
   {
    "id": 57,
@@ -505,7 +505,7 @@
    "summary": "Mundo Deportivo بتقول إن موعد ماتش برشلونة وريال سوسيداد اتحدد.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
-   "photo": "flick"
+   "photo": "raphinha2"
   },
   {
    "id": 58,
@@ -515,7 +515,7 @@
    "summary": "The Athletic بتقول إن الناديين في مفاوضات على جولة تحضيرية في أمريكا الشمالية سنة 2027.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7827641/2026/12/01/real-madrid-barcelona-pre-season-2027-north-america/",
-   "photo": "flick"
+   "photo": "yamal2"
   },
   {
    "id": 59,
@@ -525,7 +525,7 @@
    "summary": "The Athletic بتقول إن برشلونة هيدافع عن مصالحه بعد تأكيد بيريز على تصريحاته حول قضية نيجريرا.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7810354/2026/11/25/barcelona-florentino-perez-real-madrid-negreira/",
-   "photo": "flick"
+   "photo": "spainteam"
   },
   {
    "id": 60,
@@ -535,7 +535,7 @@
    "summary": "The Athletic بتحلل موقف جافي ومكانه في الفريق. وفي Mundo Deportivo مقالات عن فرصه ليكون محوري.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7808941/2026/11/25/barcelona-gavi-future-flick-champions-league/",
-   "photo": "pedri"
+   "photo": "gavi"
   },
   {
    "id": 61,
@@ -545,7 +545,7 @@
    "summary": "Football España بتقول إن جوردون سجل هدفين في فوز برشلونة 4-1 على صباح، والفريق لعب بتغييرات من غير لامين.",
    "source": "Football España",
    "href": "https://www.football-espana.net/2026/11/26/gordon-double-leads-rotated-barcelona-to-4-1-win-in-baku-without-lamine-yamal",
-   "photo": "raphinha"
+   "photo": "yamal"
   },
   {
    "id": 62,
@@ -555,7 +555,7 @@
    "summary": "The Guardian بتغطي جولة دوري الأبطال، وفيها فوز برشلونة بقيادة جوردون.",
    "source": "The Guardian",
    "href": "https://www.theguardian.com/football/2026/nov/25/champions-league-barcelona-psg-roma-lille-bayern-munich-villarreal",
-   "photo": "raphinha"
+   "photo": "fermin"
   },
   {
    "id": 63,
@@ -565,7 +565,7 @@
    "summary": "حسب Yahoo Sports، تقرير من SPORT بيقول إن برشلونة بيتابع الظهير ريان أوغوستو (19 سنة) في براغانتينو. تقرير مش مؤكد.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-scout-15-million-rated-142000495.html",
-   "photo": "pedri"
+   "photo": "olmo"
   },
   {
    "id": 64,
@@ -575,7 +575,7 @@
    "summary": "Yahoo Sports نقلت تقرير عن موقع ألماني إن أديمي ممكن يكون هدف لباريس في يناير. مجرد تقرير.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-forward-january-140000037.html",
-   "photo": "lewandowski"
+   "photo": "kounde"
   },
   {
    "id": 65,
@@ -585,7 +585,7 @@
    "summary": "Managing Barça بتنقل تقارير عن اهتمام باريس بمهاجم في برشلونة. مجرد تقارير ومش مؤكدة.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/psg-plot-bold-january-move-for-barcelona-attacker/",
-   "photo": "lewandowski"
+   "photo": "pedri"
   },
   {
    "id": 66,
@@ -595,7 +595,7 @@
    "summary": "Managing Barça بتقول إن مهاجم بورنموث مرتبط بانتقال لبرشلونة. إشاعة.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/e100m-bournemouth-attacker-linked-with-barcelona-move-3/",
-   "photo": "lewandowski"
+   "photo": "spainteam"
   },
   {
    "id": 67,
@@ -605,7 +605,7 @@
    "summary": "المصري اليوم بتنقل تقارير إن ليفربول بيزاحم برشلونة على صفقة مدافع إنتر. إشاعة.",
    "source": "المصري اليوم",
    "href": "https://www.almasryalyoum.com/news/details/4426260",
-   "photo": "terstegen"
+   "photo": "yamal3"
   },
   {
    "id": 68,
@@ -615,7 +615,7 @@
    "summary": "FourFourTwo نقلت تقرير عن رحيل فان دايك عن ليفربول وإن برشلونة له عرض. مجرد تقرير.",
    "source": "FourFourTwo",
    "href": "https://www.fourfourtwo.com/transfer/liverpool-captain-virgil-van-dijk-to-leave-with-barcelona-deal-on-table-report",
-   "photo": "terstegen"
+   "photo": "raphinha"
   },
   {
    "id": 6,
@@ -625,7 +625,7 @@
    "summary": "تقرير ESPN قبل مباراة الليلة بيقول إن محاولة ضم خوليان ألفاريز الصيف اللي فات بقت من الماضي، وإن مستوى رافينيا خلّى الجمهور مش فاكرها. وألفاريز نفسه هيكون قدام برشلونة الليلة مع أتلتيكو.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
-   "photo": "raphinha"
+   "photo": "raphinha2"
   },
   {
    "id": 7,
@@ -635,7 +635,7 @@
    "summary": "موقع Managing Barça نقل إن أربعة لاعبين من أتلتيكو مدريد مؤكد غيابهم عن مباراة برشلونة، وده بيصعّب اختيارات مدرب أتلتيكو.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/4-atletico-madrid-players-out-of-barcelona-clash/",
-   "photo": "yamal"
+   "photo": "simeone"
   },
   {
    "id": 8,
@@ -645,7 +645,7 @@
    "summary": "Managing Barça بيقول إن فليك اختار اختيار مفاجئ في خط الوسط للمباراة. التفاصيل في المقال الأصلي، وتشكيلة الليلة الرسمية هتظهر قبل ماتش 22:30.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/hansi-flick-makes-shock-midfield-choice-ahead-atletico-madrid-clash/",
-   "photo": "flick"
+   "photo": "alvarez"
   },
   {
    "id": 9,
@@ -655,7 +655,7 @@
    "summary": "Sporting News بتقول إن برشلونة بيقابل أتلتيكو مدريد، التاني في الترتيب، على كامب نو الليلة، وهدفه يحافظ على قوته في سباق اللقب. الموقع نشر كمان مواعيد البث (جمهور أمريكا).",
    "source": "Sporting News",
    "href": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
-   "photo": "pedri"
+   "photo": "campnou"
   },
   {
    "id": 10,
@@ -685,7 +685,7 @@
    "summary": "Managing Barça بيقول إن اليويفا فرض غرامات على برشلونة بسبب مخالفتين انضباطيتين في مباريات مرحلة الدوري من دوري الأبطال.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/uefa-fine-barcelona/",
-   "photo": "terstegen"
+   "photo": "cubarsi"
   },
   {
    "id": 1,
@@ -695,7 +695,7 @@
    "summary": "فليك قال إن إصابة فرينكي دي يونغ في الربلة \"ضربة صعبة\"، ومحدّدش مدة الغياب. ESPN نقلت عن مصادر إنه غالبًا مش هيرجع قبل يناير. برنال وإسبارت وبارجي كمان غايبين، وبالدي محل شك.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-   "photo": "dejong"
+   "photo": "simeone"
   },
   {
    "id": 2,
@@ -715,7 +715,7 @@
    "summary": "ثلاث مباريات في سبعة أيام على كامب نو، بعدها رحلة مالقة ثم أول ظهور في كأس الملك يومي 15 و16 ديسمبر. قرعة دور الـ 32 يوم الجمعة 11 ديسمبر.",
    "source": "موقع النادي الرسمي",
    "href": "https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play",
-   "photo": "yamal"
+   "photo": "campnou"
   },
   {
    "id": 5,
@@ -725,7 +725,7 @@
    "summary": "فليك أعلن قائمة من 22 لاعب لمباراة الليلة. بالدي اتعافى من التواء الكاحل وهيكون متاح. فيرمين لوبيز موقوف، ودي يونغ وبرنال مصابين، وبارجي وإسبارت غايبين لمدة أطول.",
    "source": "موقع النادي الرسمي",
    "href": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
-   "photo": "pedri"
+   "photo": "dejong"
   },
   {
    "id": 3,
@@ -735,7 +735,7 @@
    "summary": "الفوز يفتح فارق 8 نقاط على أتلتيكو الوصيف، حسب حسابات ESPN. أتلتيكو يغيب عنه روميرو ولوكمان وسورلوث، وخوليان ألفاريز متاح.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-   "photo": "pedri",
+   "photo": "alvarez",
    "featured": true
   }
  ],
@@ -747,9 +747,9 @@
    "comp": "الليجا",
    "date": "الأربعاء 2 ديسمبر",
    "cairo": "22:30",
-   "spain": "21:30",
    "venue": "سبوتيفاي كامب نو",
-   "note": "مباراة مقدمة من فبراير بسبب السوبر الإسباني"
+   "note": "مباراة مقدمة من فبراير بسبب السوبر الإسباني",
+   "mecca": "23:30"
   },
   {
    "id": 2,
@@ -758,8 +758,8 @@
    "comp": "الجولة 15 من الليجا",
    "date": "السبت 5 ديسمبر",
    "cairo": "22:00",
-   "spain": "21:00",
-   "venue": "سبوتيفاي كامب نو"
+   "venue": "سبوتيفاي كامب نو",
+   "mecca": "23:00"
   },
   {
    "id": 3,
@@ -768,8 +768,8 @@
    "comp": "دوري الأبطال، الجولة 6",
    "date": "الثلاثاء 8 ديسمبر",
    "cairo": "22:00",
-   "spain": "21:00",
-   "venue": "سبوتيفاي كامب نو"
+   "venue": "سبوتيفاي كامب نو",
+   "mecca": "23:00"
   },
   {
    "id": 4,
@@ -778,8 +778,8 @@
    "comp": "الجولة 16 من الليجا",
    "date": "السبت 12 ديسمبر",
    "cairo": "19:30",
-   "spain": "18:30",
-   "venue": "لا روساليدا"
+   "venue": "لا روساليدا",
+   "mecca": "20:30"
   },
   {
    "id": 5,
@@ -788,8 +788,8 @@
    "comp": "الجولة 17 من الليجا",
    "date": "السبت 19 ديسمبر",
    "cairo": "22:00",
-   "spain": "21:00",
-   "venue": "سبوتيفاي كامب نو"
+   "venue": "سبوتيفاي كامب نو",
+   "mecca": "23:00"
   }
  ],
  "copaNote": "كأس الملك: الفريق يبدأ يومي 15 و16 ديسمبر، والخصم والموعد لسه مش معروفين (القرعة 11 ديسمبر).",
@@ -1165,9 +1165,207 @@
    "author": "Agencia de Noticias ANDES",
    "license": "CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Ga%C3%BAcho_2016.jpg"
+  },
+  "pedri2": {
+   "src": "photos/pedri2.jpg",
+   "alt": "بيدري بقميص منتخب إسبانيا",
+   "pos": "50% 25%",
+   "who": "بيدري",
+   "author": "Biso",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri.jpg"
+  },
+  "yamal2": {
+   "src": "photos/yamal2.jpg",
+   "alt": "لامين يامال في مباراة",
+   "pos": "50% 35%",
+   "who": "لامين يامال",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-133.jpg"
+  },
+  "yamal3": {
+   "src": "photos/yamal3.jpg",
+   "alt": "لامين يامال في مباراة",
+   "pos": "50% 20%",
+   "who": "لامين يامال",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-319.jpg"
+  },
+  "raphinha2": {
+   "src": "photos/raphinha2.jpg",
+   "alt": "رافينيا بقميص منتخب البرازيل",
+   "pos": "50% 20%",
+   "who": "رافينيا",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg"
+  },
+  "gavi": {
+   "src": "photos/gavi.jpg",
+   "alt": "جافي في مباراة",
+   "pos": "50% 20%",
+   "who": "جافي",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gavi_Argentina_v_Spain_19_July_2026-013.jpg"
+  },
+  "cubarsi": {
+   "src": "photos/cubarsi.jpg",
+   "alt": "باو كوبارسي في مباراة",
+   "pos": "50% 20%",
+   "who": "باو كوبارسي",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-118.jpg"
+  },
+  "kounde": {
+   "src": "photos/kounde.jpg",
+   "alt": "جول كوندي بقميص منتخب فرنسا",
+   "pos": "50% 20%",
+   "who": "جول كوندي",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Senegal_16_June_2026-245.jpg"
+  },
+  "fermin": {
+   "src": "photos/fermin.jpg",
+   "alt": "فيرمين لوبيز",
+   "pos": "50% 20%",
+   "who": "فيرمين لوبيز",
+   "author": "Biso",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg"
+  },
+  "olmo": {
+   "src": "photos/olmo.jpg",
+   "alt": "داني أولمو في مباراة",
+   "pos": "50% 20%",
+   "who": "داني أولمو",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Olmo_Argentina_v_Spain_19_July_2026-151.jpg"
+  },
+  "ericgarcia": {
+   "src": "photos/ericgarcia.jpg",
+   "alt": "إريك غارسيا في مباراة",
+   "pos": "50% 20%",
+   "who": "إريك غارسيا",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg"
+  },
+  "alvarez": {
+   "src": "photos/alvarez.jpg",
+   "alt": "خوليان ألفاريز بقميص الأرجنتين",
+   "pos": "50% 20%",
+   "who": "خوليان ألفاريز",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Egypt_7_July_2026-056.jpg"
+  },
+  "rashford": {
+   "src": "photos/rashford.jpg",
+   "alt": "ماركوس راشفورد بقميص إنجلترا",
+   "pos": "50% 20%",
+   "who": "ماركوس راشفورد",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg"
+  },
+  "neymar": {
+   "src": "photos/neymar.jpg",
+   "alt": "نيمار بقميص البرازيل",
+   "pos": "50% 20%",
+   "who": "نيمار",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-145.jpg"
+  },
+  "bellingham": {
+   "src": "photos/bellingham.jpg",
+   "alt": "جود بيلينغهام بقميص إنجلترا",
+   "pos": "50% 20%",
+   "who": "جود بيلينغهام",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-015.jpg"
+  },
+  "rodri": {
+   "src": "photos/rodri.jpg",
+   "alt": "رودري في مباراة",
+   "pos": "50% 20%",
+   "who": "رودري",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-082.jpg"
+  },
+  "nico": {
+   "src": "photos/nico.jpg",
+   "alt": "نيكو ويليامز في مباراة",
+   "pos": "50% 35%",
+   "who": "نيكو ويليامز",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Williams_Argentina_v_Spain_19_July_2026-196.jpg"
+  },
+  "simeone": {
+   "src": "photos/simeone.jpg",
+   "alt": "دييغو سيميوني مدرب أتلتيكو مدريد",
+   "pos": "50% 20%",
+   "who": "دييغو سيميوني",
+   "author": "Carlos Delgado",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Simeone_-_01.jpg"
+  },
+  "laporta": {
+   "src": "photos/laporta.jpg",
+   "alt": "خوان لابورتا",
+   "pos": "50% 20%",
+   "who": "خوان لابورتا",
+   "author": "Josep Renalias",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_Laporta.jpg"
+  },
+  "lisandro": {
+   "src": "photos/lisandro.jpg",
+   "alt": "ليساندرو مارتينيز بقميص الأرجنتين",
+   "pos": "50% 20%",
+   "who": "ليساندرو مارتينيز",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg"
+  },
+  "yamalwilliams": {
+   "src": "photos/yamalwilliams.jpg",
+   "alt": "يامال ونيكو ويليامز في مباراة",
+   "pos": "50% 35%",
+   "who": "يامال ونيكو ويليامز",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Nico_Williams_Argentina_v_Spain_19_July_2026-252.jpg"
+  },
+  "spainteam": {
+   "src": "photos/spainteam.jpg",
+   "alt": "لاعبو منتخب إسبانيا",
+   "pos": "50% 40%",
+   "who": "منتخب إسبانيا",
+   "author": "Biso",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Spain_football_team_in_2025.jpg"
+  },
+  "campnou": {
+   "src": "photos/campnou.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG"
   }
  },
- "updatedAt": "2026-12-02T17:41:02.433Z",
+ "updatedAt": "2026-12-02T17:53:42.535Z",
  "stories": [
   {
    "id": 1,
