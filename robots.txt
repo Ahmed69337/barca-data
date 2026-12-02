@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /barca-data/kit/
+
 Sitemap: https://ahmed69337.github.io/barca-data/sitemap.xml

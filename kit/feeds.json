@@ -1,0 +1,142 @@
+[
+ {
+  "name": "ESPN",
+  "url": "https://www.espn.com/espn/rss/soccer/news"
+ },
+ {
+  "name": "The Guardian",
+  "url": "https://www.theguardian.com/football/barcelona/rss"
+ },
+ {
+  "name": "BBC Sport",
+  "url": "https://feeds.bbci.co.uk/sport/football/rss.xml"
+ },
+ {
+  "name": "Marca",
+  "url": "https://e00-marca.uecdn.es/rss/futbol/barcelona.xml"
+ },
+ {
+  "name": "CBS Sports",
+  "url": "https://www.cbssports.com/rss/headlines/soccer/"
+ },
+ {
+  "name": "90min",
+  "url": "https://www.90min.com/feed"
+ },
+ {
+  "name": "Managing Barça",
+  "url": "https://www.managingbarca.com/feed"
+ },
+ {
+  "name": "Barca Blaugranes",
+  "url": "https://www.barcablaugranes.com/feed"
+ },
+ {
+  "name": "Sporting News",
+  "url": "https://www.sportingnews.com/us/rss"
+ },
+ {
+  "name": "talkSPORT",
+  "url": "https://talksport.com/football/feed/"
+ },
+ {
+  "name": "Mirror",
+  "url": "https://www.mirror.co.uk/sport/football/?service=rss"
+ },
+ {
+  "name": "Sky Sports",
+  "url": "https://www.skysports.com/rss/12040"
+ },
+ {
+  "name": "سكاي نيوز عربية",
+  "url": "https://www.skynewsarabia.com/rss.xml"
+ },
+ {
+  "name": "CNN بالعربية",
+  "url": "https://arabic.cnn.com/api/v1/rss/sport/rss.xml"
+ },
+ {
+  "name": "RT عربي",
+  "url": "https://arabic.rt.com/rss/sport/"
+ },
+ {
+  "name": "الشرق الأوسط",
+  "url": "https://aawsat.com/feed/sports"
+ },
+ {
+  "name": "فرانس 24",
+  "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/rss"
+ },
+ {
+  "name": "اليوم السابع",
+  "url": "https://www.youm7.com/rss/SectionRss?SectionID=298"
+ },
+ {
+  "name": "Mundo Deportivo",
+  "url": "https://www.mundodeportivo.com/rss/futbol/fc-barcelona"
+ },
+ {
+  "name": "Marca (English)",
+  "url": "https://e00-marca.uecdn.es/rss/en/football/barcelona.xml"
+ },
+ {
+  "name": "Football España",
+  "url": "https://www.football-espana.net/feed"
+ },
+ {
+  "name": "Yahoo Sports",
+  "url": "https://sports.yahoo.com/soccer/rss/"
+ },
+ {
+  "name": "FourFourTwo",
+  "url": "https://www.fourfourtwo.com/feeds.xml"
+ },
+ {
+  "name": "The Athletic",
+  "url": "https://www.nytimes.com/athletic/rss/soccer/"
+ },
+ {
+  "name": "Evening Standard",
+  "url": "https://www.standard.co.uk/sport/football/rss"
+ },
+ {
+  "name": "Daily Mail",
+  "url": "https://www.dailymail.co.uk/sport/football/index.rss"
+ },
+ {
+  "name": "Metro",
+  "url": "https://metro.co.uk/sport/football/feed/"
+ },
+ {
+  "name": "Express",
+  "url": "https://www.express.co.uk/posts/rss/67/football"
+ },
+ {
+  "name": "Irish Mirror",
+  "url": "https://www.irishmirror.ie/sport/soccer/?service=rss"
+ },
+ {
+  "name": "الجزيرة نت",
+  "url": "https://www.aljazeera.net/aljazeerarss/a7c986a2-e7a5-4e87-8c2c-6d7c0a8a8d9e/e8f5b5cb-2a75-4c6b-b7c4-9d6e1e8c7b0f"
+ },
+ {
+  "name": "BBC عربي",
+  "url": "https://feeds.bbci.co.uk/arabic/rss.xml"
+ },
+ {
+  "name": "يورونيوز عربي",
+  "url": "https://arabic.euronews.com/rss?level=theme&name=sport"
+ },
+ {
+  "name": "DW عربية",
+  "url": "https://rss.dw.com/xml/rss-ar-all"
+ },
+ {
+  "name": "المصري اليوم",
+  "url": "https://www.almasryalyoum.com/rss/rssfeeds"
+ },
+ {
+  "name": "سكاي نيوز عربية",
+  "url": "https://www.skynewsarabia.com/rss"
+ }
+]
