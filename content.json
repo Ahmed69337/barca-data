@@ -1,5 +1,5 @@
 {
- "CHECKED": "الأربعاء  2 ديسمبر 2026 في 8:53 م بتوقيت مكة",
+ "CHECKED": "الأربعاء  2 ديسمبر 2026 في 9:02 م بتوقيت مكة",
  "sources": {
   "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
   "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
@@ -25,7 +25,15 @@
    "summary": "Yahoo Sports بتنقل إن برشلونة يقدر يضم مدافع من البوندسليجا بـ60 مليون يورو، لكن إدارة النادي مش مقتنعة بالصفقة لحد دلوقتي. ده تقرير وإشاعة مش خبر رسمي.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-sign-bundesliga-defender-60-173200599.html",
-   "photo": "pedri"
+   "photo": "campnou",
+   "body": [
+    "الكلام اللي بيتقال دلوقتي إن برشلونة لسه بيدور على مدافع قلب شمال جديد، وإن الموضوع ممكن يتأخر لحد 2027، يعني في يناير أو الصيف الجاي.",
+    "من الأسماء المتداولة نيكو شلوتربيك، مدافع دورتموند وكابتن الفريق ولاعب منتخب ألمانيا. الراجل جدد عقده مع دورتموند السنة دي، بس التجديد فيه بند خاص بيخليه يمشي بسعر مخفض.",
+    "حسب صحيفة سبورت، البند ده بيسمح له يسيب دورتموند في صيف 2027 مقابل حوالي 60 مليون يورو، بس لثلاث أندية أوروبية بس: برشلونة وريال مدريد وليفربول. يعني برشلونة عنده أفضلية حقيقية.",
+    "التقرير بيقول كمان إن برشلونة اتواصل مع وكيل اللاعب عشان يجس النبض، لكن المحادثات ماوصلتش لأبعد من كده.",
+    "المشكلة إن الإدارة مش كلها متحمسة. فليك معجب باللاعب، بس مش شايفه أولوية قصوى، وفيه شكوك عند الإدارة في سرعته وتمركزه، رغم إنه من أحسن المدافعين اللي بيلعبوا بالكرة من الخلف في أوروبا.",
+    "تنبيه: ده تقرير صحفي وإشاعة انتقالات، مش خبر رسمي ولا اتفاق."
+   ]
   },
   {
    "id": 69,
@@ -35,7 +43,14 @@
    "summary": "موندو ديبورتيفو بتقول إن فليك هيستعيد أليخاندرو بالدي لماتش الليلة قدام أتلتيكو مدريد، وده بيدّي الدفاع نفَس بعد الغيابات الأخيرة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258331/novedad-recibir-atletico.html",
-   "photo": "simeone"
+   "photo": "flick",
+   "body": [
+    "فليك هيستقبل أتلتيكو مدريد الليلة وبالدي رجع للقائمة، بعد ما كان مصاب بإصابة بسيطة في الرباط (التواء خفيف) اتصابها لما رجع من باكو، وماسافرش مع الفريق لا كورونيا.",
+    "بالدي اتدرب بشكل طبيعي يومين ورا بعض، فبقى جاهز يشارك قدام أتلتيكو في ماتش الساعة 9:30 بتوقيت إسبانيا على كامب نو.",
+    "المدرب الألماني استدعى 22 لاعب، منهم اتنين من فريق الشباب برشلونة أتلتيك: أليكس كامبوس وأوريان جورين. جورين دخل مكان فيرمين لوبيز اللي بيخلص الماتش التاني والأخير من إيقافه.",
+    "الغايبين بالإصابة: تشافي إسبارت ودي يونغ ومارك برنال وحمزة عبد الكريم وروني باردجي.",
+    "الماتش فرصة لبرشلونة يبعد عن أتلتيكو بـ8 نقاط في الترتيب. وفليك قال في المؤتمر الصحفي إن رودري هيبدأ أساسي، وإن وقت لعبه هيتحدد حسب لياقته، وده التغيير الوحيد المتوقع في التشكيل عن ماتش ريازور الأخير."
+   ]
   },
   {
    "id": 70,
@@ -45,7 +60,15 @@
    "summary": "موقع Managing Barça بينقل إن مفاوضات ضم مدافع برازيلي بقيمة 15 مليون يورو قربت تخلص. ده تقرير مش تأكيد رسمي من النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/e15m-brazilian-defender-closing-in-on-barcelona-move/",
-   "photo": "ericgarcia"
+   "photo": "campnou",
+   "body": [
+    "تقرير بيقول إن برشلونة بيراقب ظهير أيمن برازيلي شاب اسمه رايان أوغوستو، 19 سنة، من ريد بول براغنتينو. السعر المتداول حوالي 15 مليون يورو.",
+    "الصحفي خواكيم بييرا من دياريو سبورت هو اللي نقل الخبر. اللاعب طلع من أكاديمية براغنتينو، ولعب 15 ماتش مع الفريق الأول وصنع هدف، وبقى أساسي مع منتخب البرازيل تحت 20 سنة بـ8 ماتشات من مارس.",
+    "طوله 1.79 متر، وبيتميز بالسرعة والانطلاق للأمام مع قوة بدنية وتقنية كويسة. كشافة برشلونة عجبهم، لأن مواصفاته قريبة من اللي فليك عايزه من الأظهرة.",
+    "بس الصورة مش واضحة: مفيش علامة إن برشلونة بيتحرك فعلاً عشان يضمه، هو بس في مرحلة المتابعة. وأرسنال كمان عمل تواصل مبدئي، وده بيضغط على الموضوع.",
+    "عقد اللاعب مع براغنتينو لحد 31 يناير 2029، والنادي البرازيلي بيبيع لاعبين كجزء أساسي من شغله، فممكن يوافق لو جاله عرض مناسب.",
+    "ده تقرير انتقالات مش اتفاق. وعبارة \"قرّب من الانتقال\" في العنوان الأصلي أكبر من الموجود فعلاً في التفاصيل."
+   ]
   },
   {
    "id": 71,
@@ -55,7 +78,14 @@
    "summary": "إنريكي سيريسو قبل ماتش الليلة قال إن الكلام عن مستقبل ألفاريز وبرشلونة خلاص بقى من الماضي وإن الوقت جه نكمّل.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/atletico-madrid-president-insists-julian-171200247.html",
-   "photo": "alvarez"
+   "photo": "alvarez",
+   "body": [
+    "قبل ماتش الليلة ضد برشلونة، رئيس أتلتيكو مدريد إنريكي ثيريسو قفل موضوع خوليان ألفاريز وقال إنه خلص من زمان، من أول الموسم.",
+    "للتذكير: برشلونة كان عايز المهاجم الأرجنتيني في الصيف وقدم عرض، واللاعب نفسه كان متحمس. بس أتلتيكو فضل متمسك إنه مش للبيع، وهاجم برشلونة أكتر من مرة بكلام علني.",
+    "وبعد كده بعض جماهير الميتروبوليتانو صفرت لألفاريز في ماتشات الموسم. لما اتسأل ثيريسو لو متوقع جمهور برشلونة يستقبله أحسن، رفض يفتح الموضوع تاني وقال إن الجمهور حر يشجع أو يصفر لمين ما يحب.",
+    "وفي موضوع الحكام وشكوى ريال مدريد، رفض ثيريسو ياخد جنب. بس انتقد الفار وقال إنه بيعمل لخبطة ومشاكل في أماكن ماكانش فيها مشكلة، وإن الحكام بشر بيحكموا على اللي بيشوفوه.",
+    "الخلاصة: ثيريسو عايز الماتش يبقى عن الكورة، مش عن ألفاريز."
+   ]
   },
   {
    "id": 13,
@@ -65,7 +95,14 @@
    "summary": "حسب Yahoo Sports، رئيس برشلونة لابورتا قال لريال مدريد يسيب برشلونة في حاله، وعلق على واقعة ضربة جزاء بيلينغهام قبل مباراة أتلتيكو.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/laporta-tells-real-madrid-leave-145900621.html",
-   "photo": "bellingham"
+   "photo": "laporta",
+   "body": [
+    "قبل ماتش أتلتيكو، رئيس برشلونة خوان لابورتا رد على ريال مدريد بعد جدل الحكام في خسارة الملكي قدام ألافيس في نهاية الأسبوع.",
+    "مورينيو كان لمّح إن فيه مشكلة قديمة في التحكيم الإسباني مرتبطة بقضية نيغريرا اللي اسم برشلونة فيها، وقال إنه ممكن يتعاقب لو جاوب بصراحة.",
+    "لابورتا قال إنه بيحاول ما يتكلمش عن مدريد، وإن برشلونة في المركز الأول وفليك راضي، والتركيز على تحسين الفريق. وطلب من كل نادي يهتم بنفسه ويسيبهم في حالهم.",
+    "خسارة مدريد خلّته متأخر بـ6 نقاط عن برشلونة. ولابورتا اتسأل كمان عن واقعة بيلينغهام في الماتش ده، والحكم سوتو جرادو لغى بعد مراجعة الفار ركلة جزاء كانت اتحسبت لمدريد، وطرد اللاعب بإنذار تاني بتهمة التمثيل.",
+    "ملحوظة: ده كلام رئيس نادي، يعني رأي طرف في الخلاف مش حقيقة محايدة."
+   ]
   },
   {
    "id": 14,
@@ -75,7 +112,14 @@
    "summary": "Mundo Deportivo نقلت رد لابورتا على ريال مدريد، وإنه طلب إن كل طرف يهتم بشؤونه ويسيبهم في حالهم.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258358/laporta-responde-madrid-palo-aguante-vela-dejen-paz.html",
-   "photo": "laporta"
+   "photo": "laporta",
+   "body": [
+    "لابورتا ظهر قبل غدا إدارتي برشلونة وأتلتيكو في مطعم \"بور\" في برشلونة، وبعث رسالة هدوء: النادي مركز في شغله وبعيد عن الجدل اللي جاي من مدريد ومن مورينيو.",
+    "اللي قاله بالنص تقريباً: إحنا الأولين، وفليك مبسوط، وبنركز في نفسنا عشان نتحسن، وكل واحد يشوف شغله ويسيبنا في حالنا.",
+    "اتسأل كمان عن استقبال ألفاريز في كامب نو بعد صيف كان برشلونة بيحاول يضمه فيه. ما دخلش في التفاصيل وركز على الماتش، وقال إنه مهم جداً ويمكن يبعدهم 8 نقاط عن أتلتيكو، وإن الأبطال لازم يكونوا المهاجمين مش أي حاجة تانية.",
+    "وعبّر عن سعادته إن الصحفي يواكيم ماريا بويال وافق إن منصة الصحافة في سبوتيفاي كامب نو تحمل اسمه.",
+    "حضر الغدا من برشلونة لابورتا ونائبه رافائيل يوستي والمدير كزافييه باربانيي، ومن أتلتيكو الرئيس ثيريسو والمدير العام أنطونيو ألونسو."
+   ]
   },
   {
    "id": 15,
@@ -85,7 +129,15 @@
    "summary": "Yahoo Sports بتقول إن غيابات الدفاع بتخلي فليك مضطر يعتمد على جيرارد مارتين، اللي كان واثق في تطوره وقت الصيف.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-defensive-injuries-leave-hansi-132000264.html",
-   "photo": "flick"
+   "photo": "flick",
+   "body": [
+    "لما برشلونة قرر الصيف اللي فات ما يجيبش مدافع قلب جديد، كان ده بسبب ثقة فليك في جيرارد مارتين. دلوقتي اللاعب ده بقى مهم لدرجة إن المدرب مش لاقي فرصة يريّحه.",
+    "مارتين عنده 24 سنة وكان ظهير في الأصل، واتأقلم بشكل ممتاز في قلب الدفاع. لعب 1299 دقيقة الموسم ده، وده يخليه تالت أكتر لاعب ميدان لعباً في الفريق بعد يامال (1535 دقيقة) وبيدري (1336).",
+    "الأرقام بتقول إنه اترَيّح مرتين بس الموسم ده، ولعب 90 دقيقة كاملة في 13 ماتش من 17، ومن آخر 11 ماتش قعد على الدكة 127 دقيقة بس.",
+    "فليك نفسه اعترف قبل ماتش لا كورونيا إن مارتين محتاج راحة عشان أسلوب اللعب بيحتاج لاعبين نشيطين، ومع كده نزل أساسي وكمل الماتش كله جنب باو كوبارسي.",
+    "السبب مش قلة البدائل بس، لإن مستواه الدفاعي وتحسنه في المواجهات الفردية وهدوءه مع الكرة بيناسبوا طريقة بناء اللعب. وكمان ماتسجلش في معسكري سبتمبر ونوفمبر مع منتخب إسبانيا، فاتراح أكتر من زمايله.",
+    "وإصابات الدفاع صعّبت التدوير: رودري وكريستنسن رجعوا في ماتش ديبورتيفو، لكن مارك برنال اتصاب قبله ودي يونغ (اللي لعب قلب دفاع مؤخراً) خرج مصاب أثناءه، وبالدي غاب عن الرحلة."
+   ]
   },
   {
    "id": 16,
@@ -95,7 +147,15 @@
    "summary": "Football España بتقول إن دي يونغ أصيب في الجزء الداخلي من ربلة الساق اليسرى، وهيغيب عن الماتشين، وده بيقصّر الاختيارات في الوسط.",
    "source": "Football España",
    "href": "https://www.football-espana.net/2026/12/02/de-jong-calf-injury-leaves-barcelona-short-in-midfield-for-atletico-and-manchester-city",
-   "photo": "dejong"
+   "photo": "dejong",
+   "body": [
+    "فرينكي دي يونغ أصيب في عضلة الربلة الداخلية للرجل الشمال، وهيغيب عن ماتش أتلتيكو مدريد القمة الليلة. ومع إيقاف فيرمين لوبيز وغياب مارك برنال، فليك ناقصه لاعبين وسط في فترة ماتشاتها مهمة.",
+    "النادي قال في بيانه الطبي إن مدة الغياب هتتحدد حسب تطور الحالة. وإذاعة كوبي نقلت إنه مش هيلعب قبل يناير، بتقدير 5 لـ6 أسابيع، يعني غالباً هيفوت باقي ماتشات 2026.",
+    "برنال كمان غايب بإجهاد عضلي، ومتوقع يرجع للتدريب الخميس أو الجمعة. وفيرمين اتطرد قدام فياريال بسبب اعتراضه على الحكم الرابع، ويرجع قدام سيلتا.",
+    "فليك قلّل من المشكلة وقال إن الفريقين عندهم جودة تكفي، بس اعترف إن خبر دي يونغ تقيل عليه لأن اللاعب كان لسه راجع بمستوى كويس.",
+    "الإصابة جت بعد رحلة علاج طويلة من إصابة في الركبة اليمين في كأس العالم، وفيها تمزق في الرباط الداخلي اتعالج من غير جراحة. حصل على التصريح الطبي يوم 16 أكتوبر ورجع في الكلاسيكو يوم 25 أكتوبر وخسر 2-1، ولعب 16 دقيقة. بعدها لعب أساسي 3 ماتشات، اتنين منهم في قلب الدفاع.",
+    "وغيابه محتمل يمتد لماتش مانشستر سيتي في دوري الأبطال يوم الثلاثاء 8 ديسمبر على كامب نو الساعة 9 بتوقيت إسبانيا."
+   ]
   },
   {
    "id": 17,
@@ -105,7 +165,14 @@
    "summary": "Yahoo Sports نقلت كلام مدافع سابق في برشلونة بيمدح أسلوب فليك، وبينبّه لمخاطر أسلوب اللعب في دوري الأبطال.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/former-barcelona-defender-praises-flick-130000820.html",
-   "photo": "olmo"
+   "photo": "flick",
+   "body": [
+    "سيلفينيو، المدافع البرازيلي القديم في برشلونة (من 2004 لـ2009، وكان ضمن فريق ريكارد ثم غوارديولا)، اتكلم لموقع 365Scores عن مشروع فليك وفرصه في دوري الأبطال.",
+    "شايف إن عقلية برشلونة في أيامه كانت واضحة: كل واحد موجود عشان البطولات والشغل الجاد والاحتراف، مش عشان اسمه.",
+    "وعن الفريق الحالي قال إن فيه لاعبين بمستوى فني عالي، وإن فليك بيبني منظومة هجومية قوية وإدارتهم نجحت في إعادة هوية للفريق: استحواذ وهجوم وجرأة، مع أفكار فليك الخاصة.",
+    "لكن تحفظه إن البطولة الأوروبية محتاجة كمان توازن دفاعي وخبرة وقدرة على التصرف الذكي في اللحظات الصعبة، مش الهجوم بس.",
+    "وبيشوف إن اللعب بخط دفاع عالي في أوروبا مخاطرة، ومحتاج شجاعة من المدرب. ده رأي لاعب سابق مش حقيقة مؤكدة."
+   ]
   },
   {
    "id": 18,
@@ -115,7 +182,7 @@
    "summary": "The Athletic بتحلل مباراة الليلة. أتلتيكو خسر 2-1 قدام برشلونة الشهر اللي فات، لكن في أسباب تخلي الفريق حذر قبل الإعادة على كامب نو.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
-   "photo": "simeone"
+   "photo": "campnou"
   },
   {
    "id": 19,
@@ -125,7 +192,7 @@
    "summary": "بعد خسارة ريال قدام ألافيس، بقى متأخر 6 نقاط عن برشلونة في الليجا. المقال بيحلل مشاكل الفريق تحت قيادة مورينيو.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7828356/2026/12/02/real-madrid-la-liga-mourinho-real-sociedad-alaves/",
-   "photo": "nico"
+   "photo": "campnou"
   },
   {
    "id": 20,
@@ -135,7 +202,15 @@
    "summary": "Managing Barça بتقول إن نيمار كسر صمته وحكى وجهة نظره في النزاع القانوني مع إدارة النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/neymar-opens-up-on-legal-battle-with-barcelona-board/",
-   "photo": "neymar"
+   "photo": "neymar",
+   "body": [
+    "نيمار اتكلم لأول مرة عن النزاع القانوني اللي كان بينه وبين إدارة برشلونة، في برنامج Donos da Bola على قناة GE Globo.",
+    "قال إن خروجه من كامب نو (وصل 2013 ولعب مع ميسي وسواريز) ماكانش بس عشان مغامرة جديدة في باريس. السبب الكبير كان خلاف على مبلغ مالي مرتبط بهدف أو إنجاز حققه، وإن النادي رفض يدفعه.",
+    "كلامه بمعناه: ماكانش عايز يمشي، لكن كان عنده عقد والنادي ما رضيش يصرف له المكافأة، وحتى شرح الموضوع لميسي. ولولا ده ما كانش مشي.",
+    "وأضاف إن عرض باريس سان جيرمان المالي كان ضخم: رواتب كان هياخدها في برشلونة في 4 سنين. وشكر أبوه على إدارة فلوسه وأملاكه.",
+    "وعن عودته المحتملة في 2023 بعد ما قيل له يمشي من باريس في آخر الميركاتو: الفرق كانت أكملت تشكيلاتها تقريباً، وباريس طلب 90 مليون يورو غير الرواتب العالية، فالخيارات كانت ضيقة.",
+    "الموضوع كله كلام من اللاعب نفسه، وفيه جانب واحد من الخلاف."
+   ]
   },
   {
    "id": 21,
@@ -145,7 +220,7 @@
    "summary": "RT عربي نقلت تصريحات نيمار عن انتقاله للهلال السعودي صيف 2023، وإنه حاول يرجع لبرشلونة.",
    "source": "RT عربي",
    "href": "https://rtarabic.com/sport/1859471-%D8%A8%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%88%D8%B6%D8%AD%D9%83%D8%A9-%D8%B9%D8%B1%D9%8A%D8%B6%D8%A9-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/",
-   "photo": "yamal3"
+   "photo": "neymar"
   },
   {
    "id": 22,
@@ -155,7 +230,7 @@
    "summary": "Mundo Deportivo نقلت تصريح نيمار إنه ماكانش عايز يمشي من برشلونة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258085/neymar-nunca-quise-irme-barca.html",
-   "photo": "campnou"
+   "photo": "neymar"
   },
   {
    "id": 23,
@@ -165,7 +240,7 @@
    "summary": "CNN بالعربية بتقول إن نيمار كشف سبب رحيله عن برشلونة لباريس سان جيرمان سنة 2017، وتكلم عن علاقته بمبابي وانضمامه للهلال.",
    "source": "CNN بالعربية",
    "href": "https://arabic.cnn.com/sport/article/2026/12/01/neymar-mbappe-al-hilal",
-   "photo": "pedri"
+   "photo": "neymar"
   },
   {
    "id": 24,
@@ -175,7 +250,7 @@
    "summary": "Managing Barça بتنقل كلام نيمار عن مغادرته برشلونة، والفريق كان لسه فيه ثنائي هجومي من أشهر ثنائيات النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/neymar-breaks-silence-on-barcelona-exit/",
-   "photo": "spainteam"
+   "photo": "neymar"
   },
   {
    "id": 25,
@@ -185,7 +260,7 @@
    "summary": "Managing Barça بتقول إن لاعب وسط من برشلونة توّج بجائزة أفضل لاعب في شهر نوفمبر من رابطة الليجا بعد شهر ممتاز.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/barcelona-midfielder-officially-wins-2026-november-la-liga-award/",
-   "photo": "yamal2"
+   "photo": "campnou"
   },
   {
    "id": 26,
@@ -195,7 +270,7 @@
    "summary": "Mundo Deportivo أعلنت تجديد بيتو مع برشلونة لحد 2029.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258323/oficial-pito-renueva-barca-2029.html",
-   "photo": "rodri"
+   "photo": "campnou"
   },
   {
    "id": 27,
@@ -205,7 +280,7 @@
    "summary": "Mundo Deportivo نقلت إن لجنة الحكام ترى إن حكم ماتش ديبورتيفو وبرشلونة كان لازم يحتسب ضربة جزاء لبرشلونة بسبب لمسة يد لأوباميانغ.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258059/cta-indica-penalti-manos-aubameyang-deportivo-barca.html",
-   "photo": "cubarsi"
+   "photo": "campnou"
   },
   {
    "id": 28,
@@ -215,7 +290,7 @@
    "summary": "Mundo Deportivo نقلت تبرير أوباميانغ لاحتفاله بعد هدفه في مرمى برشلونة ضد ناديه السابق.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257705/aubameyang-justifica-celebrar-gol-barca.html",
-   "photo": "gavi"
+   "photo": "campnou"
   },
   {
    "id": 29,
@@ -235,7 +310,7 @@
    "summary": "Mundo Deportivo بتقول إن النادي أعلن رسميًا عن إصابة دي يونغ.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257837/barca-confirma-lesion-jong-gemelo-interno.html",
-   "photo": "yamal3"
+   "photo": "dejong"
   },
   {
    "id": 31,
@@ -245,7 +320,7 @@
    "summary": "عنوان Mundo Deportivo: دي يونغ غايب حتى 2027. التفاصيل في المقال.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html",
-   "photo": "yamal"
+   "photo": "dejong"
   },
   {
    "id": 32,
@@ -255,7 +330,7 @@
    "summary": "Mundo Deportivo بتقول إن غياب بيرنال اتأكد، وإنه لسه ما رجعش يتدرب.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257777/bernal-no-entrena-recibir-atletico.html",
-   "photo": "kounde"
+   "photo": "campnou"
   },
   {
    "id": 33,
@@ -275,7 +350,7 @@
    "summary": "Mundo Deportivo نقلت كلام فليك عن احترامه لشغل مدرب أتلتيكو قبل ماتش الليلة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257889/flick-respeto-trabajo-haciendo-simeone.html",
-   "photo": "simeone"
+   "photo": "flick"
   },
   {
    "id": 35,
@@ -285,7 +360,7 @@
    "summary": "Mundo Deportivo نقلت إن فليك اعتبر قضية ألفاريز ماضي، وركز في كلامه على رافينيا ووصفه بإنه مذهل.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257874/flick-califica-caso-julian-pasado-centra-raphinha-increible.html",
-   "photo": "raphinha"
+   "photo": "alvarez"
   },
   {
    "id": 36,
@@ -295,7 +370,7 @@
    "summary": "عنوان Mundo Deportivo: التشكيل المتوقع. التشكيلة الرسمية بتظهر قبل الماتش.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257902/flick-probo-once-cambio-recibir-atletico.html",
-   "photo": "alvarez"
+   "photo": "campnou"
   },
   {
    "id": 37,
@@ -315,7 +390,7 @@
    "summary": "Mundo Deportivo بتقول إن برشلونة بيدخل الماتش عشان يوسع الفارق، وإن وجود ألفاريز في الكامب نو ليه حساسية خاصة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258114/barca-dar-golpe-liga-atletico-morbo-julian-alvarez.html",
-   "photo": "fermin"
+   "photo": "alvarez"
   },
   {
    "id": 39,
@@ -325,7 +400,7 @@
    "summary": "Mundo Deportivo ذكرت إن الحكم اتحدد لماتش الأربعاء، والموضوع فيه حساسية بين الناديين.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257898/hay-colegiado-barca-atletico-madrid-miercoles.html",
-   "photo": "simeone"
+   "photo": "campnou"
   },
   {
    "id": 40,
@@ -405,7 +480,7 @@
    "summary": "Mundo Deportivo بتنقل اهتمام الإعلام البرازيلي برافينيا وأدائه.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257375/brasil-alucinan-raphinha-barca.html",
-   "photo": "fermin"
+   "photo": "raphinha"
   },
   {
    "id": 48,
@@ -415,7 +490,7 @@
    "summary": "Mundo Deportivo نقلت تصريح رافينيا بعد هاتريك ديبورتيفو.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257074/raphinha-hat-trick-perfecto-le-cogiendo-gusto-goles.html",
-   "photo": "pedri"
+   "photo": "raphinha"
   },
   {
    "id": 49,
@@ -425,7 +500,7 @@
    "summary": "Mundo Deportivo بتقول إن هاتريك ديبورتيفو زوّد فارقه في سباق البيتشيتشي.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257040/raphinha-recupera-gol-distanciarse-pichichi-superar-ronaldinho.html",
-   "photo": "spainteam"
+   "photo": "raphinha"
   },
   {
    "id": 50,
@@ -445,7 +520,7 @@
    "summary": "ملخص أوروبي من The Guardian لجولة نهاية الأسبوع، وفيه فوز برشلونة الكبير على ديبورتيفو.",
    "source": "The Guardian",
    "href": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-   "photo": "olmo"
+   "photo": "campnou"
   },
   {
    "id": 52,
@@ -455,7 +530,7 @@
    "summary": "Mundo Deportivo بتقول إن داني أولمو رجع أساسي وسجل هدف برأسه.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257208/inteligencia-olmo-volvio-mandar-coruna.html",
-   "photo": "yamal3"
+   "photo": "olmo"
   },
   {
    "id": 53,
@@ -465,7 +540,7 @@
    "summary": "Mundo Deportivo نقلت إن جوان جارسيا تألق في الفوز الكبير على ديبورتيفو واعترف بأخطاء.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257369/joan-garcia-brillo-goleada-azulgrana.html",
-   "photo": "nico"
+   "photo": "campnou"
   },
   {
    "id": 54,
@@ -475,7 +550,7 @@
    "summary": "عنوان Mundo Deportivo: الفريق ماشي في اتجاه كسر أرقام الأهداف. الأرقام في المقال.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257132/brutal-barca-camino-destrozar-todos-records-goles.html",
-   "photo": "cubarsi"
+   "photo": "campnou"
   },
   {
    "id": 55,
@@ -485,7 +560,7 @@
    "summary": "Mundo Deportivo نقلت خبر غرامة اليويفا على برشلونة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257610/multa-uefa-barca.html",
-   "photo": "fermin"
+   "photo": "campnou"
   },
   {
    "id": 56,
@@ -505,7 +580,7 @@
    "summary": "Mundo Deportivo بتقول إن موعد ماتش برشلونة وريال سوسيداد اتحدد.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
-   "photo": "raphinha2"
+   "photo": "campnou"
   },
   {
    "id": 58,
@@ -515,7 +590,7 @@
    "summary": "The Athletic بتقول إن الناديين في مفاوضات على جولة تحضيرية في أمريكا الشمالية سنة 2027.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7827641/2026/12/01/real-madrid-barcelona-pre-season-2027-north-america/",
-   "photo": "yamal2"
+   "photo": "campnou"
   },
   {
    "id": 59,
@@ -525,7 +600,7 @@
    "summary": "The Athletic بتقول إن برشلونة هيدافع عن مصالحه بعد تأكيد بيريز على تصريحاته حول قضية نيجريرا.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7810354/2026/11/25/barcelona-florentino-perez-real-madrid-negreira/",
-   "photo": "spainteam"
+   "photo": "campnou"
   },
   {
    "id": 60,
@@ -555,7 +630,7 @@
    "summary": "The Guardian بتغطي جولة دوري الأبطال، وفيها فوز برشلونة بقيادة جوردون.",
    "source": "The Guardian",
    "href": "https://www.theguardian.com/football/2026/nov/25/champions-league-barcelona-psg-roma-lille-bayern-munich-villarreal",
-   "photo": "fermin"
+   "photo": "campnou"
   },
   {
    "id": 63,
@@ -565,7 +640,7 @@
    "summary": "حسب Yahoo Sports، تقرير من SPORT بيقول إن برشلونة بيتابع الظهير ريان أوغوستو (19 سنة) في براغانتينو. تقرير مش مؤكد.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-scout-15-million-rated-142000495.html",
-   "photo": "olmo"
+   "photo": "campnou"
   },
   {
    "id": 64,
@@ -575,7 +650,7 @@
    "summary": "Yahoo Sports نقلت تقرير عن موقع ألماني إن أديمي ممكن يكون هدف لباريس في يناير. مجرد تقرير.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-forward-january-140000037.html",
-   "photo": "kounde"
+   "photo": "campnou"
   },
   {
    "id": 65,
@@ -585,7 +660,7 @@
    "summary": "Managing Barça بتنقل تقارير عن اهتمام باريس بمهاجم في برشلونة. مجرد تقارير ومش مؤكدة.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/psg-plot-bold-january-move-for-barcelona-attacker/",
-   "photo": "pedri"
+   "photo": "campnou"
   },
   {
    "id": 66,
@@ -595,7 +670,7 @@
    "summary": "Managing Barça بتقول إن مهاجم بورنموث مرتبط بانتقال لبرشلونة. إشاعة.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/e100m-bournemouth-attacker-linked-with-barcelona-move-3/",
-   "photo": "spainteam"
+   "photo": "campnou"
   },
   {
    "id": 67,
@@ -605,7 +680,7 @@
    "summary": "المصري اليوم بتنقل تقارير إن ليفربول بيزاحم برشلونة على صفقة مدافع إنتر. إشاعة.",
    "source": "المصري اليوم",
    "href": "https://www.almasryalyoum.com/news/details/4426260",
-   "photo": "yamal3"
+   "photo": "campnou"
   },
   {
    "id": 68,
@@ -615,7 +690,7 @@
    "summary": "FourFourTwo نقلت تقرير عن رحيل فان دايك عن ليفربول وإن برشلونة له عرض. مجرد تقرير.",
    "source": "FourFourTwo",
    "href": "https://www.fourfourtwo.com/transfer/liverpool-captain-virgil-van-dijk-to-leave-with-barcelona-deal-on-table-report",
-   "photo": "raphinha"
+   "photo": "campnou"
   },
   {
    "id": 6,
@@ -625,7 +700,7 @@
    "summary": "تقرير ESPN قبل مباراة الليلة بيقول إن محاولة ضم خوليان ألفاريز الصيف اللي فات بقت من الماضي، وإن مستوى رافينيا خلّى الجمهور مش فاكرها. وألفاريز نفسه هيكون قدام برشلونة الليلة مع أتلتيكو.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
-   "photo": "raphinha2"
+   "photo": "raphinha"
   },
   {
    "id": 7,
@@ -635,7 +710,7 @@
    "summary": "موقع Managing Barça نقل إن أربعة لاعبين من أتلتيكو مدريد مؤكد غيابهم عن مباراة برشلونة، وده بيصعّب اختيارات مدرب أتلتيكو.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/4-atletico-madrid-players-out-of-barcelona-clash/",
-   "photo": "simeone"
+   "photo": "campnou"
   },
   {
    "id": 8,
@@ -645,7 +720,7 @@
    "summary": "Managing Barça بيقول إن فليك اختار اختيار مفاجئ في خط الوسط للمباراة. التفاصيل في المقال الأصلي، وتشكيلة الليلة الرسمية هتظهر قبل ماتش 22:30.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/hansi-flick-makes-shock-midfield-choice-ahead-atletico-madrid-clash/",
-   "photo": "alvarez"
+   "photo": "flick"
   },
   {
    "id": 9,
@@ -685,7 +760,7 @@
    "summary": "Managing Barça بيقول إن اليويفا فرض غرامات على برشلونة بسبب مخالفتين انضباطيتين في مباريات مرحلة الدوري من دوري الأبطال.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/uefa-fine-barcelona/",
-   "photo": "cubarsi"
+   "photo": "campnou"
   },
   {
    "id": 1,
@@ -695,7 +770,7 @@
    "summary": "فليك قال إن إصابة فرينكي دي يونغ في الربلة \"ضربة صعبة\"، ومحدّدش مدة الغياب. ESPN نقلت عن مصادر إنه غالبًا مش هيرجع قبل يناير. برنال وإسبارت وبارجي كمان غايبين، وبالدي محل شك.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-   "photo": "simeone"
+   "photo": "flick"
   },
   {
    "id": 2,
@@ -725,7 +800,7 @@
    "summary": "فليك أعلن قائمة من 22 لاعب لمباراة الليلة. بالدي اتعافى من التواء الكاحل وهيكون متاح. فيرمين لوبيز موقوف، ودي يونغ وبرنال مصابين، وبارجي وإسبارت غايبين لمدة أطول.",
    "source": "موقع النادي الرسمي",
    "href": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
-   "photo": "dejong"
+   "photo": "fermin"
   },
   {
    "id": 3,
@@ -1365,7 +1440,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG"
   }
  },
- "updatedAt": "2026-12-02T17:53:42.535Z",
+ "updatedAt": "2026-12-02T18:02:20.125Z",
  "stories": [
   {
    "id": 1,
