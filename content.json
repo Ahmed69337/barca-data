@@ -1,5 +1,5 @@
 {
- "CHECKED": "الأربعاء  2 ديسمبر 2026 في 9:02 م بتوقيت مكة",
+ "CHECKED": "الأربعاء  2 ديسمبر 2026 في 9:03 م بتوقيت مكة",
  "sources": {
   "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
   "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
@@ -17,6 +17,16 @@
   "انتقالات (إشاعة)"
  ],
  "news": [
+  {
+   "id": 73,
+   "category": "الفريق",
+   "title": "اليويفا بيغرّم برشلونة بسبب التأخير في النزول للملعب",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "حسب موندو ديبورتيفو، اليويفا كان أشد مع برشلونة من باريس سان جيرمان في الغرامات، بسبب تأخره في دخول الملعب قدام باريس وقدام أستون فيلا في كامب نو.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258432/barca-recibe-multa-uefa-impuntualidad-psg-motosierra.html",
+   "photo": "campnou"
+  },
   {
    "id": 72,
    "category": "انتقالات (إشاعة)",
@@ -1440,7 +1450,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG"
   }
  },
- "updatedAt": "2026-12-02T18:02:20.125Z",
+ "updatedAt": "2026-12-02T18:03:57.881Z",
  "stories": [
   {
    "id": 1,
