@@ -1,0 +1,1473 @@
+{
+ "CHECKED": "اتحدّث يوم الأربعاء 2 ديسمبر 2026 الساعة 5:02 م بتوقيت القاهرة",
+ "sources": {
+  "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
+  "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
+  "results": "https://www.fcbarcelona.com/en/football/first-team/results",
+  "december": "https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play",
+  "espn": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
+  "blaugranes": "https://www.barcablaugranes.com/barcelona-la-liga/139339/deportivo-barcelona-la-liga-final-score-match-report-recap-reactions",
+  "fanline": "https://fanline.io/news/la-liga-matchday-14-round-up-2026-27/"
+ },
+ "newsCategories": [
+  "الكل",
+  "الفريق",
+  "الإصابات",
+  "مباريات",
+  "انتقالات (إشاعة)"
+ ],
+ "news": [
+  {
+   "id": 13,
+   "category": "الفريق",
+   "title": "لابورتا يرد على ريال مدريد قبل ماتش أتلتيكو",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "حسب Yahoo Sports، رئيس برشلونة لابورتا قال لريال مدريد يسيب برشلونة في حاله، وعلق على واقعة ضربة جزاء بيلينغهام قبل مباراة أتلتيكو.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/laporta-tells-real-madrid-leave-145900621.html",
+   "photo": "flick"
+  },
+  {
+   "id": 14,
+   "category": "الفريق",
+   "title": "لابورتا للمدريديين: كل واحد يشيل همّ نفسه",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Mundo Deportivo نقلت رد لابورتا على ريال مدريد، وإنه طلب إن كل طرف يهتم بشؤونه ويسيبهم في حالهم.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258358/laporta-responde-madrid-palo-aguante-vela-dejen-paz.html",
+   "photo": "flick"
+  },
+  {
+   "id": 15,
+   "category": "الإصابات",
+   "title": "دفاع برشلونة مصاب، وفليك مش قادر يريّح لاعب أساسي",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Yahoo Sports بتقول إن غيابات الدفاع بتخلي فليك مضطر يعتمد على جيرارد مارتين، اللي كان واثق في تطوره وقت الصيف.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/barcelona-defensive-injuries-leave-hansi-132000264.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 16,
+   "category": "الإصابات",
+   "title": "دي يونغ مصاب في الربلة ويغيب عن أتلتيكو وسيتي",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Football España بتقول إن دي يونغ أصيب في الجزء الداخلي من ربلة الساق اليسرى، وهيغيب عن الماتشين، وده بيقصّر الاختيارات في الوسط.",
+   "source": "Football España",
+   "href": "https://www.football-espana.net/2026/12/02/de-jong-calf-injury-leaves-barcelona-short-in-midfield-for-atletico-and-manchester-city",
+   "photo": "dejong"
+  },
+  {
+   "id": 17,
+   "category": "الفريق",
+   "title": "مدافع سابق: مشروع فليك محتاج شجاعة",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Yahoo Sports نقلت كلام مدافع سابق في برشلونة بيمدح أسلوب فليك، وبينبّه لمخاطر أسلوب اللعب في دوري الأبطال.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/former-barcelona-defender-praises-flick-130000820.html",
+   "photo": "flick"
+  },
+  {
+   "id": 18,
+   "category": "مباريات",
+   "title": "هل برشلونة لازم يخاف أتلتيكو أكتر من ريال مدريد؟",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "The Athletic بتحلل مباراة الليلة. أتلتيكو خسر 2-1 قدام برشلونة الشهر اللي فات، لكن في أسباب تخلي الفريق حذر قبل الإعادة على كامب نو.",
+   "source": "The Athletic",
+   "href": "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
+   "photo": "pedri"
+  },
+  {
+   "id": 19,
+   "category": "الفريق",
+   "title": "The Athletic: إيه اللي لسه ناقص ريال مدريد؟",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "بعد خسارة ريال قدام ألافيس، بقى متأخر 6 نقاط عن برشلونة في الليجا. المقال بيحلل مشاكل الفريق تحت قيادة مورينيو.",
+   "source": "The Athletic",
+   "href": "https://www.nytimes.com/athletic/7828356/2026/12/02/real-madrid-la-liga-mourinho-real-sociedad-alaves/",
+   "photo": "flick"
+  },
+  {
+   "id": 20,
+   "category": "الفريق",
+   "title": "نيمار بيتكلم عن النزاع القانوني مع إدارة برشلونة",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Managing Barça بتقول إن نيمار كسر صمته وحكى وجهة نظره في النزاع القانوني مع إدارة النادي.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/news/neymar-opens-up-on-legal-battle-with-barcelona-board/",
+   "photo": "terstegen"
+  },
+  {
+   "id": 21,
+   "category": "الفريق",
+   "title": "نيمار يتكلم عن أموال الهلال ومحاولة العودة لبرشلونة",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "RT عربي نقلت تصريحات نيمار عن انتقاله للهلال السعودي صيف 2023، وإنه حاول يرجع لبرشلونة.",
+   "source": "RT عربي",
+   "href": "https://rtarabic.com/sport/1859471-%D8%A8%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%88%D8%B6%D8%AD%D9%83%D8%A9-%D8%B9%D8%B1%D9%8A%D8%B6%D8%A9-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/",
+   "photo": "terstegen"
+  },
+  {
+   "id": 22,
+   "category": "الفريق",
+   "title": "نيمار: ماكنتش عايز أسيب برشلونة",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo نقلت تصريح نيمار إنه ماكانش عايز يمشي من برشلونة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258085/neymar-nunca-quise-irme-barca.html",
+   "photo": "terstegen"
+  },
+  {
+   "id": 23,
+   "category": "الفريق",
+   "title": "نيمار يحكي أسباب رحيله عن برشلونة وخلافه مع مبابي",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "CNN بالعربية بتقول إن نيمار كشف سبب رحيله عن برشلونة لباريس سان جيرمان سنة 2017، وتكلم عن علاقته بمبابي وانضمامه للهلال.",
+   "source": "CNN بالعربية",
+   "href": "https://arabic.cnn.com/sport/article/2026/12/01/neymar-mbappe-al-hilal",
+   "photo": "terstegen"
+  },
+  {
+   "id": 24,
+   "category": "الفريق",
+   "title": "نيمار: رحلت وثنائي هجومي مشهور لسه موجود",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Managing Barça بتنقل كلام نيمار عن مغادرته برشلونة، والفريق كان لسه فيه ثنائي هجومي من أشهر ثنائيات النادي.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/news/neymar-breaks-silence-on-barcelona-exit/",
+   "photo": "terstegen"
+  },
+  {
+   "id": 25,
+   "category": "الفريق",
+   "title": "لاعب وسط برشلونة يفوز بجائزة نوفمبر في الليجا",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Managing Barça بتقول إن لاعب وسط من برشلونة توّج بجائزة أفضل لاعب في شهر نوفمبر من رابطة الليجا بعد شهر ممتاز.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/news/barcelona-midfielder-officially-wins-2026-november-la-liga-award/",
+   "photo": "pedri"
+  },
+  {
+   "id": 26,
+   "category": "الفريق",
+   "title": "رسميًا: بيتو يجدد مع برشلونة لحد 2029",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Mundo Deportivo أعلنت تجديد بيتو مع برشلونة لحد 2029.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258323/oficial-pito-renueva-barca-2029.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 27,
+   "category": "مباريات",
+   "title": "لجنة الحكام: كان لازم ضربة جزاء على أوباميانغ في ماتش ديبورتيفو",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo نقلت إن لجنة الحكام ترى إن حكم ماتش ديبورتيفو وبرشلونة كان لازم يحتسب ضربة جزاء لبرشلونة بسبب لمسة يد لأوباميانغ.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258059/cta-indica-penalti-manos-aubameyang-deportivo-barca.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 28,
+   "category": "مباريات",
+   "title": "أوباميانغ يبرر احتفاله بهدفه قدام برشلونة",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo نقلت تبرير أوباميانغ لاحتفاله بعد هدفه في مرمى برشلونة ضد ناديه السابق.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257705/aubameyang-justifica-celebrar-gol-barca.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 29,
+   "category": "الإصابات",
+   "title": "فليك قلقان: دي يونغ ممكن يكون مصاب",
+   "date": "الأحد 29 نوفمبر",
+   "summary": "Mundo Deportivo نقلت قول فليك بعد ماتش ديبورتيفو إنه يعتقد إن دي يونغ مصاب.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257068/flick-alerta-creo-jong-lesionado.html",
+   "photo": "dejong"
+  },
+  {
+   "id": 30,
+   "category": "الإصابات",
+   "title": "برشلونة يعلن رسميًا إصابة دي يونغ",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo بتقول إن النادي أعلن رسميًا عن إصابة دي يونغ.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257837/barca-confirma-lesion-jong-gemelo-interno.html",
+   "photo": "dejong"
+  },
+  {
+   "id": 31,
+   "category": "الإصابات",
+   "title": "دي يونغ بره الملاعب لحد 2027",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "عنوان Mundo Deportivo: دي يونغ غايب حتى 2027. التفاصيل في المقال.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html",
+   "photo": "dejong"
+  },
+  {
+   "id": 32,
+   "category": "الإصابات",
+   "title": "تأكيد غياب بيرنال، وما زال خارج التدريبات",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo بتقول إن غياب بيرنال اتأكد، وإنه لسه ما رجعش يتدرب.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257777/bernal-no-entrena-recibir-atletico.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 33,
+   "category": "مباريات",
+   "title": "فليك يفكر في رودري أساسي ويتكلم عن غيابات الفريق",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo نقلت إن فليك شايف رودري ممكن يبدأ، وتكلم عن حالة المصابين في الفريق.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257896/flick-ve-rodri-titular-analiza-enfermeria-cule.html",
+   "photo": "flick"
+  },
+  {
+   "id": 34,
+   "category": "الفريق",
+   "title": "فليك: بحترم شغل سيميوني جدًا",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo نقلت كلام فليك عن احترامه لشغل مدرب أتلتيكو قبل ماتش الليلة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257889/flick-respeto-trabajo-haciendo-simeone.html",
+   "photo": "flick"
+  },
+  {
+   "id": 35,
+   "category": "الفريق",
+   "title": "فليك: قصة خوليان ألفاريز بقت من الماضي",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo نقلت إن فليك اعتبر قضية ألفاريز ماضي، وركز في كلامه على رافينيا ووصفه بإنه مذهل.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257874/flick-califica-caso-julian-pasado-centra-raphinha-increible.html",
+   "photo": "flick"
+  },
+  {
+   "id": 36,
+   "category": "مباريات",
+   "title": "التشكيل المتوقع لبرشلونة قدام أتلتيكو",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "عنوان Mundo Deportivo: التشكيل المتوقع. التشكيلة الرسمية بتظهر قبل الماتش.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257902/flick-probo-once-cambio-recibir-atletico.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 37,
+   "category": "مباريات",
+   "title": "مفاتيح ماتش برشلونة وأتلتيكو من لوبو كاراسكو",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Mundo Deportivo نشرت قراءة المحلل لوبو كاراسكو للمباراة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004257996/claves-barca-atletico-lobo-carrasco.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 38,
+   "category": "مباريات",
+   "title": "برشلونة يدور على ضربة جديدة في الليجا قدام أتلتيكو",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Mundo Deportivo بتقول إن برشلونة بيدخل الماتش عشان يوسع الفارق، وإن وجود ألفاريز في الكامب نو ليه حساسية خاصة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258114/barca-dar-golpe-liga-atletico-morbo-julian-alvarez.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 39,
+   "category": "مباريات",
+   "title": "تحديد حكم ماتش برشلونة وأتلتيكو",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo ذكرت إن الحكم اتحدد لماتش الأربعاء، والموضوع فيه حساسية بين الناديين.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257898/hay-colegiado-barca-atletico-madrid-miercoles.html",
+   "photo": "flick"
+  },
+  {
+   "id": 40,
+   "category": "الفريق",
+   "title": "مؤتمر فليك صحفي: تغطية مباشرة",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo غطت مؤتمر فليك قبل ماتش أتلتيكو لحظة بلحظة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257280/rueda-prensa-flick-directo-ultima-hora-fc-barcelona.html",
+   "photo": "flick"
+  },
+  {
+   "id": 41,
+   "category": "الفريق",
+   "title": "بيدري: قائد بشكل تقليدي بيستعيد الكورة",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo بتتكلم عن دور بيدري كقائد في الوسط، وإنه بيسترجع الكورة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257717/pedri-lider-tradicional-recupera-cuero.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 42,
+   "category": "الفريق",
+   "title": "لامين يتصدر التمريرات الحاسمة في كبرى الدوريات",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Mundo Deportivo بتقول إن لامين يامال يتصدر صنع الأهداف في الدوريات الأوروبية الكبرى.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257545/lamine-lidera-pase-gol-grandes-ligas-europeas.html",
+   "photo": "yamal"
+  },
+  {
+   "id": 43,
+   "category": "الفريق",
+   "title": "لامين: دوري الأبطال هو اللقب اللي هنقاتل عليه",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo نقلت تصريح يامال إن الفريق هيقاتل على لقب دوري الأبطال.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257414/lamine-yamal.html",
+   "photo": "yamal"
+  },
+  {
+   "id": 44,
+   "category": "الفريق",
+   "title": "لامين يكشف هدفه بعد جايزتين",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "RT عربي بتقول إن يامال تكلم عن الهدف اللي هيقاتل عشانه بعد ما فاز بجايزتين.",
+   "source": "RT عربي",
+   "href": "https://rtarabic.com/sport/1859393-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%AA%D9%8A%D9%86-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%B0%D9%8A-%D8%B3%D9%8A%D9%82%D8%A7%D8%AA%D9%84-%D9%85%D9%86-%D8%A3%D8%AC%D9%84%D9%87/",
+   "photo": "yamal"
+  },
+  {
+   "id": 45,
+   "category": "الفريق",
+   "title": "رافينيا بيتصدر ترتيب الحذاء الذهبي بوتيرة ميسي ورونالدو",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo بتقول إن رافينيا بيقود سباق الحذاء الذهبي بمعدل بيذكر بميسي وكريستيانو.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257550/raphinha-vuela-bota-oro.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 46,
+   "category": "الفريق",
+   "title": "رافينيا أفضل من ميسي وكريستيانو وكل أوروبا في الأرقام",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "عنوان Mundo Deportivo عن أرقام رافينيا هذا الموسم. المقال فيه المقارنة بالتفصيل.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257306/raphinha-messi-cristiano-toda-europa.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 47,
+   "category": "الفريق",
+   "title": "في البرازيل مبهورين برافينيا",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo بتنقل اهتمام الإعلام البرازيلي برافينيا وأدائه.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257375/brasil-alucinan-raphinha-barca.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 48,
+   "category": "مباريات",
+   "title": "رافينيا بعد الهاتريك: ببدأ أحب التسجيل",
+   "date": "الأحد 29 نوفمبر",
+   "summary": "Mundo Deportivo نقلت تصريح رافينيا بعد هاتريك ديبورتيفو.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257074/raphinha-hat-trick-perfecto-le-cogiendo-gusto-goles.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 49,
+   "category": "مباريات",
+   "title": "هاتريك رافينيا يبعده في صدارة الهدافين",
+   "date": "الأحد 29 نوفمبر",
+   "summary": "Mundo Deportivo بتقول إن هاتريك ديبورتيفو زوّد فارقه في سباق البيتشيتشي.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257040/raphinha-recupera-gol-distanciarse-pichichi-superar-ronaldinho.html",
+   "photo": "raphinha"
+  },
+  {
+   "id": 50,
+   "category": "مباريات",
+   "title": "BBC: هاتريك رافينيا في فوز برشلونة الكبير",
+   "date": "الأحد 29 نوفمبر",
+   "summary": "BBC Sport بتقول إن رافينيا سجل هاتريك في فوز برشلونة الكبير على ديبورتيفو.",
+   "source": "BBC Sport",
+   "href": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+   "photo": "raphinha"
+  },
+  {
+   "id": 51,
+   "category": "مباريات",
+   "title": "الجارديان: برشلونة يكتسح ديبورتيفو ودورتموند يخسر",
+   "date": "الأحد 29 نوفمبر",
+   "summary": "ملخص أوروبي من The Guardian لجولة نهاية الأسبوع، وفيه فوز برشلونة الكبير على ديبورتيفو.",
+   "source": "The Guardian",
+   "href": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+   "photo": "raphinha"
+  },
+  {
+   "id": 52,
+   "category": "مباريات",
+   "title": "أولمو يرجع أساسي ويسجل برأسه لأول مرة",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo بتقول إن داني أولمو رجع أساسي وسجل هدف برأسه.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257208/inteligencia-olmo-volvio-mandar-coruna.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 53,
+   "category": "مباريات",
+   "title": "جوان جارسيا يتألق في ريازور وينتقد نفسه",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo نقلت إن جوان جارسيا تألق في الفوز الكبير على ديبورتيفو واعترف بأخطاء.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257369/joan-garcia-brillo-goleada-azulgrana.html",
+   "photo": "terstegen"
+  },
+  {
+   "id": 54,
+   "category": "الفريق",
+   "title": "برشلونة في طريقه لتحطيم أرقام قياسية في التهديف",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "عنوان Mundo Deportivo: الفريق ماشي في اتجاه كسر أرقام الأهداف. الأرقام في المقال.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257132/brutal-barca-camino-destrozar-todos-records-goles.html",
+   "photo": "lewandowski"
+  },
+  {
+   "id": 55,
+   "category": "الفريق",
+   "title": "غرامة من اليويفا على برشلونة",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo نقلت خبر غرامة اليويفا على برشلونة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257610/multa-uefa-barca.html",
+   "photo": "flick"
+  },
+  {
+   "id": 56,
+   "category": "الفريق",
+   "title": "تسمية منصة الصحافة في كامب نو \"تريبونا بويال\"",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo بتقول إن منصة الصحافة في ملعب كامب نو هتتسمى \"تريبونا بويال\".",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 57,
+   "category": "مباريات",
+   "title": "تحديد موعد ماتش برشلونة وريال سوسيداد",
+   "date": "الاثنين 30 نوفمبر",
+   "summary": "Mundo Deportivo بتقول إن موعد ماتش برشلونة وريال سوسيداد اتحدد.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
+   "photo": "flick"
+  },
+  {
+   "id": 58,
+   "category": "الفريق",
+   "title": "ريال مدريد وبرشلونة يتفاوضا على جولة أمريكا الشمالية 2027",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "The Athletic بتقول إن الناديين في مفاوضات على جولة تحضيرية في أمريكا الشمالية سنة 2027.",
+   "source": "The Athletic",
+   "href": "https://www.nytimes.com/athletic/7827641/2026/12/01/real-madrid-barcelona-pre-season-2027-north-america/",
+   "photo": "flick"
+  },
+  {
+   "id": 59,
+   "category": "الفريق",
+   "title": "برشلونة يدافع عن مصالحه بعد تعليقات رئيس ريال",
+   "date": "الأربعاء 25 نوفمبر",
+   "summary": "The Athletic بتقول إن برشلونة هيدافع عن مصالحه بعد تأكيد بيريز على تصريحاته حول قضية نيجريرا.",
+   "source": "The Athletic",
+   "href": "https://www.nytimes.com/athletic/7810354/2026/11/25/barcelona-florentino-perez-real-madrid-negreira/",
+   "photo": "flick"
+  },
+  {
+   "id": 60,
+   "category": "الفريق",
+   "title": "هل في مكان لجافي في برشلونة؟",
+   "date": "الأربعاء 25 نوفمبر",
+   "summary": "The Athletic بتحلل موقف جافي ومكانه في الفريق. وفي Mundo Deportivo مقالات عن فرصه ليكون محوري.",
+   "source": "The Athletic",
+   "href": "https://www.nytimes.com/athletic/7808941/2026/11/25/barcelona-gavi-future-flick-champions-league/",
+   "photo": "pedri"
+  },
+  {
+   "id": 61,
+   "category": "مباريات",
+   "title": "جوردون يقود برشلونة للفوز 4-1 في باكو من غير يامال",
+   "date": "الخميس 26 نوفمبر",
+   "summary": "Football España بتقول إن جوردون سجل هدفين في فوز برشلونة 4-1 على صباح، والفريق لعب بتغييرات من غير لامين.",
+   "source": "Football España",
+   "href": "https://www.football-espana.net/2026/11/26/gordon-double-leads-rotated-barcelona-to-4-1-win-in-baku-without-lamine-yamal",
+   "photo": "raphinha"
+  },
+  {
+   "id": 62,
+   "category": "مباريات",
+   "title": "الجارديان: جوردون يقود اكتساح برشلونة في دوري الأبطال",
+   "date": "الأربعاء 25 نوفمبر",
+   "summary": "The Guardian بتغطي جولة دوري الأبطال، وفيها فوز برشلونة بقيادة جوردون.",
+   "source": "The Guardian",
+   "href": "https://www.theguardian.com/football/2026/nov/25/champions-league-barcelona-psg-roma-lille-bayern-munich-villarreal",
+   "photo": "raphinha"
+  },
+  {
+   "id": 63,
+   "category": "انتقالات (إشاعة)",
+   "title": "برشلونة يراقب ظهير برازيلي صغير",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "حسب Yahoo Sports، تقرير من SPORT بيقول إن برشلونة بيتابع الظهير ريان أوغوستو (19 سنة) في براغانتينو. تقرير مش مؤكد.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/barcelona-scout-15-million-rated-142000495.html",
+   "photo": "pedri"
+  },
+  {
+   "id": 64,
+   "category": "انتقالات (إشاعة)",
+   "title": "تقرير ألماني: باريس يضم أديمي لقائمته في يناير",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Yahoo Sports نقلت تقرير عن موقع ألماني إن أديمي ممكن يكون هدف لباريس في يناير. مجرد تقرير.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-forward-january-140000037.html",
+   "photo": "lewandowski"
+  },
+  {
+   "id": 65,
+   "category": "انتقالات (إشاعة)",
+   "title": "تقارير: باريس يتحرك لضم مهاجم من برشلونة في يناير",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Managing Barça بتنقل تقارير عن اهتمام باريس بمهاجم في برشلونة. مجرد تقارير ومش مؤكدة.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/transfer-news/psg-plot-bold-january-move-for-barcelona-attacker/",
+   "photo": "lewandowski"
+  },
+  {
+   "id": 66,
+   "category": "انتقالات (إشاعة)",
+   "title": "إشاعات: مهاجم بورنموث على رادار برشلونة",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Managing Barça بتقول إن مهاجم بورنموث مرتبط بانتقال لبرشلونة. إشاعة.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/transfer-news/e100m-bournemouth-attacker-linked-with-barcelona-move-3/",
+   "photo": "lewandowski"
+  },
+  {
+   "id": 67,
+   "category": "انتقالات (إشاعة)",
+   "title": "ليفربول ينافس برشلونة على مدافع إنتر (إشاعة)",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "المصري اليوم بتنقل تقارير إن ليفربول بيزاحم برشلونة على صفقة مدافع إنتر. إشاعة.",
+   "source": "المصري اليوم",
+   "href": "https://www.almasryalyoum.com/news/details/4426260",
+   "photo": "terstegen"
+  },
+  {
+   "id": 68,
+   "category": "انتقالات (إشاعة)",
+   "title": "تقرير: فان دايك راحل وبرشلونة على الخط",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "FourFourTwo نقلت تقرير عن رحيل فان دايك عن ليفربول وإن برشلونة له عرض. مجرد تقرير.",
+   "source": "FourFourTwo",
+   "href": "https://www.fourfourtwo.com/transfer/liverpool-captain-virgil-van-dijk-to-leave-with-barcelona-deal-on-table-report",
+   "photo": "terstegen"
+  },
+  {
+   "id": 6,
+   "category": "الفريق",
+   "title": "ESPN: رافينيا خلّى الجماهير تنسى صفقة ألفاريز اللي فشلت",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "تقرير ESPN قبل مباراة الليلة بيقول إن محاولة ضم خوليان ألفاريز الصيف اللي فات بقت من الماضي، وإن مستوى رافينيا خلّى الجمهور مش فاكرها. وألفاريز نفسه هيكون قدام برشلونة الليلة مع أتلتيكو.",
+   "source": "ESPN",
+   "href": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
+   "photo": "raphinha"
+  },
+  {
+   "id": 7,
+   "category": "مباريات",
+   "title": "أتلتيكو هيلعب الليلة بأربع غيابات",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "موقع Managing Barça نقل إن أربعة لاعبين من أتلتيكو مدريد مؤكد غيابهم عن مباراة برشلونة، وده بيصعّب اختيارات مدرب أتلتيكو.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/news/4-atletico-madrid-players-out-of-barcelona-clash/",
+   "photo": "yamal"
+  },
+  {
+   "id": 8,
+   "category": "الفريق",
+   "title": "فليك وقرار مفاجئ في الوسط قبل أتلتيكو",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Managing Barça بيقول إن فليك اختار اختيار مفاجئ في خط الوسط للمباراة. التفاصيل في المقال الأصلي، وتشكيلة الليلة الرسمية هتظهر قبل ماتش 22:30.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/news/hansi-flick-makes-shock-midfield-choice-ahead-atletico-madrid-clash/",
+   "photo": "flick"
+  },
+  {
+   "id": 9,
+   "category": "مباريات",
+   "title": "الليلة: برشلونة يحاول يحافظ على الصدارة قدام وصيفه",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "Sporting News بتقول إن برشلونة بيقابل أتلتيكو مدريد، التاني في الترتيب، على كامب نو الليلة، وهدفه يحافظ على قوته في سباق اللقب. الموقع نشر كمان مواعيد البث (جمهور أمريكا).",
+   "source": "Sporting News",
+   "href": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+   "photo": "pedri"
+  },
+  {
+   "id": 10,
+   "category": "الإصابات",
+   "title": "CNN بالعربية: النادي يكشف طبيعة إصابة دي يونغ وغيابات الليلة",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "حسب CNN بالعربية، برشلونة أعلن عن حساباته طبيعة إصابة فرينكي دي يونغ، وأشار لغيابات الفريق قبل مباراة أتلتيكو.",
+   "source": "CNN بالعربية",
+   "href": "https://arabic.cnn.com/sport/article/2026/12/01/frenkie-de-jong-barcelona-players-atletico-match",
+   "photo": "dejong"
+  },
+  {
+   "id": 11,
+   "category": "الفريق",
+   "title": "لامين يامال بعد جايزتين: بيتكلم عن الهدف اللي هيقاتل عشانه",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "RT عربي نقلت إن لامين يامال بعد فوزه بجايزتين كشف عن الهدف اللي هيقاتل عشانه في الفترة الجاية.",
+   "source": "RT عربي",
+   "href": "https://rtarabic.com/sport/1859393-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%AA%D9%8A%D9%86-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%81-/",
+   "photo": "yamal"
+  },
+  {
+   "id": 12,
+   "category": "الفريق",
+   "title": "اليويفا يغرّم برشلونة بسبب مخالفات انضباطية",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "Managing Barça بيقول إن اليويفا فرض غرامات على برشلونة بسبب مخالفتين انضباطيتين في مباريات مرحلة الدوري من دوري الأبطال.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/news/uefa-fine-barcelona/",
+   "photo": "terstegen"
+  },
+  {
+   "id": 1,
+   "category": "الإصابات",
+   "title": "دي يونغ يغيب عن أتلتيكو وسيتي وسيلتا، وغالبًا لحد يناير",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "فليك قال إن إصابة فرينكي دي يونغ في الربلة \"ضربة صعبة\"، ومحدّدش مدة الغياب. ESPN نقلت عن مصادر إنه غالبًا مش هيرجع قبل يناير. برنال وإسبارت وبارجي كمان غايبين، وبالدي محل شك.",
+   "source": "ESPN",
+   "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
+   "photo": "dejong"
+  },
+  {
+   "id": 2,
+   "category": "الفريق",
+   "title": "رافينيا يسجل هاتريك ويرفع رصيده لـ 18 هدف في الدوري",
+   "date": "الأحد 29 نوفمبر",
+   "summary": "سجل ثلاثية كاملة في الشوط الثاني في ريازور، ويتقدم على أقرب منافس في ترتيب الهدافين (مبابي) بأربعة أهداف حسب Fanline.",
+   "source": "Fanline",
+   "href": "https://fanline.io/news/la-liga-matchday-14-round-up-2026-27/",
+   "photo": "raphinha"
+  },
+  {
+   "id": 4,
+   "category": "مباريات",
+   "title": "ديسمبر مزدحم: ست مباريات في ثلاث بطولات",
+   "date": "الثلاثاء 1 ديسمبر",
+   "summary": "ثلاث مباريات في سبعة أيام على كامب نو، بعدها رحلة مالقة ثم أول ظهور في كأس الملك يومي 15 و16 ديسمبر. قرعة دور الـ 32 يوم الجمعة 11 ديسمبر.",
+   "source": "موقع النادي الرسمي",
+   "href": "https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play",
+   "photo": "yamal"
+  },
+  {
+   "id": 5,
+   "category": "الفريق",
+   "title": "قائمة فليك لأتلتيكو: بالدي يرجع وفيرمين وبرنال ودي يونغ غايبين",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "فليك أعلن قائمة من 22 لاعب لمباراة الليلة. بالدي اتعافى من التواء الكاحل وهيكون متاح. فيرمين لوبيز موقوف، ودي يونغ وبرنال مصابين، وبارجي وإسبارت غايبين لمدة أطول.",
+   "source": "موقع النادي الرسمي",
+   "href": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
+   "photo": "pedri"
+  },
+  {
+   "id": 3,
+   "category": "مباريات",
+   "title": "الليلة: برشلونة ضد أتلتيكو مدريد، مباراة مقدمة من فبراير",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "الفوز يفتح فارق 8 نقاط على أتلتيكو الوصيف، حسب حسابات ESPN. أتلتيكو يغيب عنه روميرو ولوكمان وسورلوث، وخوليان ألفاريز متاح.",
+   "source": "ESPN",
+   "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
+   "photo": "pedri",
+   "featured": true
+  }
+ ],
+ "fixtures": [
+  {
+   "id": 1,
+   "home": "برشلونة",
+   "away": "أتلتيكو مدريد",
+   "comp": "الليجا",
+   "date": "الأربعاء 2 ديسمبر",
+   "cairo": "22:30",
+   "spain": "21:30",
+   "venue": "سبوتيفاي كامب نو",
+   "note": "مباراة مقدمة من فبراير بسبب السوبر الإسباني"
+  },
+  {
+   "id": 2,
+   "home": "برشلونة",
+   "away": "سيلتا فيغو",
+   "comp": "الجولة 15 من الليجا",
+   "date": "السبت 5 ديسمبر",
+   "cairo": "22:00",
+   "spain": "21:00",
+   "venue": "سبوتيفاي كامب نو"
+  },
+  {
+   "id": 3,
+   "home": "برشلونة",
+   "away": "مانشستر سيتي",
+   "comp": "دوري الأبطال، الجولة 6",
+   "date": "الثلاثاء 8 ديسمبر",
+   "cairo": "22:00",
+   "spain": "21:00",
+   "venue": "سبوتيفاي كامب نو"
+  },
+  {
+   "id": 4,
+   "home": "مالقة",
+   "away": "برشلونة",
+   "comp": "الجولة 16 من الليجا",
+   "date": "السبت 12 ديسمبر",
+   "cairo": "19:30",
+   "spain": "18:30",
+   "venue": "لا روساليدا"
+  },
+  {
+   "id": 5,
+   "home": "برشلونة",
+   "away": "ريال سوسيداد",
+   "comp": "الجولة 17 من الليجا",
+   "date": "السبت 19 ديسمبر",
+   "cairo": "22:00",
+   "spain": "21:00",
+   "venue": "سبوتيفاي كامب نو"
+  }
+ ],
+ "copaNote": "كأس الملك: الفريق يبدأ يومي 15 و16 ديسمبر، والخصم والموعد لسه مش معروفين (القرعة 11 ديسمبر).",
+ "januaryNote": "يناير: إسبانيول خارج الأرض يوم الأحد 3 يناير، وموعد المباراة لسه مش محدد.",
+ "results": [
+  {
+   "id": 1,
+   "home": "ديبورتيفو لا كورونيا",
+   "away": "برشلونة",
+   "score": "1 - 5",
+   "comp": "الجولة 14 من الليجا",
+   "date": "الأحد 29 نوفمبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "ملعب أبانكا ريازور، لاكورونيا",
+    "summary": "فوز كبير لبرشلونة برباعية فارق على ديبورتيفو، وتقدم 5 نقاط في الصدارة. رافينيا سجل هاتريك (هاتريكه الثالث في الليجا الموسم ده).",
+    "scorers": [
+     "لامين يامال افتتح التسجيل بعد 85 ثانية بس، بعد لمسة من داني أولمو.",
+     "أوباميانغ عادل لديبورتيفو بعد 7 دقايق تقريبًا بعد ما خد الكرة من باو كوبارسي.",
+     "رافينيا سجل 3 أهداف، آخر اتنين قرب النهاية (الأخير بتمريرة من يامال في الوقت بدل الضائع)."
+    ],
+    "reports": [
+     {
+      "source": "BBC Sport",
+      "href": "https://www.bbc.com/sport/football/live/cm5y1p6pyxv0t"
+     },
+     {
+      "source": "Barca Blaugranes",
+      "href": "https://www.barcablaugranes.com/barcelona-la-liga/139339/deportivo-barcelona-la-liga-final-score-match-report-recap-reactions"
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "home": "صباح",
+   "away": "برشلونة",
+   "score": "1 - 4",
+   "comp": "دوري الأبطال، الجولة 5",
+   "date": "الأربعاء 25 نوفمبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "باكو، أذربيجان",
+    "summary": "فوز مريح لبرشلونة برباعية على صباح في مرحلة الدوري من دوري الأبطال.",
+    "scorers": [
+     "أنتوني جوردون سجل هدفين.",
+     "هدف لكل من أديمي وغابرييل جيسوس (حسب موقع النادي)."
+    ],
+    "reports": [
+     {
+      "source": "موقع النادي الرسمي",
+      "href": "https://www.fcbarcelona.com/en/football/first-team/news/4614625/sabah-1-4-fc-barcelona-gordon-strikes-again-in-baku"
+     },
+     {
+      "source": "BBC Sport",
+      "href": "https://www.bbc.com/sport/football/live/c674232v2gv3t"
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "home": "برشلونة",
+   "away": "فياريال",
+   "score": "3 - 2",
+   "comp": "الجولة 13 من الليجا",
+   "date": "الأحد 22 نوفمبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "سبوتيفاي كامب نو",
+    "summary": "برشلونة كان متأخر 0-2 بعد 7 دقايق، وقلب النتيجة في الشوط التاني وفاز 3-2.",
+    "scorers": [
+     "فياريال تقدم بهدفين بعد 7 دقايق (تاخون بوكانان وتاني أولواسيوي)، ويامال ضيّع ضربة جزاء.",
+     "جيرارد مارتين سجل برأسية من عرضية بيدري في الدقيقة 57.",
+     "فيرمين لوبيز عادل بعدها بـ 4 دقايق.",
+     "الهدف التالت جه من هدف عكسي لباو نافارو."
+    ],
+    "reports": [
+     {
+      "source": "ESPN",
+      "href": "https://www.espn.com/soccer/report/_/gameId/401882804"
+     }
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "home": "أتلتيكو مدريد",
+   "away": "برشلونة",
+   "score": "1 - 2",
+   "comp": "الجولة 12 من الليجا",
+   "date": "الأحد 8 نوفمبر",
+   "outcome": "فوز",
+   "detail": {
+    "summary": "برشلونة اتأخر بهدف بدري وقلب النتيجة وكسب 2-1 عند أتلتيكو، بفضل ثنائية فيرمين لوبيز.",
+    "scorers": [
+     "جولياني سيميوني افتتح التسجيل لأتلتيكو في الدقيقة 10.",
+     "فيرمين لوبيز سجل هدفين لبرشلونة، منهم هدف الفوز بعد الدقيقة 66 بتمريرة من يامال."
+    ],
+    "reports": [
+     {
+      "source": "BBC Sport",
+      "href": "https://www.bbc.com/sport/football/live/cm4g1jlw7vqlt"
+     }
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "home": "برشلونة",
+   "away": "أستون فيلا",
+   "score": "3 - 0",
+   "comp": "دوري الأبطال، الجولة 4",
+   "date": "الثلاثاء 3 نوفمبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "سبوتيفاي كامب نو",
+    "summary": "فوز 3-0 على أستون فيلا في دوري الأبطال.",
+    "scorers": [
+     "لامين يامال سجل في الدقيقة 7.",
+     "رافينيا سجل هدفين."
+    ],
+    "reports": [
+     {
+      "source": "موقع النادي الرسمي",
+      "href": "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points"
+     },
+     {
+      "source": "Opta Analyst",
+      "href": "https://theanalyst.com/articles/barcelona-vs-aston-villa-stats-uefa-champions-league-11-2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "home": "برشلونة",
+   "away": "ألافيس",
+   "score": "6 - 1",
+   "comp": "الجولة 11 من الليجا",
+   "date": "السبت 31 أكتوبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "سبوتيفاي كامب نو",
+    "summary": "فوز كبير 6-1 على ألافيس في الجولة 11.",
+    "scorers": [
+     "رافينيا سجل هدفين.",
+     "لامين يامال سجل هدفين."
+    ],
+    "reports": [
+     {
+      "source": "موقع النادي الرسمي",
+      "href": "https://www.fcbarcelona.com/en/news/4602177/fc-barcelona-6-1-alaves-thats-more-like-it"
+     }
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "home": "برشلونة",
+   "away": "ريال مدريد",
+   "score": "1 - 2",
+   "comp": "الجولة 10 من الليجا",
+   "date": "الأحد 25 أكتوبر",
+   "outcome": "خسارة",
+   "detail": {
+    "venue": "سبوتيفاي كامب نو",
+    "summary": "خسارة الكلاسيكو 1-2 على الكامب نو. كانت أول هزيمة لبرشلونة في الليجا الموسم ده.",
+    "scorers": [
+     "مبابي سجل هدفين لريال مدريد.",
+     "رافينيا عادل بعد حوالي ساعة من اللعب بتمريرة من بيدري.",
+     "يامال ضيّع فرصة سهلة للتعادل في الشوط الأول."
+    ],
+    "reports": [
+     {
+      "source": "ESPN",
+      "href": "https://www.espn.com/soccer/story/_/id/50278532/barcelona-real-madrid-live-laliga-latest-updates-commentary-score-result"
+     },
+     {
+      "source": "AP News",
+      "href": "https://apnews.com/article/yamal-mbappe-barcelona-real-madrid-clasico-98887cddd9af8c35a99b346deef78154"
+     }
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "home": "باريس سان جيرمان",
+   "away": "برشلونة",
+   "score": "4 - 2",
+   "comp": "دوري الأبطال، الجولة 3",
+   "date": "الثلاثاء 20 أكتوبر",
+   "outcome": "خسارة",
+   "detail": {
+    "venue": "بارك دي برانس، باريس",
+    "summary": "أول هزيمة لبرشلونة في الموسم. باريس سان جيرمان فاز 4-2 في مباراة مليانة أهداف.",
+    "scorers": [
+     "لوكاس هيرنانديز أعاد التقدم لباريس برأسية في الدقيقة 72.",
+     "لامين يامال عادل لبرشلونة قرب النهاية.",
+     "فيتينيا وفابيان رويز (الدقيقة 87) سجلوا قبل النهاية ليحسموا الماتش."
+    ],
+    "reports": [
+     {
+      "source": "The Guardian",
+      "href": "https://www.theguardian.com/football/2026/oct/20/paris-saint-germain-psg-barcelona-champions-league-match-report"
+     },
+     {
+      "source": "موقع النادي الرسمي",
+      "href": "https://www.fcbarcelona.com/en/football/first-team/news/4596285/paris-saint-germain-4-2-fc-barcelona-first-defeat"
+     }
+    ]
+   }
+  }
+ ],
+ "analysis": [
+  {
+   "id": 1,
+   "title": "قراءة لمباراة أتلتيكو: النقاط أهم من الفرجة",
+   "date": "الأربعاء 2 ديسمبر",
+   "intro": "برشلونة متصدر بفارق 5 نقاط عن أتلتيكو الوصيف. الفوز الليلة يخليه 8 نقاط، والتعادل أو الخسارة يرجّع السباق مفتوح.",
+   "points": [
+    "الغيابات في الوسط: دي يونغ وبرنال وفيرمين (إيقاف). فليك قال إن رودري جاهز يبدأ، والمتوقع وسط من رودري وبيدري وأولمو.",
+    "الدفاع هو نقطة النقاش: الفريق استقبل 16 هدف في 14 مباراة ليجا، وسجل 56 (أرقام فليك للـ ESPN). سيميوني قال قبل المباراة إن برشلونة استقبل أهداف كتير على ملعبه.",
+    "ألفاريز في أحسن حالاته: سجل هدفين وصنع هدفين في آخر ثلاث مباريات، وده أول ظهور له في كامب نو بعد محاولة ضمه لبرشلونة الصيف اللي فات اللي ماتمتش."
+   ],
+   "key": "رأيي: أتلتيكو مش محتاج استحواذ، يكفيه خطأ واحد في الخط الخلفي. أهم حاجة تحمي الفريق من الارتداد.",
+   "links": [
+    {
+     "label": "ESPN",
+     "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates"
+    }
+   ],
+   "photo": "pedri"
+  },
+  {
+   "id": 2,
+   "title": "ليه رافينيا هو الفرق في 2026/27؟",
+   "date": "الاثنين 30 نوفمبر",
+   "intro": "ثلاث هاتريكات في الموسم، و18 هدف في الليجا، والثلاثية الأخيرة كلها جت في الشوط الثاني في ريازور.",
+   "points": [
+    "أهدافه الثلاثة كانت بالرأس، وبالقدم اليمنى، وباليسرى. ده تنوع صعب تدافع ضده.",
+    "تمريرات يامال العرضية صنعت هدفين من الثلاثة. الجناح والمهاجم بيشتغلوا ثنائي واضح.",
+    "الفريق بعد الهدف الأول المبكر عانى دقايق قصيرة بعد التعادل، وبعدين سيطر على الكرة في نص ديبورتيفو."
+   ],
+   "key": "اللي بيخلي الفريق خطر إن مصدر الأهداف مش واحد: أولمو بالرأس، رافينيا، ويامال صانع.",
+   "photo": "yamal",
+   "links": [
+    {
+     "label": "Barca Blaugranes",
+     "href": "https://www.barcablaugranes.com/barcelona-la-liga/139339/deportivo-barcelona-la-liga-final-score-match-report-recap-reactions"
+    },
+    {
+     "label": "Fanline",
+     "href": "https://fanline.io/news/la-liga-matchday-14-round-up-2026-27/"
+    }
+   ]
+  }
+ ],
+ "photos": {
+  "dejong": {
+   "src": "photos/dejong.png",
+   "alt": "فرينكي دي يونغ بالبدلة الرسمية",
+   "pos": "50% 35%",
+   "who": "فرينكي دي يونغ",
+   "author": "AMIRI",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frenkie_De_Jong_(2025)2.png"
+  },
+  "raphinha": {
+   "src": "photos/raphinha.png",
+   "alt": "صورة بورتريه لرافينيا",
+   "pos": "50% 30%",
+   "who": "رافينيا",
+   "author": "مؤلف غير معروف",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_(2025).png"
+  },
+  "yamal": {
+   "src": "photos/yamal.jpg",
+   "alt": "لامين يامال يجري بالكرة",
+   "pos": "50% 30%",
+   "who": "لامين يامال",
+   "author": "Biso",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+  },
+  "pedri": {
+   "src": "photos/pedri.jpg",
+   "alt": "بيدري يستلم الكرة",
+   "pos": "50% 35%",
+   "who": "بيدري",
+   "author": "Biso",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri.jpg"
+  },
+  "lewandowski": {
+   "src": "photos/lewandowski.png",
+   "alt": "روبرت ليفاندوفسكي بالبدلة، صورة بالأبيض والأسود",
+   "pos": "50% 30%",
+   "who": "روبرت ليفاندوفسكي",
+   "author": "مؤلف غير معروف",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_(2025).png"
+  },
+  "flick": {
+   "src": "photos/flick.jpg",
+   "alt": "هانزي فليك في مؤتمر صحفي",
+   "pos": "50% 40%",
+   "who": "هانزي فليك",
+   "author": "JaflaumS05",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_during_a_press_conference_in_April_2025_at_FC_Barcelona.jpg"
+  },
+  "terstegen": {
+   "src": "photos/terstegen.jpg",
+   "alt": "مارك أندريه تير شتيغن بالتدريب",
+   "pos": "50% 25%",
+   "who": "تير شتيغن",
+   "author": "EKSRX",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc-Andr%C3%A9_ter_Stegen_(FC_Barcelona),_Mattias_Ekstr%C3%B6m_(EKS)_(20910648614)_(cropped).jpg"
+  },
+  "messi": {
+   "src": "photos/messi.jpg",
+   "alt": "ليونيل ميسي في مباراة",
+   "pos": "50% 20%",
+   "who": "ليونيل ميسي",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+  },
+  "xavi": {
+   "src": "photos/xavi.jpg",
+   "alt": "تشافي هيرنانديز",
+   "pos": "50% 25%",
+   "who": "تشافي",
+   "author": "Meysam Mehabadi",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Xavi,_Persepolis_vs._Al_Sadd,_20190520_02_(cropped).jpg"
+  },
+  "iniesta": {
+   "src": "photos/iniesta.jpg",
+   "alt": "أندريس إنييستا",
+   "pos": "50% 20%",
+   "who": "أندريس إنييستا",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg"
+  },
+  "cruyff": {
+   "src": "photos/cruyff.jpg",
+   "alt": "يوهان كرويف سنة 1974",
+   "pos": "50% 25%",
+   "who": "يوهان كرويف",
+   "author": "Rob Mieremet / Anefo",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg"
+  },
+  "puyol": {
+   "src": "photos/puyol.jpg",
+   "alt": "كارليس بويول",
+   "pos": "50% 25%",
+   "who": "كارليس بويول",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2020_-_Carles_Pujol.jpg"
+  },
+  "ronaldinho": {
+   "src": "photos/ronaldinho.jpg",
+   "alt": "رونالدينيو سنة 2016",
+   "pos": "50% 25%",
+   "who": "رونالدينيو",
+   "author": "Agencia de Noticias ANDES",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Ga%C3%BAcho_2016.jpg"
+  }
+ },
+ "updatedAt": "2026-12-02T17:29:39.963Z",
+ "stories": [
+  {
+   "id": 1,
+   "type": "player",
+   "title": "ميسي: الواد اللي اتكتب عقده على فوطة",
+   "sub": "لاعب",
+   "photo": "messi",
+   "paras": [
+    "ميسي وصل برشلونة وهو عنده 13 سنة وانضم لأكاديمية لا ماسيا. النادي كان متردد في الأول، لأن دكتور غدد صماء استشاروه قال إنه هيحتاج علاج هرمونات النمو، وإنهم هيدفعوا لوالده مرتب. وكمان كانوا شايفينه ولد خجول، فمش متأكدين إنه هيستقر في بلد غريبة.",
+    "المدير الرياضي وقتها كارليس ريكساك كتب التزامه بالتعاقد معه على فوطة ورق في ديسمبر 2000. القصة دي بقت من أشهر قصص النادي.",
+    "ظهر أول مرة مع الفريق الأول سنة 2004 وعمره 17 سنة. بعدها بقى أكتر لاعب في تاريخ النادي ظهورًا وتسجيلًا. في موسم 2008-09 كسب الثلاثية لأول مرة في تاريخ الكرة الإسبانية، وفي موسم 2014-15 كسب الثلاثية التانية مع سواريز ونيمار."
+   ],
+   "facts": [
+    "8 كرات ذهبية في مسيرته",
+    "أول كرة ذهبية ليه جت بعد ثلاثية 2008-09",
+    "ظهر أول مرة سنة 2004 وعمره 17 سنة"
+   ],
+   "sources": [
+    {
+     "label": "FIFA: وصول ميسي لبرشلونة",
+     "href": "https://www.fifa.com/en/news/articles/lionel-messi-barcelona-arrival"
+    },
+    {
+     "label": "ESPN: قصة الفوطة",
+     "href": "https://www.espn.com/soccer/barcelona/story/4263107/barcelonalionel-messi-and-the-napkin-oral-history-of-his-transferarranged-20-years-ago"
+    },
+    {
+     "label": "ويكيبيديا: ليونيل ميسي",
+     "href": "https://en.wikipedia.org/wiki/Lionel_Messi"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": "player",
+   "title": "تشافي: الراجل اللي كان بيمرر الكورة قبل ما تتفكر فيها",
+   "sub": "لاعب",
+   "photo": "xavi",
+   "paras": [
+    "تشافي دخل لا ماسيا وعمره 11 سنة، وظهر في الفريق الأول في أغسطس 1998 مع فان خال. فضل بعدها حوالي 17 سنة بيلعب في قلب خط الوسط.",
+    "لعب 767 مباراة رسمية مع برشلونة وسجل 85 هدف. الرقم ده كان الأعلى في تاريخ النادي لحد ما ميسي عدّاه.",
+    "مع إنييستا وبوسكيتس كوّن ثلاثي وسط ساحر، وكانوا العمود الفقري لفريق جوارديولا. في السنين من 2008 لـ 2015 كسبوا خمس بطولات دوري وتلات دوريات أبطال، منها ثلاثيتين. سنة 2015 سافر لنادي السد القطري."
+   ],
+   "facts": [
+    "767 مباراة و85 هدف مع برشلونة",
+    "تلات ألقاب دوري أبطال مع ثلاثي الوسط",
+    "أكتر لاعب إسباني تمريرات حاسمة في دوري الأبطال (30)"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: تشافي",
+     "href": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)"
+    },
+    {
+     "label": "موقع النادي: 767 ظهور",
+     "href": "https://www.fcbarcelona.com/en/news/1671809/stat-of-the-day-767-xavi-hernandezs-appearances-for-barca"
+    },
+    {
+     "label": "World Soccer: Sid Lowe",
+     "href": "https://www.worldsoccer.com/sid-lowe-columnists/xavi-spains-greatest-ever-player-363833"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "type": "player",
+   "title": "إنييستا: الهدوء اللي بيكسب الليالي الكبيرة",
+   "sub": "لاعب",
+   "photo": "iniesta",
+   "paras": [
+    "إنييستا جه لا ماسيا صغير وظهر في الفريق الأول سنة 2002 وعمره 18. بقى أساسي في موسم 2004-05 اللي اتكسب فيه الدوري.",
+    "اتعرف بتحكمه في الكورة في المساحات الضيقة وهدوئه تحت الضغط. كسب مع برشلونة 33 لقب، منها تسع بطولات دوري وأربع دوريات أبطال، وده بيخليه أكتر لاعب إسباني حصد ألقاب في التاريخ.",
+    "وأشهر لحظاته مع الفريق كانت هدف الدقيقة 93 في شباك تشيلسي سنة 2009 (اقرأ قصة المباراة في القسم ده)."
+   ],
+   "facts": [
+    "33 لقب مع برشلونة",
+    "9 بطولات دوري و4 دوريات أبطال",
+    "ظهر أول مرة سنة 2002 وعمره 18"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: أندريس إنييستا",
+     "href": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "player",
+   "title": "كرويف: الراجل اللي غيّر شكل النادي مرتين",
+   "sub": "لاعب ومدرب",
+   "photo": "cruyff",
+   "paras": [
+    "يوهان كرويف انضم لبرشلونة في أغسطس 1973 بعد مفاوضات طويلة مع أياكس. في موسمه الأول فاز الفريق بالدوري 1973-74، أول مرة منذ 14 سنة.",
+    "كرويف كسب الكرة الذهبية تلات مرات (1971 و1973 و1974)، وكان من أكبر المؤمنين بـ'الكرة الشاملة' اللي طورها ريينوس ميشيلز.",
+    "رجع بعد كده سنة 1988 مدرب. فريقه اتسمى 'دريم تيم'، وكسب أول كأس أوروبية للنادي في 1992. فلسفته في اللعب هي اللي اتبنى عليها شكل الفريق بعدها. اتوفى يوم 24 مارس 2016."
+   ],
+   "facts": [
+    "3 كرات ذهبية: 1971 و1973 و1974",
+    "أول دوري ليه مع برشلونة بعد 14 سنة انتظار",
+    "مدرب أول كأس أوروبية للنادي (1992)"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: يوهان كرويف",
+     "href": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+    },
+    {
+     "label": "موقع النادي: 40 سنة على وصوله",
+     "href": "https://www.fcbarcelona.com/en/news/1136578/40-years-since-cruyffs-arrival"
+    },
+    {
+     "label": "موقع النادي: عصر الدريم تيم",
+     "href": "https://www.fcbarcelona.com/en/news/643913/19881996-the-era-of-the-dream-team"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "type": "player",
+   "title": "بويول: القلب الأصلي للنادي",
+   "sub": "لاعب",
+   "photo": "puyol",
+   "paras": [
+    "كارليس بويول لعب مسيرته كلها مع برشلونة. اتعرف باسم 'القرش' وسط زمايله.",
+    "كان قائد الفريق من أغسطس 2004 لحد 2014، يعني حوالي عشر سنين، ولعب 593 مباراة رسمية. كسب تلات دوريات أبطال مع النادي.",
+    "مع منتخب إسبانيا لعب 100 مباراة وكسب يورو 2008 وكأس العالم 2010، وسجل هدف الفوز الوحيد في نصف نهائي كأس العالم قدام ألمانيا."
+   ],
+   "facts": [
+    "قائد الفريق من 2004 لـ 2014",
+    "593 مباراة رسمية",
+    "3 ألقاب دوري أبطال"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: كارليس بويول",
+     "href": "https://en.wikipedia.org/wiki/Carles_Puyol"
+    },
+    {
+     "label": "موقع النادي: عشر سنين قائد",
+     "href": "https://www.fcbarcelona.com/en/football/first-team/news/1667790/stat-of-the-day-10-puyols-seasons-as-captain"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "type": "player",
+   "title": "رونالدينيو: الساحر اللي صفقوا له في البرنابيو",
+   "sub": "لاعب",
+   "photo": "ronaldinho",
+   "paras": [
+    "رونالدينيو جه من باريس سان جيرمان سنة 2003. في 2004-05 كسب برشلونة الدوري، وفي الموسم اللي بعده كسب الدوري ودوري الأبطال.",
+    "في 19 نوفمبر 2005 سجل هدفين في فوز 3-0 على ريال مدريد في ملعب البرنابيو، وجمهور مدريد وقف يصفق له. كان أول لاعب برشلونة يتصفق له كده هناك من وقت مارادونا سنة 1983.",
+    "كسب الكرة الذهبية 2005، وكتير من المحللين بيقولوا إن وجوده كان بداية صحوة النادي."
+   ],
+   "facts": [
+    "الكرة الذهبية 2005",
+    "هدفين في الكلاسيكو في 19 نوفمبر 2005",
+    "لقبه: 'الساحر'"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: رونالدينيو",
+     "href": "https://en.wikipedia.org/wiki/Ronaldinho"
+    },
+    {
+     "label": "موقع النادي: التصفيق في البرنابيو",
+     "href": "https://www.fcbarcelona.com/en/football/first-team/news/1147476/on-this-day-standing-ovation-for-ronaldinho-at-santiago-bernabu"
+    },
+    {
+     "label": "UEFA: ردود الفعل",
+     "href": "https://www.uefa.com/uefachampionsleague/news/01af-0e6d17cf0eca-90f48534cc9e-1000--rave-reviews-for-ronaldinho-show/"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "type": "match",
+   "title": "الريمونتادا: 6-1 على باريس",
+   "sub": "مباراة · 8 مارس 2017",
+   "photo": "messi",
+   "paras": [
+    "خسر برشلونة 0-4 في باريس في ذهاب دور الـ 16. قبل الإياب قال لويس إنريكي: 'لو هم سجلوا أربعة، إحنا نسجل ستة'. محدش صدّقه.",
+    "الأهداف: سواريز بعد أقل من 3 دقايق، وبعدين هدف عكسي من كورزاوا بعد تمريرة خلفية من إنييستا، وبعدين ميسي من ركلة جزاء في بداية الشوط التاني. كافاني سجل لباريس في الدقيقة 62 وبقى الفريق محتاج 3 أهداف.",
+    "نيمار سجل ركلة حرة في الدقيقة 88 وبعدها ركلة جزاء، وفي آخر دقيقة من الوقت بدل الضائع مرر نيمار لسيرجي روبيرتو اللي سجل السادس. الفريق أصبح أول فريق يعوض خسارة 0-4 في بطولة أوروبية، وده أكبر عودة في تاريخ دوري الأبطال حسب UEFA."
+   ],
+   "facts": [
+    "النتيجة: 6-1 (6-5 مجموع المباراتين)",
+    "سيرجي روبيرتو سجل الهدف السادس في آخر دقيقة",
+    "أكبر عودة في تاريخ دوري الأبطال"
+   ],
+   "sources": [
+    {
+     "label": "UEFA: تقرير المباراة",
+     "href": "https://www.uefa.com/uefachampionsleague/news/0237-0e966c1b69f6-14f87a701fd9-1000--barcelona-make-history-with-stunning-comeback/"
+    },
+    {
+     "label": "The Guardian",
+     "href": "https://www.theguardian.com/football/2017/mar/08/barcelona-psg-champions-league-match-report"
+    },
+    {
+     "label": "موقع النادي: التقرير",
+     "href": "https://www.fcbarcelona.com/en/news/775237/match-report-fc-barcelona-6-1-psg-miracle-makers-6-5-aggregate"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "type": "match",
+   "title": "روما 2009: الثلاثية الأولى",
+   "sub": "مباراة · 27 مايو 2009",
+   "photo": "xavi",
+   "paras": [
+    "نهائي دوري الأبطال 2009 في الملعب الأولمبي في روما ضد مانشستر يونايتد حامل اللقب.",
+    "إيتو سجل في الدقيقة 10، وميسي أضاف الهدف التاني قبل النهاية بحوالي 20 دقيقة. الماتش خلص 2-0.",
+    "الفوز ده كمل الثلاثية (الدوري والكأس ودوري الأبطال)، وكانت أول مرة لفريق إسباني. وكمان النهائي الوحيد اللي اتقابل فيه ميسي ورونالدو."
+   ],
+   "facts": [
+    "النتيجة: 2-0 على مانشستر يونايتد",
+    "إيتو في الدقيقة 10 وميسي بعدها",
+    "أول ثلاثية في تاريخ الكرة الإسبانية"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: نهائي دوري الأبطال 2009",
+     "href": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "type": "match",
+   "title": "ستامفورد بريدج 2009: هدف الدقيقة 93",
+   "sub": "مباراة · 6 مايو 2009",
+   "photo": "iniesta",
+   "paras": [
+    "نصف نهائي دوري الأبطال 2009. تشيلسي تقدم بتسديدة جامدة من إسيان في الشوط الأول، وبرشلونة لعب بعشرة لاعبين.",
+    "سيطر تشيلسي على فترات طويلة، وبرشلونة ماسددش غير تسديدة واحدة على المرمى في الماتش كله. في الدقيقة 93 سجل إنييستا هدف التعادل 1-1.",
+    "التعادل ده وصّل برشلونة للنهائي بالهدف خارج الأرض."
+   ],
+   "facts": [
+    "النتيجة: 1-1 (برشلونة تأهل بهدف خارج الأرض)",
+    "إنييستا في الدقيقة 93",
+    "تسديدة واحدة على المرمى فقط لبرشلونة"
+   ],
+   "sources": [
+    {
+     "label": "UEFA: تقرير المباراة",
+     "href": "https://www.uefa.com/uefachampionsleague/news/01d9-0e72254a5b3a-23a74c5aeec1-1000--iniesta-late-show-shatters-chelsea/"
+    },
+    {
+     "label": "The Independent",
+     "href": "https://www.independent.co.uk/sport/football/european/iniesta-s-rocket-ruins-chelsea-s-roman-dreams-1680488.html"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": "match",
+   "title": "6-2 في البرنابيو",
+   "sub": "مباراة · 2 مايو 2009",
+   "photo": "messi",
+   "paras": [
+    "في الدوري 2008-09، فاز برشلونة 6-2 على ريال مدريد في ملعبه. جوارديولا لعب بميسي كرأس حربة وهمي.",
+    "الأهداف: هيجواين (14) ثم هنري (18) وبويول (20) وميسي (36). رد راموس (56)، وبعدها هنري (58) وميسي (75) وبيكيه (83).",
+    "هنري وميسي كل واحد سجل هدفين، وبويول وبيكيه كمان سجلوا. الفوز كان قريب من حسم اللقب."
+   ],
+   "facts": [
+    "النتيجة: 6-2",
+    "هنري وميسي: هدفين لكل واحد",
+    "جوارديولا لعب بميسي كرأس حربة وهمي"
+   ],
+   "sources": [
+    {
+     "label": "ESPN: بيانات المباراة",
+     "href": "https://www.espn.com/soccer/match/_/gameId/252775/barcelona-real-madrid"
+    },
+    {
+     "label": "elClásico.es",
+     "href": "https://elclasico.es/en/matches/2009-05-02-rm-fcb/"
+    },
+    {
+     "label": "CNN",
+     "href": "https://edition.cnn.com/2009/SPORT/football/05/02/spain.barca/index.html"
+    },
+    {
+     "label": "موقع النادي: بعد 10 سنين",
+     "href": "https://www.fcbarcelona.com/en/news/1205417/ten-years-since-6-2-win-at-bernabeu"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "type": "match",
+   "title": "ويمبلي 1992: أول كأس أوروبية",
+   "sub": "مباراة · 20 مايو 1992",
+   "photo": "cruyff",
+   "paras": [
+    "نهائي كأس الأندية الأوروبية في ويمبلي ضد سامبدوريا الإيطالي. الماتش انتهى 1-0 بعد وقت إضافي بهدف رونالد كومان من ضربة حرة.",
+    "كان ده أول لقب أوروبي للنادي في البطولة، بعد خسارتين في النهائي قدام بنفيكا 1961 وستيوا بوخارست 1986.",
+    "المدرب كان كرويف، والفريق عُرف باسم 'دريم تيم'. وفي نفس السنة اتنظمت الأولمبياد في برشلونة."
+   ],
+   "facts": [
+    "النتيجة: 1-0 بعد وقت إضافي",
+    "كومان من ضربة حرة",
+    "أول كأس أوروبية في تاريخ النادي"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: نهائي 1992",
+     "href": "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    },
+    {
+     "label": "موقع النادي: عصر الدريم تيم",
+     "href": "https://www.fcbarcelona.com/en/news/643913/19881996-the-era-of-the-dream-team"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "type": "match",
+   "title": "برلين 2015: الثلاثية التانية",
+   "sub": "مباراة · 6 يونيو 2015",
+   "photo": "messi",
+   "paras": [
+    "نهائي دوري الأبطال 2015 في الملعب الأولمبي في برلين ضد يوفنتوس. الفريقين كانوا بيدوروا على ثلاثية.",
+    "راكيتيتش سجل بعد 4 دقايق. يوفنتوس عادل بعد 10 دقايق من بداية الشوط التاني بهدف موراتا. سواريز رجّع التقدم في الدقيقة 68، ونيمار أكد الفوز في آخر لمسة في الماتش.",
+    "النتيجة 3-1، ودي كانت الثلاثية التانية في تاريخ النادي بعد 2009."
+   ],
+   "facts": [
+    "النتيجة: 3-1 على يوفنتوس",
+    "راكيتيتش وسواريز ونيمار",
+    "الثلاثية التانية في تاريخ النادي"
+   ],
+   "sources": [
+    {
+     "label": "ويكيبيديا: نهائي دوري الأبطال 2015",
+     "href": "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final"
+    }
+   ]
+  }
+ ]
+}
