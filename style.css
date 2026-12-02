@@ -104,3 +104,4 @@ a.rlink .e,a.rep .e{margin-inline-end:6px}a.rep{text-decoration:none;color:inher
 .pp{position:absolute;transform:translate(-50%,-50%);width:23%;text-align:center;direction:rtl}.pp i{display:block;width:22px;height:22px;margin:0 auto 2px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}.pp.hm i{background:linear-gradient(90deg,#004D98 50%,#A50044 50%)}.pp.aw i{background:repeating-linear-gradient(90deg,#d62828 0 4px,#fff 4px 8px)}
 .pp span{display:block;color:#fff;font-size:10.5px;line-height:1.25;font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.8)}
 .pt{position:absolute;left:8px;font-size:11px;font-weight:700;color:#fff;background:rgba(0,0,0,.35);padding:2px 8px;border-radius:8px;direction:rtl}.pt.aw{top:8px}.pt.hm{bottom:8px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
