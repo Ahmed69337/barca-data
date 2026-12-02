@@ -183,3 +183,8 @@ footer{color:#7f8cab}.srcs{color:#8a97b6}footer a{color:var(--lk)}.fl a{color:#b
 .scard{box-shadow:0 10px 26px rgba(0,0,0,.4);border:1px solid var(--line)}
 .lurow .badge{background:var(--gold);color:#10172a}
 .mm .t,.mm .t *,.mscore .big{font-family:CairoH,Cairo,system-ui,sans-serif!important}
+.lvc{background:radial-gradient(140% 160% at 100% 0,#7a0f3c 0,#0b1d4a 55%,#070c1c 90%);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:18px;box-shadow:0 18px 44px rgba(0,0,0,.5);text-align:center}
+.lvh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.lvb{display:inline-flex;gap:8px;align-items:center;background:#e0143c;color:#fff;font-weight:800;padding:4px 12px;border-radius:20px;font-size:13px}.lvb i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1s infinite}.lvs{color:var(--gold);font-weight:700}
+.lvm{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}.lvn{font-size:19px;color:#fff}.lvsc{display:flex;gap:10px;align-items:center;font-family:CairoH,Cairo,sans-serif;font-size:50px;line-height:1;color:var(--gold);direction:rtl;font-variant-numeric:tabular-nums}.lvsc em{font-style:normal;color:#fff;opacity:.6}
+.lvt{margin:12px 0 6px;min-height:34px}.lvmin{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:4px 18px;font-weight:800;font-size:20px;color:#7df0b0;font-family:CairoH,Cairo,sans-serif;animation:pulse 2s infinite}.lvmin.ht{color:var(--gold);animation:none;font-size:16px}
+.lve{list-style:none;padding:0;margin:10px 0;text-align:right;color:#d6def2;font-size:14px}.lve li{padding:5px 0;border-top:1px solid var(--line)}.lve b{color:var(--gold)}
