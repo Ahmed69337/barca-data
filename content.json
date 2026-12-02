@@ -1,5 +1,5 @@
 {
- "CHECKED": "الأربعاء  2 ديسمبر 2026 في 9:11 م بتوقيت مكة",
+ "CHECKED": "الأربعاء  2 ديسمبر 2026 في 9:12 م بتوقيت مكة",
  "sources": {
   "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
   "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
@@ -17,22 +17,6 @@
   "انتقالات (إشاعة)"
  ],
  "news": [
-  {
-   "id": 73,
-   "category": "الفريق",
-   "title": "اليويفا بيغرّم برشلونة بسبب التأخير في النزول للملعب",
-   "date": "الأربعاء 2 ديسمبر",
-   "summary": "حسب موندو ديبورتيفو، غرامة اليويفا على برشلونة بسبب التأخير في دخول الملعب قدام باريس وأستون فيلا طلعت أكبر من غرامة باريس على لافتة العنف.",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258432/barca-recibe-multa-uefa-impuntualidad-psg-motosierra.html",
-   "photo": "campnou",
-   "body": [
-    "اليويفا أعلن النهارده غرامة على برشلونة بقيمة 60 ألف يورو، حسب موندو ديبورتيفو. السبب إن الفريق اتأخر في النزول للملعب في ماتش باريس سان جيرمان وفي ماتش أستون فيلا في كامب نو.",
-    "المفارقة إن باريس نفسه اتغرّم 15 ألف يورو بس على لافتة الألتراس اللي فيها شخصية بمنشار بتقطع شعار برشلونة وعليها عبارة عن مجزرة. برشلونة كان بلّغ مندوب اليويفا عن اللافتة وقتها.",
-    "باريس اتحاسب كمان على مخالفات تانية: 10 آلاف عشان تأخير بداية الماتش، و16 ألف و250 عشان الألعاب النارية، و14 ألف و250 عشان رمي أشياء في الملعب. المجموع على النادي الفرنسي 55 ألف و500 يورو.",
-    "يعني برشلونة هيدفع أكتر من باريس في الإجمالي، والموقع بيعتبر ده مفارقة في الحالة. وحسب الخبر، الغرامة جاية لأن برشلونة كرر نفس مخالفة التأخير."
-   ]
-  },
   {
    "id": 72,
    "category": "انتقالات (إشاعة)",
@@ -76,7 +60,7 @@
    "summary": "موقع Managing Barça بينقل إن مفاوضات ضم مدافع برازيلي بقيمة 15 مليون يورو قربت تخلص. ده تقرير مش تأكيد رسمي من النادي.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/e15m-brazilian-defender-closing-in-on-barcelona-move/",
-   "photo": "campnou",
+   "photo": "campnou2",
    "body": [
     "تقرير بيقول إن برشلونة بيراقب ظهير أيمن برازيلي شاب اسمه رايان أوغوستو، 19 سنة، من ريد بول براغنتينو. السعر المتداول حوالي 15 مليون يورو.",
     "الصحفي خواكيم بييرا من دياريو سبورت هو اللي نقل الخبر. اللاعب طلع من أكاديمية براغنتينو، ولعب 15 ماتش مع الفريق الأول وصنع هدف، وبقى أساسي مع منتخب البرازيل تحت 20 سنة بـ8 ماتشات من مارس.",
@@ -145,7 +129,7 @@
    "summary": "Yahoo Sports بتقول إن غيابات الدفاع بتخلي فليك مضطر يعتمد على جيرارد مارتين، اللي كان واثق في تطوره وقت الصيف.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-defensive-injuries-leave-hansi-132000264.html",
-   "photo": "flick",
+   "photo": "flick2",
    "body": [
     "لما برشلونة قرر الصيف اللي فات ما يجيبش مدافع قلب جديد، كان ده بسبب ثقة فليك في جيرارد مارتين. دلوقتي اللاعب ده بقى مهم لدرجة إن المدرب مش لاقي فرصة يريّحه.",
     "مارتين عنده 24 سنة وكان ظهير في الأصل، واتأقلم بشكل ممتاز في قلب الدفاع. لعب 1299 دقيقة الموسم ده، وده يخليه تالت أكتر لاعب ميدان لعباً في الفريق بعد يامال (1535 دقيقة) وبيدري (1336).",
@@ -181,7 +165,7 @@
    "summary": "Yahoo Sports نقلت كلام مدافع سابق في برشلونة بيمدح أسلوب فليك، وبينبّه لمخاطر أسلوب اللعب في دوري الأبطال.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/former-barcelona-defender-praises-flick-130000820.html",
-   "photo": "flick",
+   "photo": "flick3",
    "body": [
     "سيلفينيو، المدافع البرازيلي القديم في برشلونة (من 2004 لـ2009، وكان ضمن فريق ريكارد ثم غوارديولا)، اتكلم لموقع 365Scores عن مشروع فليك وفرصه في دوري الأبطال.",
     "شايف إن عقلية برشلونة في أيامه كانت واضحة: كل واحد موجود عشان البطولات والشغل الجاد والاحتراف، مش عشان اسمه.",
@@ -208,7 +192,7 @@
    "summary": "بعد خسارة ريال قدام ألافيس، بقى متأخر 6 نقاط عن برشلونة في الليجا. المقال بيحلل مشاكل الفريق تحت قيادة مورينيو.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7828356/2026/12/02/real-madrid-la-liga-mourinho-real-sociedad-alaves/",
-   "photo": "campnou"
+   "photo": "campnou3"
   },
   {
    "id": 20,
@@ -276,7 +260,7 @@
    "summary": "Managing Barça بتقول إن لاعب وسط من برشلونة توّج بجائزة أفضل لاعب في شهر نوفمبر من رابطة الليجا بعد شهر ممتاز.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/barcelona-midfielder-officially-wins-2026-november-la-liga-award/",
-   "photo": "campnou"
+   "photo": "campnou4"
   },
   {
    "id": 26,
@@ -286,13 +270,7 @@
    "summary": "Mundo Deportivo أعلنت تجديد بيتو مع برشلونة لحد 2029.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258323/oficial-pito-renueva-barca-2029.html",
-   "photo": "campnou",
-   "body": [
-    "برشلونة جدد رسميًا عقد بيتو لحد 30 يونيو 2029، يعني سنتين زيادة على عقده اللي كان بيخلص 2027. الخبر بتاع قسم كرة الصالات في النادي حسب موندو ديبورتيفو.",
-    "بيتو لاعب البيفوت البرازيلي، وجه برشلونة صيف 2021 جاي من إنتر. بقى من أهم ركائز الفريق بفضل قدرته الهجومية ومهارته في المواجهات الفردية.",
-    "التوقيع حصل في باليه بلاوغرانا بحضور أوريلي ماس، مسؤول القسم في مجلس الإدارة، وهو وصفه بأنه لاعب له اسم عالمي وأيقونة في اللعبة من سنين.",
-    "بيتو قال إنه قرّب يكمل 8 سنين في برشلونة وإنه حاسس إنه في بيته، وعايز يستمتع بالمرحلة دي لآخرها."
-   ]
+   "photo": "campnou5"
   },
   {
    "id": 27,
@@ -302,7 +280,7 @@
    "summary": "Mundo Deportivo نقلت إن لجنة الحكام ترى إن حكم ماتش ديبورتيفو وبرشلونة كان لازم يحتسب ضربة جزاء لبرشلونة بسبب لمسة يد لأوباميانغ.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258059/cta-indica-penalti-manos-aubameyang-deportivo-barca.html",
-   "photo": "campnou"
+   "photo": "campnou6"
   },
   {
    "id": 28,
@@ -312,7 +290,7 @@
    "summary": "Mundo Deportivo نقلت تبرير أوباميانغ لاحتفاله بعد هدفه في مرمى برشلونة ضد ناديه السابق.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257705/aubameyang-justifica-celebrar-gol-barca.html",
-   "photo": "campnou"
+   "photo": "campnou7"
   },
   {
    "id": 29,
@@ -322,7 +300,7 @@
    "summary": "Mundo Deportivo نقلت قول فليك بعد ماتش ديبورتيفو إنه يعتقد إن دي يونغ مصاب.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257068/flick-alerta-creo-jong-lesionado.html",
-   "photo": "dejong"
+   "photo": "dejong2"
   },
   {
    "id": 30,
@@ -342,7 +320,7 @@
    "summary": "عنوان Mundo Deportivo: دي يونغ غايب حتى 2027. التفاصيل في المقال.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html",
-   "photo": "dejong"
+   "photo": "dejong2"
   },
   {
    "id": 32,
@@ -352,13 +330,7 @@
    "summary": "Mundo Deportivo بتقول إن غياب بيرنال اتأكد، وإنه لسه ما رجعش يتدرب.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257777/bernal-no-entrena-recibir-atletico.html",
-   "photo": "campnou",
-   "body": [
-    "موندو ديبورتيفو بتأكد إن مارك بيرنال هيغيب عن ماتش أتلتيكو، ومازال بيتدرب لوحده بعيد عن المجموعة.",
-    "فليك كان لمّح قبل كده إن بيرنال غالبًا مش هيلحق، وكان غايب كمان عن ماتش ديبورتيفو الأحد.",
-    "في المقابل بالدي اتدرب عادي ومتوقع يرجع للقائمة بعد التواء كاحل في باكو. أما دي يونغ فبعد إصابة في الربلة الداخلية هيغيب 5 لـ7 أسابيع حسب TV3، يعني للسنة الجاية.",
-    "فليك نده كمان لاعبين من الفريق الثاني: أليكس كامبوس وأوريان غورين وإيكر رودريغيز. غورين هيسد مكان فيرمين اللي بيقضي آخر ماتش إيقاف."
-   ]
+   "photo": "campnou2"
   },
   {
    "id": 33,
@@ -368,13 +340,7 @@
    "summary": "Mundo Deportivo نقلت إن فليك شايف رودري ممكن يبدأ، وتكلم عن حالة المصابين في الفريق.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257896/flick-ve-rodri-titular-analiza-enfermeria-cule.html",
-   "photo": "rodri",
-   "body": [
-    "فليك أكد في مؤتمره إن رودري جاهز يبدأ ماتش أتلتيكو، بس لسه مش معروف هيلعب كام دقيقة. هو قال بالنص تقريبًا إنه جاهز للبداية وهنشوف مدة لعبه.",
-    "عن دي يونغ، المدرب قال إن الإصابة صعبة لأن اللاعب كان في مستوى كويس وبيساعد الفريق، ومعرفش هيحتاج قد إيه، بس أكيد مش الأسبوع الجاي.",
-    "الخبر الأحسن عن مارك بيرنال: فليك بيتوقع يرجع يتدرب مع المجموعة الخميس أو الجمعة، ويبقى متاح لماتش الأسبوع اللي بعده. وصف حالته بإنها إجهاد عضلي مش إصابة كبيرة.",
-    "وعن الحارس جوان جارسيا، فليك قال إنه اتضايق في موقف ماتش فياريال لكنه بخير دلوقتي، ومدحه كلاعب وكإنسان."
-   ]
+   "photo": "rodri"
   },
   {
    "id": 34,
@@ -384,13 +350,7 @@
    "summary": "Mundo Deportivo نقلت كلام فليك عن احترامه لشغل مدرب أتلتيكو قبل ماتش الليلة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257889/flick-respeto-trabajo-haciendo-simeone.html",
-   "photo": "flick",
-   "body": [
-    "فليك قال في مؤتمر ما قبل أتلتيكو إنه بيحترم شغل سيميوني جدًا. دي المرة الـ14 اللي بيقابله فيها، ومفيش مدرب واجهه أكتر منه.",
-    "الماتش ده تاني لقاء مع أتلتيكو في تلات أسابيع تقريبًا لأن الجولة اتقدمت بسبب السوبر الإسباني. فليك شايف إن ده مش أحسن حل، بس مش في إيده يغيره.",
-    "لو برشلونة كسب، الفارق عن أتلتيكو هيوصل 8 نقط. فليك رفض يتكلم عن حسم الدوري وقال إنهم بيركزوا في كسب كل ماتش والطريق لسه طويل.",
-    "عن أتلتيكو، قال إن سيميوني غيّر أسلوبه شوية والفريق بيحاول يستحوذ أكتر. وبرّز اسمين من الجنب الشمال: غريمالدو وبايينا، وقال إنهم بيتفاهموا كويس وبيبدّلوا المراكز بمرونة."
-   ]
+   "photo": "flick4"
   },
   {
    "id": 35,
@@ -400,7 +360,7 @@
    "summary": "Mundo Deportivo نقلت إن فليك اعتبر قضية ألفاريز ماضي، وركز في كلامه على رافينيا ووصفه بإنه مذهل.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257874/flick-califica-caso-julian-pasado-centra-raphinha-increible.html",
-   "photo": "alvarez"
+   "photo": "raphinha"
   },
   {
    "id": 36,
@@ -410,13 +370,7 @@
    "summary": "عنوان Mundo Deportivo: التشكيل المتوقع. التشكيلة الرسمية بتظهر قبل الماتش.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257902/flick-probo-once-cambio-recibir-atletico.html",
-   "photo": "campnou",
-   "body": [
-    "حسب موندو ديبورتيفو، فليك غالبًا هيدخل بنفس التشكيل اللي كسب ديبورتيفو 5-1 في ريازور، مع تغيير إجباري واحد: رودري في محور الوسط مكان دي يونغ المصاب.",
-    "التشكيل المتوقع: جوان جارسيا في المرمى، وقدامه إريك غارسيا وكوبارسي وجيرارد مارتين وكانسيلو، وفي الوسط بيدري ورودري وداني أولمو، والهجوم يامال ورافينيا وجوردون.",
-    "الماتش الليلة في كامب نو الساعة 9:30 م بتوقيت إسبانيا، ولو برشلونة كسب هيبقى متقدم 8 نقط على أتلتيكو بخلاف فارق الأهداف.",
-    "الأسماء دي توقع الجريدة مش تشكيل رسمي، والتأكيد بيجي من النادي قبل الماتش."
-   ]
+   "photo": "campnou3"
   },
   {
    "id": 37,
@@ -426,7 +380,7 @@
    "summary": "Mundo Deportivo نشرت قراءة المحلل لوبو كاراسكو للمباراة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004257996/claves-barca-atletico-lobo-carrasco.html",
-   "photo": "campnou"
+   "photo": "campnou4"
   },
   {
    "id": 38,
@@ -446,13 +400,7 @@
    "summary": "Mundo Deportivo ذكرت إن الحكم اتحدد لماتش الأربعاء، والموضوع فيه حساسية بين الناديين.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257898/hay-colegiado-barca-atletico-madrid-miercoles.html",
-   "photo": "campnou",
-   "body": [
-    "اتحدد حكم ماتش برشلونة وأتلتيكو مدريد الليلة في كامب نو: خوسيه لويس مونويرا مونتيرو، وفي الفار هيبقى خافيير إغليسياس فيلانويفا.",
-    "ده الماتش الرابع اللي مونويرا بيحكم فيه الفريقين مع بعض، والحصيلة لحد دلوقتي فوزين لبرشلونة وفوز لأتلتيكو، حسب موندو ديبورتيفو.",
-    "الماتش بيتوصف بإنه مهم ممكن يأثر على شكل الدوري، لأن برشلونة متقدم بخمس نقط على أتلتيكو.",
-    "مونويرا حكم لبرشلونة 36 مرة (27 فوز و3 تعادل و6 هزايم)، وللأتلتيكو 26 مرة، وده أول ماتش ليه في الحتة دي في كامب نو الجديد."
-   ]
+   "photo": "campnou5"
   },
   {
    "id": 40,
@@ -512,7 +460,7 @@
    "summary": "Mundo Deportivo بتقول إن رافينيا بيقود سباق الحذاء الذهبي بمعدل بيذكر بميسي وكريستيانو.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257550/raphinha-vuela-bota-oro.html",
-   "photo": "raphinha"
+   "photo": "raphinha2"
   },
   {
    "id": 46,
@@ -522,7 +470,7 @@
    "summary": "عنوان Mundo Deportivo عن أرقام رافينيا هذا الموسم. المقال فيه المقارنة بالتفصيل.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257306/raphinha-messi-cristiano-toda-europa.html",
-   "photo": "raphinha2"
+   "photo": "messi"
   },
   {
    "id": 47,
@@ -542,7 +490,7 @@
    "summary": "Mundo Deportivo نقلت تصريح رافينيا بعد هاتريك ديبورتيفو.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257074/raphinha-hat-trick-perfecto-le-cogiendo-gusto-goles.html",
-   "photo": "raphinha"
+   "photo": "raphinha2"
   },
   {
    "id": 49,
@@ -562,7 +510,7 @@
    "summary": "BBC Sport بتقول إن رافينيا سجل هاتريك في فوز برشلونة الكبير على ديبورتيفو.",
    "source": "BBC Sport",
    "href": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
-   "photo": "raphinha"
+   "photo": "raphinha2"
   },
   {
    "id": 51,
@@ -572,7 +520,7 @@
    "summary": "ملخص أوروبي من The Guardian لجولة نهاية الأسبوع، وفيه فوز برشلونة الكبير على ديبورتيفو.",
    "source": "The Guardian",
    "href": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-   "photo": "campnou"
+   "photo": "campnou6"
   },
   {
    "id": 52,
@@ -592,7 +540,7 @@
    "summary": "Mundo Deportivo نقلت إن جوان جارسيا تألق في الفوز الكبير على ديبورتيفو واعترف بأخطاء.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257369/joan-garcia-brillo-goleada-azulgrana.html",
-   "photo": "campnou"
+   "photo": "campnou7"
   },
   {
    "id": 54,
@@ -612,7 +560,7 @@
    "summary": "Mundo Deportivo نقلت خبر غرامة اليويفا على برشلونة.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257610/multa-uefa-barca.html",
-   "photo": "campnou"
+   "photo": "campnou2"
   },
   {
    "id": 56,
@@ -632,7 +580,7 @@
    "summary": "Mundo Deportivo بتقول إن موعد ماتش برشلونة وريال سوسيداد اتحدد.",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
-   "photo": "campnou"
+   "photo": "campnou3"
   },
   {
    "id": 58,
@@ -642,7 +590,7 @@
    "summary": "The Athletic بتقول إن الناديين في مفاوضات على جولة تحضيرية في أمريكا الشمالية سنة 2027.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7827641/2026/12/01/real-madrid-barcelona-pre-season-2027-north-america/",
-   "photo": "campnou"
+   "photo": "campnou4"
   },
   {
    "id": 59,
@@ -652,7 +600,7 @@
    "summary": "The Athletic بتقول إن برشلونة هيدافع عن مصالحه بعد تأكيد بيريز على تصريحاته حول قضية نيجريرا.",
    "source": "The Athletic",
    "href": "https://www.nytimes.com/athletic/7810354/2026/11/25/barcelona-florentino-perez-real-madrid-negreira/",
-   "photo": "campnou"
+   "photo": "campnou5"
   },
   {
    "id": 60,
@@ -672,7 +620,7 @@
    "summary": "Football España بتقول إن جوردون سجل هدفين في فوز برشلونة 4-1 على صباح، والفريق لعب بتغييرات من غير لامين.",
    "source": "Football España",
    "href": "https://www.football-espana.net/2026/11/26/gordon-double-leads-rotated-barcelona-to-4-1-win-in-baku-without-lamine-yamal",
-   "photo": "yamal"
+   "photo": "yamalwilliams"
   },
   {
    "id": 62,
@@ -682,7 +630,7 @@
    "summary": "The Guardian بتغطي جولة دوري الأبطال، وفيها فوز برشلونة بقيادة جوردون.",
    "source": "The Guardian",
    "href": "https://www.theguardian.com/football/2026/nov/25/champions-league-barcelona-psg-roma-lille-bayern-munich-villarreal",
-   "photo": "campnou"
+   "photo": "campnou6"
   },
   {
    "id": 63,
@@ -692,7 +640,7 @@
    "summary": "حسب Yahoo Sports، تقرير من SPORT بيقول إن برشلونة بيتابع الظهير ريان أوغوستو (19 سنة) في براغانتينو. تقرير مش مؤكد.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/barcelona-scout-15-million-rated-142000495.html",
-   "photo": "campnou"
+   "photo": "campnou7"
   },
   {
    "id": 64,
@@ -702,7 +650,7 @@
    "summary": "Yahoo Sports نقلت تقرير عن موقع ألماني إن أديمي ممكن يكون هدف لباريس في يناير. مجرد تقرير.",
    "source": "Yahoo Sports",
    "href": "https://sports.yahoo.com/soccer/articles/psg-add-barcelona-forward-january-140000037.html",
-   "photo": "campnou"
+   "photo": "campnou2"
   },
   {
    "id": 65,
@@ -712,7 +660,7 @@
    "summary": "Managing Barça بتنقل تقارير عن اهتمام باريس بمهاجم في برشلونة. مجرد تقارير ومش مؤكدة.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/psg-plot-bold-january-move-for-barcelona-attacker/",
-   "photo": "campnou"
+   "photo": "campnou3"
   },
   {
    "id": 66,
@@ -722,7 +670,7 @@
    "summary": "Managing Barça بتقول إن مهاجم بورنموث مرتبط بانتقال لبرشلونة. إشاعة.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/transfer-news/e100m-bournemouth-attacker-linked-with-barcelona-move-3/",
-   "photo": "campnou"
+   "photo": "campnou4"
   },
   {
    "id": 67,
@@ -732,7 +680,7 @@
    "summary": "المصري اليوم بتنقل تقارير إن ليفربول بيزاحم برشلونة على صفقة مدافع إنتر. إشاعة.",
    "source": "المصري اليوم",
    "href": "https://www.almasryalyoum.com/news/details/4426260",
-   "photo": "campnou"
+   "photo": "campnou5"
   },
   {
    "id": 68,
@@ -742,7 +690,7 @@
    "summary": "FourFourTwo نقلت تقرير عن رحيل فان دايك عن ليفربول وإن برشلونة له عرض. مجرد تقرير.",
    "source": "FourFourTwo",
    "href": "https://www.fourfourtwo.com/transfer/liverpool-captain-virgil-van-dijk-to-leave-with-barcelona-deal-on-table-report",
-   "photo": "campnou"
+   "photo": "campnou6"
   },
   {
    "id": 6,
@@ -752,7 +700,7 @@
    "summary": "تقرير ESPN قبل مباراة الليلة بيقول إن محاولة ضم خوليان ألفاريز الصيف اللي فات بقت من الماضي، وإن مستوى رافينيا خلّى الجمهور مش فاكرها. وألفاريز نفسه هيكون قدام برشلونة الليلة مع أتلتيكو.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
-   "photo": "raphinha"
+   "photo": "alvarez"
   },
   {
    "id": 7,
@@ -762,7 +710,7 @@
    "summary": "موقع Managing Barça نقل إن أربعة لاعبين من أتلتيكو مدريد مؤكد غيابهم عن مباراة برشلونة، وده بيصعّب اختيارات مدرب أتلتيكو.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/4-atletico-madrid-players-out-of-barcelona-clash/",
-   "photo": "campnou"
+   "photo": "campnou7"
   },
   {
    "id": 8,
@@ -772,7 +720,7 @@
    "summary": "Managing Barça بيقول إن فليك اختار اختيار مفاجئ في خط الوسط للمباراة. التفاصيل في المقال الأصلي، وتشكيلة الليلة الرسمية هتظهر قبل ماتش 22:30.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/hansi-flick-makes-shock-midfield-choice-ahead-atletico-madrid-clash/",
-   "photo": "flick"
+   "photo": "flick2"
   },
   {
    "id": 9,
@@ -812,7 +760,7 @@
    "summary": "Managing Barça بيقول إن اليويفا فرض غرامات على برشلونة بسبب مخالفتين انضباطيتين في مباريات مرحلة الدوري من دوري الأبطال.",
    "source": "Managing Barça",
    "href": "https://managingbarca.com/news/uefa-fine-barcelona/",
-   "photo": "campnou"
+   "photo": "campnou2"
   },
   {
    "id": 1,
@@ -822,7 +770,7 @@
    "summary": "فليك قال إن إصابة فرينكي دي يونغ في الربلة \"ضربة صعبة\"، ومحدّدش مدة الغياب. ESPN نقلت عن مصادر إنه غالبًا مش هيرجع قبل يناير. برنال وإسبارت وبارجي كمان غايبين، وبالدي محل شك.",
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-   "photo": "flick"
+   "photo": "flick3"
   },
   {
    "id": 2,
@@ -1490,9 +1438,144 @@
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG"
+  },
+  "christensen": {
+   "src": "photos/christensen.jpg",
+   "alt": "أندرياس كريستنسن",
+   "pos": "50% 40%",
+   "who": "أندرياس كريستنسن",
+   "author": "Voltmetro",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_006.jpg"
+  },
+  "ferranspain": {
+   "src": "photos/ferranspain.jpg",
+   "alt": "فيران توريس",
+   "pos": "50% 30%",
+   "who": "فيران توريس",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-025.jpg"
+  },
+  "ferranfrance": {
+   "src": "photos/ferranfrance.jpg",
+   "alt": "فيران توريس",
+   "pos": "50% 40%",
+   "who": "فيران توريس",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-229.jpg"
+  },
+  "campnou2": {
+   "src": "photos/campnou2.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(4).JPG"
+  },
+  "campnou3": {
+   "src": "photos/campnou3.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(11).JPG"
+  },
+  "campnou4": {
+   "src": "photos/campnou4.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(16).JPG"
+  },
+  "campnou5": {
+   "src": "photos/campnou5.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(3).JPG"
+  },
+  "campnou6": {
+   "src": "photos/campnou6.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(6).JPG"
+  },
+  "campnou7": {
+   "src": "photos/campnou7.jpg",
+   "alt": "مدرجات ملعب كامب نو",
+   "pos": "50% 50%",
+   "who": "ملعب كامب نو",
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(7).JPG"
+  },
+  "flick2": {
+   "src": "photos/flick2.jpg",
+   "alt": "هانزي فليك",
+   "pos": "50% 25%",
+   "who": "هانزي فليك",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg"
+  },
+  "flick3": {
+   "src": "photos/flick3.jpg",
+   "alt": "هانزي فليك",
+   "pos": "50% 30%",
+   "who": "هانزي فليك",
+   "author": "Tomukas - Thomas Holbach",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_2006.jpg"
+  },
+  "flick4": {
+   "src": "photos/flick4.jpg",
+   "alt": "هانزي فليك",
+   "pos": "50% 30%",
+   "who": "هانزي فليك",
+   "author": "Steindy",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(01).jpg"
+  },
+  "dejong2": {
+   "src": "photos/dejong2.jpg",
+   "alt": "فرينكي دي يونغ",
+   "pos": "60% 40%",
+   "who": "فرينكي دي يونغ",
+   "author": "El Biyo",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:De_jong_Frenkie.jpg"
+  },
+  "pedri3": {
+   "src": "photos/pedri3.jpg",
+   "alt": "بيدري",
+   "pos": "50% 30%",
+   "who": "بيدري",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg"
+  },
+  "pedri4": {
+   "src": "photos/pedri4.jpg",
+   "alt": "بيدري",
+   "pos": "60% 50%",
+   "who": "بيدري",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-190.jpg"
   }
  },
- "updatedAt": "2026-12-02T18:11:15.484Z",
+ "updatedAt": "2026-12-02T18:12:06.052Z",
  "stories": [
   {
    "id": 1,
