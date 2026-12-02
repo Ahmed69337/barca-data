@@ -1,5 +1,5 @@
 {
- "CHECKED": "اتحدّث يوم الأربعاء 2 ديسمبر 2026 الساعة 7:35 م بتوقيت القاهرة",
+ "CHECKED": "اتحدّث الأربعاء 2 ديسمبر 2026 الساعة 7:38 م بتوقيت القاهرة",
  "sources": {
   "squad": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
   "schedule": "https://www.fcbarcelona.com/en/socis/desplacaments/calendari-futbol",
@@ -17,6 +17,36 @@
   "انتقالات (إشاعة)"
  ],
  "news": [
+  {
+   "id": 69,
+   "category": "الفريق",
+   "title": "بالدي يرجع لقائمة فليك قدام أتلتيكو",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "موندو ديبورتيفو بتقول إن فليك هيستعيد أليخاندرو بالدي لماتش الليلة قدام أتلتيكو مدريد، وده بيدّي الدفاع نفَس بعد الغيابات الأخيرة.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258331/novedad-recibir-atletico.html",
+   "photo": "flick"
+  },
+  {
+   "id": 70,
+   "category": "انتقالات (إشاعة)",
+   "title": "إشاعة: مدافع برازيلي بـ15 مليون يورو قرّب من برشلونة",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "موقع Managing Barça بينقل إن مفاوضات ضم مدافع برازيلي بقيمة 15 مليون يورو قربت تخلص. ده تقرير مش تأكيد رسمي من النادي.",
+   "source": "Managing Barça",
+   "href": "https://managingbarca.com/transfer-news/e15m-brazilian-defender-closing-in-on-barcelona-move/",
+   "photo": "flick"
+  },
+  {
+   "id": 71,
+   "category": "الفريق",
+   "title": "رئيس أتلتيكو: حكاية خوليان ألفاريز انتهت",
+   "date": "الأربعاء 2 ديسمبر",
+   "summary": "إنريكي سيريسو قبل ماتش الليلة قال إن الكلام عن مستقبل ألفاريز وبرشلونة خلاص بقى من الماضي وإن الوقت جه نكمّل.",
+   "source": "Yahoo Sports",
+   "href": "https://sports.yahoo.com/soccer/articles/atletico-madrid-president-insists-julian-171200247.html",
+   "photo": "flick"
+  },
   {
    "id": 13,
    "category": "الفريق",
@@ -1127,7 +1157,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Ga%C3%BAcho_2016.jpg"
   }
  },
- "updatedAt": "2026-12-02T17:35:05.214Z",
+ "updatedAt": "2026-12-02T17:37:46.371Z",
  "stories": [
   {
    "id": 1,
