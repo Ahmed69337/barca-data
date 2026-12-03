@@ -125,7 +125,8 @@ function adopt(o){if(!o||!o.news||!o.results||!o.fixtures)return false;if(D.upda
 try{var ls=localStorage.getItem('barca-remote');if(ls)adopt(JSON.parse(ls))}catch(x){}
 render();
 fetch(REMOTE+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(o){if(adopt(o)){try{localStorage.setItem('barca-remote',JSON.stringify(o))}catch(x){}var y=window.scrollY;render();window.scrollTo(0,y)}}).catch(function(){});
-setInterval(function(){if(document.hidden)return;fetch(REMOTE+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'}).then(function(r){return r.json()}).then(function(o){if(o.updatedAt&&o.updatedAt>(D.updatedAt||'')&&adopt(o)){try{localStorage.setItem('barca-remote',JSON.stringify(o))}catch(x){}var y=window.scrollY;render();window.scrollTo(0,y)}}).catch(function(){})},300000);
+var busy=0;function refresh(){if(document.hidden||busy)return;busy=1;fetch(REMOTE+'?r='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(o){busy=0;if(o.updatedAt&&o.updatedAt>(D.updatedAt||'')&&adopt(o)){try{localStorage.setItem('barca-remote',JSON.stringify(o))}catch(x){}if(/^#\/(games|search)/.test(location.hash))return;var y=window.scrollY;render();window.scrollTo(0,y)}}).catch(function(){busy=0})}
+setInterval(refresh,60000);document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh()});window.addEventListener('focus',refresh);window.addEventListener('online',refresh);
 
 setTimeout(function(){document.getElementById('splash').classList.add('hide')},/nosplash/.test(location.search)?0:900);
 if('serviceWorker' in navigator){var hadC=!!navigator.serviceWorker.controller,rl=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(hadC&&!rl){rl=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update&&r.update()}).catch(function(){})}
