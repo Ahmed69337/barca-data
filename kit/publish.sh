@@ -1,6 +1,6 @@
 #!/bin/sh
-# Usage: sh publish.sh <siteDir> <githubTokenFile>   pushes <siteDir>/content.json to github.com/Ahmed69337/barca-data (served by GitHub Pages). No Netlify deploy. Never prints the token.
-set -e; D=$1; T=$2; R=Ahmed69337/barca-data
+# Usage: sh publish.sh <siteDir> <githubTokenFile>   pushes <siteDir>/content.json to github.com/Barcatoday/barca-data (served by GitHub Pages). No Netlify deploy. Never prints the token.
+set -e; D=$1; T=$2; R=Barcatoday/barca-data
 python3 - "$D/content.json" "$T" "$R" <<'PY'
 import sys,json,base64,urllib.request
 f,t,r=sys.argv[1:4]; tok=open(t).read().strip(); raw=open(f,'rb').read(); json.loads(raw)

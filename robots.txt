@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahmed69337.github.io/barca-data/sitemap.xml
+Sitemap: https://barcatoday.github.io/barca-data/sitemap.xml

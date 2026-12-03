@@ -4,7 +4,7 @@ var LANG='ar';try{LANG=localStorage.getItem('barca-lang')==='en'?'en':'ar'}catch
 function loc(o){if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o){r[k]=loc(o[k]);if(!/_en$/.test(k)){var v=o[k+'_en'];if(v!=null&&v!==''&&!(Array.isArray(v)&&!v.length))r[k]=loc(v)}}return r}return o}
 function trNode(n){var v=n.nodeValue;if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)n.nodeValue=t}}
 function trTree(root){if(LANG!=='en'||!root)return;if(root.nodeType===3){trNode(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,4),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(trNode);var at=['aria-label','placeholder','alt','title'];(root.querySelectorAll?root.querySelectorAll('[aria-label],[placeholder],[alt],[title]'):[]).forEach(function(x){at.forEach(function(a){var v=x.getAttribute(a);if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)x.setAttribute(a,t)}})})}
-function setLang(l){LANG=l;try{localStorage.setItem('barca-lang',l)}catch(x){}var h=document.documentElement;h.lang=l;h.dir=l==='en'?'ltr':'rtl';h.classList.toggle('en',l==='en');try{var cn=document.querySelector('link[rel=canonical]'),ou=document.querySelector('meta[property="og:url"]'),u='https://ahmed69337.github.io/barca-data/'+(l==='en'?'?lang=en':'');if(cn)cn.href=u;if(ou)ou.content=u}catch(x){}document.title=l==='en'?'Barça Today | Barcelona news, fixtures, results and stories':'برشلونة اليوم | أخبار ومباريات ونتائج وقصص نادي برشلونة بالعربي'}
+function setLang(l){LANG=l;try{localStorage.setItem('barca-lang',l)}catch(x){}var h=document.documentElement;h.lang=l;h.dir=l==='en'?'ltr':'rtl';h.classList.toggle('en',l==='en');try{var cn=document.querySelector('link[rel=canonical]'),ou=document.querySelector('meta[property="og:url"]'),u='https://barcatoday.github.io/barca-data/'+(l==='en'?'?lang=en':'');if(cn)cn.href=u;if(ou)ou.content=u}catch(x){}document.title=l==='en'?'Barça Today | Barcelona news, fixtures, results and stories':'برشلونة اليوم | أخبار ومباريات ونتائج وقصص نادي برشلونة بالعربي'}
 setLang(LANG);
 function mc(f){if(f.mecca)return f.mecca;var s=f.spain||'';var p=s.split(':').map(Number);if(p.length<2||isNaN(p[0]))return '';var x=(p[0]*60+p[1]+120)%1440;return ('0'+Math.floor(x/60)).slice(-2)+':'+('0'+x%60).slice(-2)}
 var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],MN=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
@@ -135,7 +135,7 @@ function sig(o){var c={};for(var k in o)if(k!=='updatedAt'&&k!=='photos')c[k]=o[
 function idle(fn){var w=900-(Date.now()-lastSc);if(w>0)setTimeout(function(){idle(fn)},w);else fn()}
 function softRender(sb){if(sig(D)===sb)return;if(/^#\/(games|search)/.test(location.hash))return;idle(function(){var y=window.scrollY;render();window.scrollTo(0,y)})}
 window.addEventListener('hashchange',function(){SP[curKey]=lastY;curKey=location.hash||'#/';var back=!fwd;fwd=false;render();window.scrollTo(0,back?(SP[curKey]||0):0)});
-var REMOTE='https://ahmed69337.github.io/barca-data/content.json';
+var REMOTE='https://barcatoday.github.io/barca-data/content.json';
 function adopt(o){if(!o||!o.news||!o.results||!o.fixtures)return false;if(D.updatedAt&&!(o.updatedAt&&o.updatedAt>D.updatedAt))return false;var photos=Object.assign({},D.photos,o.photos||{});D=o;D.photos=photos;window.BARCA=D;return true}
 try{var ls=localStorage.getItem('barca-remote');if(ls)adopt(JSON.parse(ls))}catch(x){}
 render();
