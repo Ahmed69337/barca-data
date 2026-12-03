@@ -9,6 +9,7 @@ fonts/plex-400.woff2
 fonts/plex-600.woff2
 fonts/plex-700.woff2
 googledf9e8a590a61e953.html
+i18n.js
 icon-192.png
 icon-512.png
 icon-maskable-512.png
