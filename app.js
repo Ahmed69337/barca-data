@@ -1,6 +1,6 @@
 (function(){
 var D=window.BARCA,app=document.getElementById('app');
-var LANG='ar';try{LANG=localStorage.getItem('barca-lang')==='en'?'en':'ar'}catch(x){}
+var LANG='ar';try{LANG=localStorage.getItem('barca-lang')==='en'?'en':'ar'}catch(x){}var qm=/[?&]lang=(en|ar)/.exec(location.search);if(qm){LANG=qm[1];try{localStorage.setItem('barca-lang',LANG)}catch(x){}}
 function loc(o){if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o){r[k]=loc(o[k]);if(!/_en$/.test(k)){var v=o[k+'_en'];if(v!=null&&v!==''&&!(Array.isArray(v)&&!v.length))r[k]=loc(v)}}return r}return o}
 function trNode(n){var v=n.nodeValue;if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)n.nodeValue=t}}
 function trTree(root){if(LANG!=='en'||!root)return;if(root.nodeType===3){trNode(root);return}if(root.nodeType!==1)return;var w=document.createTreeWalker(root,4),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(trNode);var at=['aria-label','placeholder','alt','title'];(root.querySelectorAll?root.querySelectorAll('[aria-label],[placeholder],[alt],[title]'):[]).forEach(function(x){at.forEach(function(a){var v=x.getAttribute(a);if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)x.setAttribute(a,t)}})})}
