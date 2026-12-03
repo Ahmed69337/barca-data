@@ -206,3 +206,11 @@ html.en body *{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica 
 .fts{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}.fts:active{transform:scale(.96)}
 .fts.spin::before{width:11px;height:11px;background:none!important;box-shadow:none!important;border:2px solid #8a97b6;border-top-color:#2ee07a;animation:spin .7s linear infinite}
 .fts.flash{border-color:#2ee07a;background:rgba(46,224,122,.15)}.fts.err{border-color:#ff5d6c;color:#ff9aa4}
+
+/* smoothness */
+html{scroll-behavior:auto;-webkit-text-size-adjust:100%}a,button,.fts{touch-action:manipulation}
+main>*:not(.dr):not(.dov):not(.fts),main .card,main .row,main .mini{animation-duration:.28s!important}
+main>*:nth-child(n){animation-delay:0s!important}
+html.ra main>*,html.ra main .card,html.ra main .row,html.ra main .mini{animation:none!important}
+img{background:#0e1730}
+.slide,.track{will-change:transform}
