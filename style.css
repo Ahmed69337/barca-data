@@ -214,3 +214,17 @@ main>*:nth-child(n){animation-delay:0s!important}
 html.ra main>*,html.ra main .card,html.ra main .row,html.ra main .mini{animation:none!important}
 img{background:#0e1730}
 .slide,.track{will-change:transform}
+
+/* language menu */
+.lgb{width:auto;min-width:38px;padding:0 8px;gap:4px}
+.lgb::after{content:"";width:5px;height:5px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translateY(-2px);margin-inline-start:2px;flex:none}
+.lgm{position:fixed;z-index:200;min-width:220px;padding:6px;border-radius:16px;background:rgba(14,22,48,.92);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 50px rgba(0,0,0,.55);opacity:0;transform:translateY(-6px) scale(.97);transform-origin:top;transition:opacity .18s,transform .18s}
+.lgm.on{opacity:1;transform:none}
+.lgm button{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;color:#fff;font:inherit;font-size:15px;padding:11px 12px;border-radius:11px;cursor:pointer;text-align:start}
+.lgm button:active,.lgm button:hover{background:rgba(255,255,255,.09)}
+.lgm .lc{flex:none;min-width:34px;text-align:center;font-weight:800;font-size:12px;color:var(--gold);background:rgba(255,200,60,.12);border-radius:8px;padding:3px 0}
+.lgm .ln{flex:1;font-family:Plex,system-ui,sans-serif}.lgm i{font-style:normal;color:#2ee07a;width:16px;text-align:center}
+.lgm button.cur{background:rgba(0,77,152,.35)}
+html.en .tabs a,html.fr .tabs a{flex:none;min-width:0;font-size:11px;padding:9px 9px}
+html.en .top h1{font-size:18px}
+html.fr .top h1{font-size:16px;white-space:nowrap}
