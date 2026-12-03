@@ -202,3 +202,7 @@ html.en,html.en body,html.en button,html.en input,html.en select,html.en h1,html
 html.en h1,html.en h2,html.en h3{letter-spacing:-.2px}
 html.en .mm .t{font-size:28px;white-space:nowrap}html.en .mm{gap:10px}
 html.en body *{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+
+.fts{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}.fts:active{transform:scale(.96)}
+.fts.spin::before{width:11px;height:11px;background:none!important;box-shadow:none!important;border:2px solid #8a97b6;border-top-color:#2ee07a;animation:spin .7s linear infinite}
+.fts.flash{border-color:#2ee07a;background:rgba(46,224,122,.15)}.fts.err{border-color:#ff5d6c;color:#ff9aa4}
