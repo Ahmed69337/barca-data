@@ -18,6 +18,73 @@
   ],
   "news": [
     {
+      "id": 104,
+      "category": "الفريق",
+      "title": "تقرير: لويس إنريكي يطلب من ممثليه بحث ظروف عودة محتملة إلى برشلونة",
+      "date": "الجمعة 4 ديسمبر",
+      "at": "2026-12-04T07:40:00Z",
+      "summary": "ذكر تقرير أن مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه استكشاف ظروف عودة ثانية إلى برشلونة، من دون أن يعني ذلك رحيله الفوري عن باريس، في وقت يواصل النادي دعم هانسي فليك.",
+      "source": "FourFourTwo / Barca Universal / Mundo Deportivo",
+      "href": "https://sports.yahoo.com/soccer/articles/legendary-barcelona-manager-laying-groundwork-074000882.html",
+      "photo": "luisenrique",
+      "body": [
+        "ذكر تقرير لمجلة فور فور تو أن مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه بحث الظروف التي قد تسمح بعودة ثانية له إلى برشلونة، بحسب ما نقله موقع بارسا يونيفرسال.",
+        "وأشار التقرير إلى أن إنريكي (56 عامًا) يريد محادثات أولية لتحديد شروط العودة المحتملة، وأن مصادر مقربة منه تؤكد أن الهدف ليس الرحيل الفوري عن باريس سان جيرمان، بل التحضير لما بعد المرحلة الحالية.",
+        "وكان موقع الموندو ديبورتيفو قد نشر في الثاني من ديسمبر تقارير مشابهة تحدثت عن أن المدرب الإسباني طلب من وكلائه تمهيد الأرضية للعودة إلى كامب نو، وهو ما يعني أن الحديث عن مستقبله صار ملفًا مفتوحًا في الصحافة الإسبانية.",
+        "ويرتبط إنريكي بتاريخ كبير مع برشلونة، إذ لعب في صفوفه ثم دربه بين 2014 و2017 وقاد الفريق إلى الثلاثية في موسم 2014-15، وهو ما يفسر حجم الحديث عن عودته.",
+        "غير أن أي تغيير في الجهاز الفني يبقى تكهنًا حتى الآن، لأن النادي يواصل دعم هانسي فليك رغم الأسئلة حول أداء الفريق في دوري الأبطال، ولم يصدر أي تعليق رسمي من برشلونة أو باريس سان جيرمان، في وقت يحضّر فليك فريقه لمباراة سيلتا فيغو يوم السبت 5 ديسمبر."
+      ],
+      "context": [
+        "برشلونة يستقبل سيلتا فيغو يوم السبت 5 ديسمبر، الساعة 10:00 م بتوقيت القاهرة، في الجولة 15 من الدوري.",
+        "يغيب يامال عن برشلونة حتى عطلة الميلاد بسبب إصابة في العضلة الخلفية، ويغيب دي يونغ حتى 2027 بسبب إصابة عضلية."
+      ],
+      "title_en": "Report: Luis Enrique asks his representatives to explore a possible Barcelona return",
+      "summary_en": "A report says Paris Saint-Germain coach Luis Enrique has asked his representatives to explore the conditions for a second spell at Barcelona, without meaning he intends to leave Paris now, while the club continues to back Hansi Flick.",
+      "title_fr": "Rapport : Luis Enrique demande à ses représentants d'explorer un possible retour au Barça",
+      "title_arz": "تقرير: لويس إنريكي طلب من وكلائه يبحثوا ظروف رجوع تاني محتمل لبرشلونة",
+      "title_ary": "تقرير: لويس إنريكي طلب من وكلائه يقلبو على ظروف رجوع تاني محتمل لبرشلونة",
+      "title_arq": "تقرير: لويس إنريكي طلب من وكلائه يقلبو على ظروف رجوع تاني محتمل لبرشلونة",
+      "summary_fr": "Un rapport indique que l'entraîneur du PSG, Luis Enrique, a demandé à ses représentants d'explorer les conditions d'un second passage au Barça, sans que cela signifie un départ immédiat de Paris, alors que le club continue de soutenir Hansi Flick.",
+      "summary_arz": "تقرير قال إن مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه يستكشفوا ظروف رجوع تاني لبرشلونة، من غير ما يعني إنه هيمشي من باريس على طول، في وقت النادي لسه بيدعم هانسي فليك.",
+      "summary_ary": "تقرير قال بلي مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه يستكشفو ظروف رجوع تاني لبرشلونة، من غير ما يعني بلي غادي يمشي من باريس دغيا، فحين النادي مازال كيدعم هانسي فليك.",
+      "summary_arq": "تقرير قال بلي مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه يستكشفو ظروف رجوع تاني لبرشلونة، من غير ما يعني بلي غادي يمشي من باريس دغيا، في حين النادي مازال يدعم هانسي فليك.",
+      "body_en": [
+        "A report in FourFourTwo says Paris Saint-Germain coach Luis Enrique has asked his representatives to explore the conditions for a possible second spell at Barcelona, according to Barca Universal.",
+        "The report says Enrique, 56, wants preliminary talks to set out the terms of a possible return, and that sources close to him stress the aim is not an immediate departure from Paris Saint-Germain but preparation for what comes after the current spell.",
+        "Mundo Deportivo had published similar reports on 2 December saying the Spanish coach had asked his agents to prepare the ground for a return to Camp Nou, which means his future has become an open topic in the Spanish press.",
+        "Enrique has a deep history with Barcelona: he played for the club, then coached it between 2014 and 2017 and led the team to the treble in 2014-15, which explains the scale of the talk about a return.",
+        "Any change in the coaching staff remains speculation for now, because the club continues to back Hansi Flick despite questions over the team's Champions League performances. Neither Barcelona nor Paris Saint-Germain has commented officially, and Flick is preparing his side for the Celta Vigo match on Saturday 5 December."
+      ],
+      "body_fr": [
+        "Un rapport de FourFourTwo indique que l'entraîneur du Paris Saint-Germain, Luis Enrique, a demandé à ses représentants d'explorer les conditions d'un possible second passage à Barcelone, selon Barca Universal.",
+        "Selon ce rapport, Enrique, 56 ans, souhaite des discussions préliminaires pour fixer les termes d'un retour éventuel, et des sources proches de lui insistent sur le fait que l'objectif n'est pas un départ immédiat du PSG, mais une préparation de l'après.",
+        "Mundo Deportivo avait publié des informations similaires le 2 décembre, affirmant que l'entraîneur espagnol avait demandé à ses agents de préparer le terrain pour un retour au Camp Nou, ce qui montre que son avenir est devenu un sujet ouvert dans la presse espagnole.",
+        "Enrique a une histoire forte avec le Barça : il y a joué, puis l'a entraîné entre 2014 et 2017 en menant l'équipe au triplé lors de la saison 2014-15, ce qui explique l'ampleur des discussions sur son retour.",
+        "Tout changement de staff reste pour l'instant une spéculation, car le club continue de soutenir Hansi Flick malgré les questions sur les performances de l'équipe en Ligue des champions. Ni Barcelone ni le PSG n'ont commenté officiellement, et Flick prépare son équipe pour le match contre le Celta Vigo, samedi 5 décembre."
+      ],
+      "body_arz": [
+        "تقرير في مجلة فور فور تو قال إن مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه يبحثوا الظروف اللي ممكن تسمح برجوع تاني لبرشلونة، حسب ما نقله بارسا يونيفرسال.",
+        "والتقرير أشار إن إنريكي (56 سنة) عايز كلام مبدئي يحدد شروط الرجوع المحتمل، وإن مصادر قريبة منه بتأكد إن الهدف مش إنه يمشي من باريس سان جيرمان على طول، بس إنه يجهز للمرحلة اللي بعد كده.",
+        "وموندو ديبورتيفو كانت نشرت في 2 ديسمبر تقارير زي كده بتقول إن المدرب الإسباني طلب من وكلائه يمهّدوا الأرضية للرجوع لكامب نو، وده معناه إن مستقبله بقى ملف مفتوح في الصحافة الإسبانية.",
+        "وإنريكي ليه تاريخ كبير مع برشلونة، لأنه لعب في صفوفه وبعدها دربه من 2014 لـ 2017 وقاد الفريق للثلاثية في موسم 2014-15، وده اللي بيفسّر كمية الكلام عن رجوعه.",
+        "بس أي تغيير في الجهاز الفني لسه تكهن، لأن النادي لسه بيدعم هانسي فليك رغم الأسئلة على أداء الفريق في دوري الأبطال، ومفيش تعليق رسمي من برشلونة ولا من باريس سان جيرمان، في وقت فليك بيجهز فريقه لماتش سيلتا فيغو يوم السبت 5 ديسمبر."
+      ],
+      "body_ary": [
+        "تقرير في مجلة فور فور تو قال بلي مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه يقلبو على الظروف اللي ممكن تسمح برجوع تاني لبرشلونة، حسب ما نقلو بارسا يونيفرسال.",
+        "والتقرير أشار بلي إنريكي (56 عام) باغي هضرة أولية تحدد شروط الرجوع المحتمل، وبلي مصادر قريبة منو كتأكد بلي الهدف ماشي يمشي من باريس سان جيرمان دغيا، ولكن يوجّد المرحلة اللي من بعد.",
+        "وموندو ديبورتيفو كانت نشرات في 2 دجنبر تقارير بحال هادي كتقول بلي المدرب الإسباني طلب من وكلائه يوجّدو الأرضية للرجوع لكامب نو، وهادشي كيعني بلي مستقبلو ولّا ملف مفتوح فالصحافة الإسبانية.",
+        "وإنريكي عندو تاريخ كبير مع برشلونة، حيت لعب معاهم ومن بعد درّبهم بين 2014 و2017 وقاد الفريق للثلاثية فموسم 2014-15، وهادشي اللي كيفسر كمية الهضرة على رجوعو.",
+        "ولكن أي تبديل فالطاقم التقني مازال تخمين، حيت النادي مازال كيدعم هانسي فليك واخا الأسئلة على أداء الفريق فدوري الأبطال، وماكاين حتى تعليق رسمي من برشلونة ولا من باريس سان جيرمان، فحين فليك كيوجّد الفريق لماتش سيلتا فيغو نهار السبت 5 دجنبر."
+      ],
+      "body_arq": [
+        "تقرير في مجلة فور فور تو قال بلي مدرب باريس سان جيرمان لويس إنريكي طلب من ممثليه يقلبو على الظروف اللي ممكن تسمح برجوع تاني لبرشلونة، حسب ما نقلو بارسا يونيفرسال.",
+        "والتقرير أشار بلي إنريكي (56 عام) باغي هضرة أولية تحدد شروط الرجوع المحتمل، وبلي مصادر قريبة منو تأكد بلي الهدف ماشي يمشي من باريس سان جيرمان دغيا، ولكن يوجّد المرحلة اللي من بعد.",
+        "وموندو ديبورتيفو كانت نشرات في 2 ديسمبر تقارير بحال هادي تقول بلي المدرب الإسباني طلب من وكلائه يوجّدو الأرضية للرجوع لكامب نو، وهادشي يعني بلي مستقبلو ولّا ملف مفتوح في الصحافة الإسبانية.",
+        "وإنريكي عندو تاريخ كبير مع برشلونة، حيت لعب معاهم ومن بعد درّبهم بين 2014 و2017 وقاد الفريق للثلاثية في موسم 2014-15، وهادشي اللي يفسر كمية الهضرة على رجوعو.",
+        "ولكن أي تبديل في الطاقم التقني مازال تخمين، حيت النادي مازال يدعم هانسي فليك واخا الأسئلة على أداء الفريق في دوري الأبطال، وماكاين حتى تعليق رسمي من برشلونة ولا من باريس سان جيرمان، في حين فليك يوجّد الفريق لماتش سيلتا فيغو نهار السبت 5 ديسمبر."
+      ]
+    },
+    {
       "id": 103,
       "category": "انتقالات (إشاعة)",
       "title": "سكاي: ليفربول راضٍ عن أراوخو ويؤجل قرار الشراء إلى نهاية الموسم",
@@ -6572,9 +6639,18 @@
       "author": "Govern de Catalunya",
       "license": "Attribution (Govern de Catalunya)",
       "page": "https://commons.wikimedia.org/wiki/File:Ronald_Araujo_i_Gavi_amb_els_polos_de_passeig_que_inclouen_la_marca_Catalunya_(28-07-2023)_(Ronald_Ara%C3%BAjo).jpg"
+    },
+    "luisenrique": {
+      "src": "photos/luisenrique.jpg",
+      "alt": "لويس إنريكي على خط التماس خلال مباراة لبرشلونة في 2014",
+      "pos": "50% 25%",
+      "who": "لويس إنريكي",
+      "author": "Lluís (Flickr)",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Luis_Enrique_2014.jpg"
     }
   },
-  "updatedAt": "2026-12-04T07:31:25.693Z",
+  "updatedAt": "2026-12-04T08:00:06.230Z",
   "stories": [
     {
       "id": 1,
