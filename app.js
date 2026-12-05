@@ -162,7 +162,7 @@ if(o.an.length)h+='<h3 class="sh">التحليل</h3>'+o.an.map(function(x){retu
 return h}
 var lastQ='';
 function searchPage(){setTimeout(function(){var i=document.getElementById('qi');if(!i)return;i.value=lastQ;i.focus();i.oninput=function(){lastQ=i.value;document.getElementById('qr').innerHTML=searchHTML(lastQ)};document.getElementById('qr').innerHTML=searchHTML(lastQ)},0);return sec('بحث','ابحث في الموقع')+'<div class="qbox"><input id="qi" type="search" placeholder="اسم لاعب أو فريق أو كلمة من خبر" autocomplete="off" enterkeyhint="search"></div><div id="qr"></div>'}
-var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/podcast','بودكاست'],['/history','تاريخ البارسا'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/gallery','صور اللاعبين'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
+var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/podcast','بودكاست'],['/history','تاريخ البارسا'],['/rivals','أخبار المنافسين'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/gallery','صور اللاعبين'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
 function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" class="dr" aria-hidden="true"><div class="dh"><b>القائمة</b><button id="dx" class="hb" aria-label="إغلاق">✕</button></div>'+MENU.map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'<a class="fbl" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a></aside>'}
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
@@ -303,6 +303,34 @@ function historyPage(){var H=window.HISTORY||{},T=H.timeline||[],P=H.pieces||[],
  var pc=P.map(function(x){return '<div class="histp"><b>'+e(x.t)+'</b>'+x.p.map(function(q){return '<p>'+e(q)+'</p>'}).join('')+histLink(x.s)+'</div>'}).join('');
  return sec('تاريخ','تاريخ البارسا')+'<p class="histsub">من إعلان غامبر في صحيفة سنة 1899 إلى اليوم: محطات النادي الأساسية، كل واحدة مع مصدرها. التواريخ والأرقام منقولة كما وردت في المصدر، وما لا يستند إلى مصدر لا يُنشر هنا.</p>'+tr+tl+'<div class="sec"><div><small>لحظات</small><h2>ثلاث لحظات صنعت النادي</h2></div></div>'+pc+'<div class="note"><b>عن المصادر</b><br>صفحة التاريخ وصفحة الألقاب من موقع النادي الرسمي، وبقية التواريخ من مقالة النادي على ويكيبيديا، وكل بند يذكر مصدره تحته. أرقام الألقاب تخصّ ما ينشره النادي في تاريخ التحديث المذكور، وقد تتغيّر بعد كل موسم.</div>'}
 pages['/history']=historyPage;
+/* ===== rivals news ===== */
+var RIV={data:null,busy:false,err:false,team:''};
+function rivTeams(){var T=(RIV.data&&RIV.data.teams)||[];return T.length?T:[{id:'real',name:'ريال مدريد',short:'ريال'},{id:'atletico',name:'أتلتيكو مدريد',short:'أتلتيكو'}]}
+function rivLoad(cb){if(RIV.data||RIV.busy){if(cb&&RIV.data)cb();return}
+ RIV.busy=true;
+ fetch('rivals.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){RIV.data=j||{};RIV.busy=false;if(cb)cb()}).catch(function(){RIV.err=true;RIV.busy=false;if(cb)cb()})}
+function rivWhen(at){var t=Date.parse(at);if(isNaN(t))return '';try{return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit',hour12:true,numberingSystem:'latn',calendar:'gregory'}).format(new Date(t)).replace(/،/g,' ').replace(/\s+/g,' ')}catch(x){return ''}}
+function rivItems(id){var A=(RIV.data&&RIV.data.items)||[],out=[];
+ A.forEach(function(x){if(!x||x.team!==id)return;if(!x.title||!x.source||!x.href)return;out.push(x)});
+ out.sort(function(a,b){return (Date.parse(b.at)||0)-(Date.parse(a.at)||0)});
+ return out.slice(0,12)}
+function rivCard(x){var cr=x.photo&&x.photo_credit&&x.photo_credit.author?'<span class="rcred">صورة: '+e(x.photo_credit.author)+' · '+e(x.photo_credit.license||'')+(x.photo_credit.page?' · <a href="'+e(x.photo_credit.page)+'" target="_blank" rel="noopener">المصدر</a>':'')+'</span>':'';
+ var img=x.photo&&x.photo_credit?'<a class="rimg" href="'+e(x.href)+'" target="_blank" rel="noopener"><img src="'+e(x.photo)+'" alt="" loading="lazy"></a>':'';
+ return '<article class="rcard">'+img+'<div class="rbody"><b>'+e(x.title)+'</b>'+(x.summary?'<p>'+e(x.summary)+'</p>':'')+'<div class="rmeta"><span>'+e(x.source)+'</span>'+(x.comp?'<span>'+e(x.comp)+'</span>':'')+'<span>'+e(rivWhen(x.at))+'</span></div><a class="rlink" href="'+e(x.href)+'" target="_blank" rel="noopener">اقرأ الخبر من مصدره</a>'+cr+'</div></article>'}
+function rivPage(){var T=rivTeams();if(!RIV.team)RIV.team=T[0].id;
+ var tabs='<div class="rtabs" id="rtabs">'+T.map(function(t){return '<button type="button" data-riv="'+e(t.id)+'"'+(t.id===RIV.team?' class="on"':'')+'>'+e(t.name)+'</button>'}).join('')+'</div>';
+ var body;
+ if(!RIV.data&&!RIV.err){body='<div class="note">جارٍ تحميل أخبار المنافسين…</div>'}
+ else{var L=RIV.err?[]:rivItems(RIV.team);
+  body=L.length?'<div class="rgrid">'+L.map(rivCard).join('')+'</div>':'<div class="note">لا أخبار منافسين منشورة بعد. الصفحة تتحدّث تلقائيًا مع تحديث الموقع.</div>'}
+ setTimeout(function(){
+  var box=document.getElementById('rtabs');
+  if(box)Array.prototype.forEach.call(box.querySelectorAll('button'),function(b){b.onclick=function(){RIV.team=b.getAttribute('data-riv');render()}});
+  if(!RIV.data&&!RIV.err){rivLoad(function(){if((location.hash||'').indexOf('/rivals')>-1)render()})}
+ },0);
+ return sec('أخبار','أخبار المنافسين')+'<p class="rsub">أخبار ريال مدريد وأتلتيكو مدريد من نفس مصدر أخبار الموقع: كل خبر بمصدره ورابطه الأصلي، مكتوب بالعربي بنفس أسلوب الموقع.</p>'+tabs+body+'<div class="note"><b>من أين تأتي</b><br>هذه الأخبار تصل من نفس نظام الأخبار الذي يكتب أخبار الموقع، وتُنشر هنا كما هي مع اسم المصدر ورابط الخبر الأصلي. الخبر الذي لا مصدر له لا يظهر في الصفحة.</div>'}
+pages['/rivals']=rivPage;
+
 
 
 /* ===== scorers and player rankings ===== */
@@ -330,7 +358,7 @@ function initScorers(){var ch=document.getElementById('scchips'),tb=document.get
 pages['/scorers']=scorersPage;
 /* ===== SEO: per-page meta and structured data ===== */
 var BASE='https://barcatoday.github.io/barca-data/',SITE='برشلونة اليوم',FBURL='https://www.facebook.com/profile.php?id=100090815015369';
-var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/podcast':'بودكاست برشلونة اليوم الأسبوعي','/history':'تاريخ نادي برشلونة','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
+var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/podcast':'بودكاست برشلونة اليوم الأسبوعي','/history':'تاريخ نادي برشلونة','/rivals':'أخبار ريال مدريد وأتلتيكو','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
 function absImg(x){if(!x)return BASE+'og.png';if(/^https?:/.test(x))return x;return BASE+String(x).replace(/^\.?\//,'')}
 function setAttr(sel,attr,val){var el=document.querySelector(sel);if(el&&val!=null)el.setAttribute(attr,val)}
 function ldSet(o){var el=document.getElementById('ldx');if(!el){el=document.createElement('script');el.id='ldx';el.type='application/ld+json';document.head.appendChild(el)}el.textContent=JSON.stringify(o)}
