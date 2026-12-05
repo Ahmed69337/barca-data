@@ -18,7 +18,7 @@ now = datetime.datetime.now(datetime.timezone.utc)
 cut = now - datetime.timedelta(hours=8)
 OFFICIAL = re.compile(r'رسمي|قائمة|تشكيل|تجديد|يوقّع|يوقع|إصابة|يغيب|يعود|غاب|شارة')
 SKIP = re.compile(r'مباشر|معاينة|تقرير|إشاعة|تذاكر|سعر')
-MATCH = re.compile(r'تشكيل|يفوز|يتعادل|يخسر|يهزم|يسقط|نتيجة|أهداف')
+MATCH = re.compile(r'تشكيل|يفوز|فاز|يتعادل|تعادل|يخسر|خسر|يهزم|هزم|يسقط|أسقط|يكتسح|اكتسح|يسحق|سحق|ينتصر|انتصر|يكسب|كسب|نتيجة|أهداف')
 
 out = []
 for n in c.get('news', []):
