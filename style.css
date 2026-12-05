@@ -1000,17 +1000,10 @@ html.light .fbtn.on{color:#fff}
 @media (max-width:560px){.fstrip{padding:14px 13px 12px;border-radius:16px}.fchip{flex:0 0 104px}.fchip .fimg{height:84px}.fstrip h2{font-size:16px}}
 @media (min-width:860px){.fstrip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2px 26px;align-items:start}.fstrip h2{grid-column:1/-1}.fchips{grid-column:1;padding-bottom:0}.fnews,.femp{grid-column:2;margin-top:0}.fnews a:first-child{border-top:0;padding-top:0}}
 
-/* ===== facebook share card ===== */
-.shcard{margin:26px 0 6px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
-.shcard h2{font-size:17px;margin:0 0 6px;color:var(--ink)}
-.shcn{font-size:13px;line-height:1.6;color:var(--mut);margin:0 0 12px}
-#shcv{display:block;width:100%;height:auto;border-radius:12px;background:#08080d;border:1px solid var(--line)}
-.shcb{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+/* ===== share buttons ===== */
 .shbtn{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;line-height:1.2}
 .shbtn:hover{border-color:var(--garnet);color:var(--garnet)}
-.shbtn.fbb{background:#1877f2;border-color:#1877f2;color:#fff}
-.shbtn.fbb:hover{color:#fff;opacity:.92;border-color:#1877f2}
-@media (max-width:560px){.shcard{padding:13px;border-radius:16px}.shbtn{padding:8px 13px;font-size:13px}}
+@media (max-width:560px){.shbtn{padding:8px 13px;font-size:13px}}
 
 /* ===== fixtures calendar ===== */
 .calb{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin:16px 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
@@ -1036,13 +1029,11 @@ html.light .femp{color:#5b6472}
 html.light .fbtn{color:#12161f;border-color:#d2cdc0}
 html.light .fbtn:hover{color:#a3103f;border-color:#a3103f}
 html.light .fbtn.on{background:#a50044;border-color:#a50044;color:#fff}
-html.light .shcard,html.light .calb{background:#fff;border-color:#e2ded4}
-html.light .shcard h2{color:#12161f}
-html.light .shcn,html.light .calb span{color:#5b6472}
+html.light .calb{background:#fff;border-color:#e2ded4}
+html.light .calb span{color:#5b6472}
 html.light .calb b{color:#12161f}
 html.light .shbtn{color:#12161f;border-color:#d2cdc0}
 html.light .shbtn:hover{color:#a3103f;border-color:#a3103f}
-html.light .shbtn.fbb{background:#1877f2;border-color:#1877f2;color:#fff}
 
 /* ===== per-match team stats ===== */
 .mst{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:700;color:var(--ink);padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
