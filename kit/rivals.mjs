@@ -94,8 +94,10 @@ function build() {
     return true;
   };
   const dropped = [];
-  for (const it of drafts) { if (!push(it)) dropped.push(it && (it.href || it.title || '(no title)')); }
+  // Existing items first, then the drafts, so a corrected draft wins over the
+  // copy already in rivals.json instead of being overwritten by it.
   for (const it of prev) push(it);
+  for (const it of drafts) { if (!push(it)) dropped.push(it && (it.href || it.title || '(no title)')); }
   const items = [];
   for (const t of TEAMS) {
     const mine = [...byHref.values()].filter((i) => i.team === t.id)
