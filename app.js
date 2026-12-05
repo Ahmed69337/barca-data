@@ -73,14 +73,14 @@ function lvCard(ev,sum){
 function liveCentre(){setTimeout(initLive,0);
   return sec('مباشر','مركز المباراة')+'<div id="liveC"><div class="note">جارٍ تحميل بيانات المباراة من ESPN…</div></div><p class="sm">النتيجة والدقيقة والتشكيلة تُحدَّث تلقائيًا كل ٣٠ ثانية ما دامت الصفحة مفتوحة، والمصدر ESPN. الأسماء العربية للاعبي برشلونة من قائمة الفريق في الموقع.</p>'}
 function stopLive(){if(LVTIMER){clearInterval(LVTIMER);LVTIMER=null}}
-function initLive(){stopLive();loadLive();LVTIMER=setInterval(function(){var h=location.hash||'';if(h.indexOf('/fixtures')<0&&h.indexOf('/match/live')<0){stopLive();return}loadLive()},3e4)}
+function initLive(){stopLive();loadLive();LVTIMER=setInterval(function(){var h=location.hash||'';if(h.indexOf('/fixtures')<0&&h.indexOf('/match/live')<0){document.documentElement.classList.remove('has-live');stopLive();return}loadLive()},3e4)}
 function loadLive(){
   var box=document.getElementById('liveC');if(!box)return;
   fetch(ESPN_API+'scoreboard').then(function(r){return r.json()}).then(function(d){
     var evs=d.events||[],ev=null,i,j,cs;
     for(i=0;i<evs.length;i++){cs=(((evs[i].competitions||[])[0]||{}).competitors)||[];for(j=0;j<cs.length;j++){if(String((cs[j].team||{}).id)===BARCA_ID){ev=evs[i];break}}if(ev)break}
-    if(!ev){box.innerHTML='<div class="note">لا توجد مباراة لبرشلونة في الدوري الإسباني اليوم.</div>';return}
-    fetch(ESPN_API+'summary?event='+encodeURIComponent(ev.id)).then(function(r){return r.json()}).catch(function(){return null}).then(function(sum){box.innerHTML=lvCard(ev,sum);var f=document.querySelector('.fxc');if(f)f.style.display='none'});
+    if(!ev){document.documentElement.classList.remove('has-live');box.innerHTML='<div class="note">لا توجد مباراة لبرشلونة في الدوري الإسباني اليوم.</div>';return}
+    fetch(ESPN_API+'summary?event='+encodeURIComponent(ev.id)).then(function(r){return r.json()}).catch(function(){return null}).then(function(sum){box.innerHTML=lvCard(ev,sum);document.documentElement.classList.add('has-live')});
   }).catch(function(){box.innerHTML='<div class="note">تعذّر تحديث بيانات المباراة الآن، وسنعيد المحاولة تلقائيًا.</div>'});
 }
 
