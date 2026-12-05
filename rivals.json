@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:06:38Z",
+ "updated": "2026-12-05T19:05:31Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-f3ba5c3d",
+   "team": "atletico",
+   "title": "دي فروتوس يرد على اهتمام أتلتيكو: الشائعات لا تقلقني",
+   "summary": "بعد تسجيله في فوز رايو فاييكانو على ليفانتي، قلّل خورخي دي فروتوس من أهمية التقارير التي ربطته بأتلتيكو مدريد هذا الأسبوع، وأكد أنه لا ينزعج من هذه الأخبار.",
+   "at": "2026-12-05T18:47:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259595/frutos-pronuncia-sobre-interes-atletico-madrid.html",
+   "comp": "الليجا"
+  },
   {
    "id": "real-08d6c75c",
    "team": "real",
