@@ -727,7 +727,7 @@ function idle(fn){var w=900-(Date.now()-lastSc);if(w>0)setTimeout(function(){idl
 function softRender(sb){if(sig(D)===sb)return;if(/^#\/(games|search)/.test(location.hash))return;idle(function(){var y=window.scrollY;render();window.scrollTo(0,y)})}
 window.addEventListener('hashchange',function(){SP[curKey]=lastY;curKey=location.hash||'#/';var back=!fwd;fwd=false;render();window.scrollTo(0,back?(SP[curKey]||0):0)});
 var REMOTE='https://barcatoday.github.io/barca-data/content.json';
-function adopt(o){if(!o||!o.news||!o.results||!o.fixtures)return false;if(D.updatedAt&&!(o.updatedAt&&o.updatedAt>=D.updatedAt))return false;if(D.updatedAt&&o.updatedAt===D.updatedAt&&sig(o)===sig(D))return false;var photos=Object.assign({},D.photos,o.photos||{});D=o;D.photos=photos;window.BARCA=D;return true}
+function adopt(o){if(!o||!o.news||!o.results||!o.fixtures)return false;if(D.updatedAt&&!(o.updatedAt&&o.updatedAt>=D.updatedAt))return false;if(D.updatedAt&&o.updatedAt===D.updatedAt&&sig(o)===sig(D)&&JSON.stringify(o.photos||{})===JSON.stringify(D.photos||{}))return false;var photos=Object.assign({},D.photos,o.photos||{});D=o;D.photos=photos;window.BARCA=D;return true}
 try{var ls=localStorage.getItem('barca-remote');if(ls)adopt(JSON.parse(ls))}catch(x){}
 (function(){var done=false;function boot(){if(done)return;done=true;render()}
 var ms=document.createElement('script');ms.src='matchstats.js?v='+Date.now();ms.onload=boot;ms.onerror=boot;document.head.appendChild(ms);setTimeout(boot,1500)})();
