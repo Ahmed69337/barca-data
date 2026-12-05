@@ -774,3 +774,10 @@ html.light .lvpill{background:rgba(201,143,22,.18);color:#8a5a00}
 html.light .lvsc2 b,html.light .lvn2 span{color:#12161f}
 html.light .lvx,html.light .lvfoot{border-color:#e2ded4}
 html.light .art-b p:first-of-type{color:#12161f}
+
+/* light mode: the readability pass hard-codes pale greys for dark canvases; give those
+   controls readable ink on the cream page */
+html.light .chips button{background:#ffffff;border-color:#e2ded4;color:#2b3340}
+html.light .chips button.on{background:linear-gradient(135deg,#004D98,#A50044);color:#fff;border-color:transparent}
+html.light .srcf,html.light .srcf span,html.light .mhead .badge,html.light .pnum,html.light .pl .pb,html.light .mini .mb span,html.light .sb,html.light .sb p,html.light .lug,html.light .lus,html.light .sb b,html.light .xi,html.light .xi li,html.light .story p,html.light .an li{color:#2b3340}
+html.light .srcf select{background:#ffffff;border-color:#e2ded4;color:#12161f}
