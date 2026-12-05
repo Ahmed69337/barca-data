@@ -621,3 +621,45 @@ h1,h2,h3,h4{letter-spacing:-.4px}
 .srcf select{background:var(--card);color:var(--ink)}
 .qbox input{background:var(--card);color:var(--ink)}
 .lgm{background:var(--card)}
+
+/* readability pass: body copy on the dark canvas */
+.art-b,.art-b p{color:#eef3fa}
+.art-b p{font-size:18px;line-height:1.95;margin-bottom:18px}
+.art-b p:first-of-type{color:#ffffff;font-size:19px}
+.art-b b,.art-b strong,.art-b h3{color:#ffffff}
+.card p{color:#d6dfec;font-size:15px;line-height:1.8}
+.card.an p{color:#d9e1ee;font-size:15.5px;line-height:1.9}
+.card.an li,.card.an ul li{color:#dde4f0}
+.card.story .b p{color:#e6ecf6}
+.key li{color:#e9eef7}
+.note,.sub,.sm{color:#b6c2d4}
+.srcbox,.srcbox span{color:#b6c2d4}
+.rows .row .m span,.rows .row .e span{color:#b6c2d4}
+.cm-t,.cm-s{color:#a3b0c4}
+.art-meta,.art-meta span{color:#b6c2d4}
+
+/* whole-site readability on the dark canvas: nothing below ~7:1 for body copy */
+body{color:#e9eff8;font-size:16.5px;line-height:1.8}
+main,.wrap,.ft,.drawer{color:#e9eff8}
+p,li,dd,figcaption,blockquote{color:#dbe4f1}
+h1,h2,h3,h4,h5,b,strong,th,label{color:#ffffff}
+small,.cm-t,.cm-s,.ccred,.hl-m,.cred,.art-meta,.srcbox,.srcbox span,.tblfoot,.tblfoot span,.note,.sub,.sm,.pst,.pl,.pos,.xi,.xi li,.story p,.an li,.key li,.chips button,.tabs a,.bnav a,.ft a,.ftc p,.ftsrc .srcs,.ftbot,.brand .bt small,.art-fig figcaption,.mhead .badge,.keeper,.mono i,.pnum,.pl .pb,.rows .row .m span,.rows .row .e span,.mini .mb span,.srcf,.srcf span,.sb,.sb p,.lug,.lus,.sb b{color:#c9d4e4}
+.art-fig figcaption,.cred,.ftbot{font-size:10.5px}
+.cm-t,.cm-s,.ccred,.hl-m{font-size:11.5px}
+.tbl td,.tbl th{font-size:13.5px}
+.sec small,.kick{color:#ff7ba4}
+.sec small{font-size:11.5px}
+.card p,.card.an p,.card.story .b p{color:#d9e1ee}
+.art-b,.art-b p{color:#eef3fa}
+.art-b p:first-of-type{color:#ffffff}
+.key li{color:#eaf0f8}
+.rows .row .m b,.rows .row .e b{color:#fff}
+.tbl td{color:#e6ecf6}
+/* leftover light panels and accent contrast */
+.note{background:#101a2b;border:1px solid #26344b;border-inline-start:3px solid var(--gold);color:#cdd8e8}
+.note b{color:#ffffff}
+.keeper{color:#0a0f18}
+.sec>div small{color:#ff8fb0}
+.tbl .ab{color:#9fb0c8}
+.cred a{color:#a9b5c8}
+.key b,.srcbox b{color:#e8b64a}
