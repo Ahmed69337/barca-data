@@ -46,6 +46,11 @@ async function scan() {
     const j = JSON.parse(fs.readFileSync(path.join(site, 'rivals.json'), 'utf8'));
     have = new Set((j.items || []).map((i) => i.href));
   } catch {}
+  // Hrefs already judged: duplicates of a story we carry, opinion pieces,
+  // or somebody else's story. Kept here so the scan stops resurfacing them.
+  try {
+    for (const h of JSON.parse(fs.readFileSync(path.join(here, 'rivals-skip.json'), 'utf8'))) have.add(h);
+  } catch {}
   const cut = Date.now() - hours * 3600e3;
   const out = [], errs = [];
   for (const f of feeds) {
