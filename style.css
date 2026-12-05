@@ -969,4 +969,31 @@ html.light .galn small{color:#6b7382}
 .brkl a:hover{text-decoration:underline}
 .brks{font-size:11px;font-weight:400;color:#f0c9d6;flex:none}
 html.light .brk{background:linear-gradient(90deg,#8f0b3c,#a50044)}
-@media (max-width:560px){.brk{font-size:12.5px}.brkw{height:36px;gap:9px}.brkl,.brkl a{height:36px}.brks{display:none}}
+@media (max-width:560px){.brk{font-size:12.5px}.brkw{height:auto;min-height:34px;gap:8px;align-items:flex-start;padding:7px 0;overflow:visible}.brkt{margin-top:1px}.brkl{height:auto;flex:1;min-width:0}.brkl a{position:static;inset:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;height:auto;white-space:normal;overflow:hidden;text-overflow:clip;line-height:1.45;font-size:12.5px}.brks{display:none}}
+
+/* ===== followed players ===== */
+.fstrip{margin:24px 0 4px;padding:16px 16px 14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.fstrip h2{font-size:17px;margin:0 0 12px;display:flex;align-items:center;gap:8px;color:var(--ink)}
+.fstrip .fstar{color:var(--gold)}
+.fstrip .fct{font-size:12px;font-weight:600;color:var(--mut);background:var(--wash);border-radius:999px;padding:1px 9px}
+.fchips{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
+.fchip{position:relative;flex:0 0 118px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--wash)}
+.fchip .fl{display:block;text-decoration:none;color:inherit}
+.fchip .fimg{display:flex;align-items:center;justify-content:center;height:92px;overflow:hidden;background:rgba(0,0,0,.18)}
+.fchip .fimg img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.fchip .fmono{font-size:24px;font-weight:800;color:var(--ink);opacity:.7}
+.fchip .fn{display:block;padding:9px 10px 11px;font-size:13px;font-weight:700;line-height:1.35}
+.fchip .fn small{display:block;font-weight:400;font-size:11px;color:var(--mut);margin-top:3px}
+.fchip .fx{position:absolute;top:6px;inset-inline-start:6px;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:15px;line-height:24px;text-align:center;cursor:pointer}
+.fchip .fx:hover{background:var(--garnet)}
+.fnews{margin-top:10px;display:grid;gap:2px}
+.fnews a{display:flex;align-items:baseline;gap:10px;padding:9px 0 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5;text-decoration:none;color:var(--ink)}
+.fnews a:hover{color:var(--garnet)}
+.fnews .fsrc{font-size:11px;color:var(--mut);white-space:nowrap;flex:none}
+.femp{font-size:13px;color:var(--mut);margin:10px 0 0}
+.fbtn{margin:12px 0 4px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.fbtn:hover{border-color:var(--garnet);color:var(--garnet)}
+.fbtn.on{background:var(--garnet);border-color:var(--garnet);color:#fff}
+html.light .fbtn.on{color:#fff}
+@media (max-width:560px){.fstrip{padding:14px 13px 12px;border-radius:16px}.fchip{flex:0 0 104px}.fchip .fimg{height:84px}.fstrip h2{font-size:16px}}
+@media (min-width:860px){.fstrip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2px 26px;align-items:start}.fstrip h2{grid-column:1/-1}.fchips{grid-column:1;padding-bottom:0}.fnews,.femp{grid-column:2;margin-top:0}.fnews a:first-child{border-top:0;padding-top:0}}
