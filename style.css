@@ -940,3 +940,18 @@ html.light .gfb{color:#2b3340}
 html.light .gfb b.ok{color:#127a3d}
 html.light .gfb b.no{color:#b3263e}
 @media (max-width:420px){.gopts{grid-template-columns:1fr}}
+/* ===== player photo gallery ===== */
+.galnote{font-size:13px;color:#9aabc6;margin:-6px 0 16px;line-height:1.85}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.galc{position:relative;display:block;border-radius:14px;overflow:hidden;background:#101725;border:1px solid #1c2638;text-decoration:none;color:inherit;transition:border-color .18s,transform .18s}
+.galc:hover{border-color:#3a4b6b;transform:translateY(-2px)}
+.galc img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.galn{display:block;padding:9px 11px 11px}
+.galn b{display:block;font-size:13.5px;color:#eef2f9;font-weight:600}
+.galn small{display:block;font-size:10.5px;color:#8d9bb2;margin-top:2px;line-height:1.5}
+html.light .galnote{color:#5b6472}
+html.light .galc{background:#fff;border-color:#e2ded4}
+html.light .galc:hover{border-color:#c9c2b4}
+html.light .galn b{color:#12161f}
+html.light .galn small{color:#6b7382}
+@media (max-width:560px){.gal{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:9px}.galn{padding:8px 9px 9px}.galn b{font-size:12.5px}.galn small{font-size:9.5px}}
