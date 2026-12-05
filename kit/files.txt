@@ -80,3 +80,4 @@ sitemap.xml
 style.css
 sw.js
 kit/files.txt
+kit/matchstats.py
