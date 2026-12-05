@@ -166,14 +166,14 @@ var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخ�
 function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" class="dr" aria-hidden="true"><div class="dh"><b>القائمة</b><button id="dx" class="hb" aria-label="إغلاق">✕</button></div>'+MENU.map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'<a class="fbl" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a></aside>'}
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
-'/':function(){var L=D.news.slice().sort(function(x,y){var ax=Date.parse(x.at)||0,ay=Date.parse(y.at)||0;return ay-ax||(y.id||0)-(x.id||0)}).slice(0,6);var R=D.news.filter(function(x){return !x.featured});
+'/':function(){var L=nNew().slice(0,6);var R=D.news.filter(function(x){return !x.featured});
 return '<section class="lead"><div class="lead-car"><section class="car" id="car"><div class="track" id="track">'+L.map(function(n,i){var p=D.photos[n.photo];return '<a class="slide" href="#/article/'+n.id+'" data-i="'+i+'">'+img(p)+'<div class="cb"><span class="kick">'+e(n.category)+'</span><h2>'+e(n.title)+'</h2><span class="cs">'+e(n.source)+' · '+e(swhen(n))+'</span></div></a>'}).join('')+'</div><div class="dots" id="dots">'+L.map(function(n,i){return '<i class="'+(i?'':'on')+'"></i>'}).join('')+'</div></section><p class="ccred">'+e(D.photos[L[0].photo].who)+' · الصور من ويكيميديا كومنز، المصوّر والترخيص في أسفل صفحة الأخبار</p></div><aside class="lead-side"><div class="side-h"><b>أحدث الأخبار</b><a href="#/news">الكل</a></div><ol class="headlines">'+R.slice(0,6).map(headline).join('')+'</ol></aside></section>'
 +'<div class="matchband">'+match(D.fixtures[0],dayLbl(D.fixtures[0]))+'</div>'+audioband()+followStrip()
 +sec('الأخبار','آخر الأخبار','/news','كل الأخبار')+'<div class="newsgrid">'+(R[0]?card(R[0],'feat'):'')+R.slice(1,7).map(function(n){return card(n)}).join('')+'</div>'
 +sec('المباريات','القادمة','/fixtures','كل المباريات')+'<div class="rows">'+fx(D.fixtures.slice(1,4))+'</div>'
 +sec('النتائج','آخر النتائج','/results','كل النتائج')+'<div class="rows">'+rs(D.results.slice(0,3))+'</div>'
 +sec('فيديوهات','أحدث الفيديوهات','/videos','كل الفيديوهات')+'<div class="vgrid vrow">'+((window.VIDEOS&&window.VIDEOS.videos)||[]).slice(0,3).map(vcard).join('')+'</div>'+'<div class="fbbox"><div class="fbb"><h2>تابعنا على فيسبوك</h2><p>مزيد من الأخبار والتحديثات على صفحتنا.</p><a class="fbbtn" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></div></div>'},
-'/news':function(){var items=D.news.filter(function(n){return(cat==='الكل'||n.category===cat)&&(src==='الكل'||n.source===src)});var srcs=Array.from(new Set(D.news.map(function(n){return n.source})));var shown=items.slice(0,lim);
+'/news':function(){var items=nNew().filter(function(n){return(cat==='الكل'||n.category===cat)&&(src==='الكل'||n.source===src)});var srcs=Array.from(new Set(D.news.map(function(n){return n.source})));var shown=items.slice(0,lim);
 return sec('الأخبار','أخبار برشلونة')+'<div class="chips">'+D.newsCategories.map(function(c){return '<button data-c="'+e(c)+'"'+(c===cat?' class="on"':'')+'>'+e(c)+'</button>'}).join('')+'</div><div class="srcf"><label>المصدر: <select id="srcsel"><option>الكل</option>'+srcs.map(function(s){return '<option'+(s===src?' selected':'')+'>'+e(s)+'</option>'}).join('')+'</select></label><span>'+items.length+' خبر</span></div>'+(shown.length?'<div class="newsgrid">'+shown.slice(0,3).map(card).join('')+'</div>'+'<div class="minis">'+shown.slice(3).map(mini).join('')+'</div>':'<p>لا توجد أخبار في هذا القسم الآن.</p>')+adSlot('news')+(items.length>lim?'<button class="more" id="more">عرض المزيد ('+(items.length-lim)+' متبقٍ)</button>':'')},
 '/fixtures':function(){return liveCentre()+previewBlock()+'<div class="fxc">'+match(D.fixtures[0],'الأقرب')+'</div>'+'<div style="height:22px"></div>'+sec('المباريات','المباريات القادمة')+'<div style="height:12px"></div><div class="rows fxl">'+fx(D.fixtures)+'</div>'+calBlock()+'<div class="note"><b>لم يُحدَّد بعد</b><br>'+e(D.copaNote)+' '+e(D.januaryNote)+'</div><a class="src" href="'+e(D.sources.schedule)+'" target="_blank" rel="noopener">الجدول الرسمي على موقع النادي</a>'},
 '/results':function(){return lgStrip()+sec('النتائج','آخر 8 نتائج')+rs(D.results)+'<p style="font-size:13px;margin:10px 0">تُضاف نتيجة المباراة القادمة بعد انتهائها.</p><a class="src" href="'+e(D.sources.results)+'" target="_blank" rel="noopener">كل النتائج على موقع النادي الرسمي</a>'},
@@ -467,11 +467,29 @@ function initQuiz(){var q=document.getElementById('zq');if(!q)return;var op=docu
  function next(){if(i>=bank.length){finish();return}paint()}
  nx.onclick=next;next()}
 /* ===== breaking news bar ===== */
-function brkItems(){var n=(D.news||[]).slice().sort(function(x,y){var ax=Date.parse(x.at)||0,ay=Date.parse(y.at)||0;return ay-ax||(y.id||0)-(x.id||0)});
+function nNew(){return (D.news||[]).slice().sort(function(x,y){var ax=Date.parse(x.at)||0,ay=Date.parse(y.at)||0;return ay-ax||(y.id||0)-(x.id||0)})}
+function brkItems(){var n=nNew();
  var cut=Date.now()-8*36e5,out=n.filter(function(x){var t=Date.parse(x.at);return !isNaN(t)&&t>=cut});
  if(out.length<1)out=n.slice(0,2);return out.slice(0,3)}
+function brkA(n,i){return '<a href="#/article/'+e(n.id)+'"'+(i?' class="off"':'')+'>'+e(n.title)+'<span class="brks">'+e(n.source)+'</span></a>'}
+function brkInner(L){return '<div class="wrap brkw"><span class="brkt"><i></i>عاجل</span><div class="brkl" id="brkl">'+L.map(brkA).join('')+'</div></div>'}
 function brkBar(){var L=brkItems();if(!L.length)return '';
- return '<div class="brk" id="brk"><div class="wrap brkw"><span class="brkt"><i></i>عاجل</span><div class="brkl" id="brkl">'+L.map(function(n,i){return '<a href="#/article/'+n.id+'"'+(i?' class="off"':'')+'>'+e(n.title)+'<span class="brks">'+e(n.source)+'</span></a>'}).join('')+'</div></div></div>'}
+ return '<div class="brk" id="brk">'+brkInner(L)+'</div>'}
+/* fast path: a small breaking.json written by the refresher, polled while the tab is visible.
+   Falls back to the bar built from data.js if the file is missing. */
+var BRKP={on:false,t:null,key:''};
+function brkSwap(L){var box=document.getElementById('brk');if(!box||!L.length)return;box.innerHTML=brkInner(L);initBrk()}
+function brkPoll(){if(!BRKP.on||document.hidden)return;
+ fetch('breaking.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+  var A=((j&&j.items)||[]).filter(function(x){return x&&x.title});
+  if(!A.length)return;
+  A.sort(function(x,y){return (Date.parse(y.at)||0)-(Date.parse(x.at)||0)});
+  var L=A.slice(0,3),k=String(L[0].id||L[0].title);
+  if(k===BRKP.key)return;
+  BRKP.key=k;brkSwap(L)
+ }).catch(function(){})}
+function initBrkPoll(){if(BRKP.on)return;BRKP.on=true;brkPoll();BRKP.t=setInterval(brkPoll,60000);
+ if(!window.__brkPV){window.__brkPV=1;document.addEventListener('visibilitychange',function(){if(!document.hidden)brkPoll()})}}
 var BRKT=null;
 function brkMob(){return !!(window.matchMedia&&window.matchMedia('(max-width:560px)').matches)}
 function initBrk(){var box=document.getElementById('brkl');if(!box)return;if(BRKT){clearInterval(BRKT);BRKT=null}
@@ -490,7 +508,7 @@ function fSet(a){try{localStorage.setItem('barcaFollow',JSON.stringify(a.slice(0
 function fHas(id){return fGet().indexOf(String(id))>-1}
 function fToggle(id){var a=fGet(),k=String(id),i=a.indexOf(k);if(i>-1)a.splice(i,1);else a.unshift(k);fSet(a);return a.indexOf(k)>-1}
 function fLast(p){return gNorm(String((p.ar||p.name||'')).split(' ').pop().trim())}
-function fNews(ps){var out=[],seen={};(D.news||[]).forEach(function(n){var t=gNorm(n.title);for(var i=0;i<ps.length;i++){var nm=fLast(ps[i]);if(nm.length>2&&t.indexOf(nm)>-1&&!seen[n.id]){seen[n.id]=1;out.push(n);break}}});return out}
+function fNews(ps){var out=[],seen={};nNew().forEach(function(n){var t=gNorm(n.title);for(var i=0;i<ps.length;i++){var nm=fLast(ps[i]);if(nm.length>2&&t.indexOf(nm)>-1&&!seen[n.id]){seen[n.id]=1;out.push(n);break}}});return out}
 function followStrip(){var ids=fGet();if(!ids.length)return '';var ps=ids.map(function(id){return pById(id)}).filter(Boolean);if(!ps.length)return '';
  var chips=ps.map(function(p){var s=p.s||{};var im=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.ar||p.name)+'" loading="lazy">':'<span class="fmono">'+e(p.jersey||'')+'</span>';
   return '<div class="fchip"><a class="fl" href="#/player/'+p.id+'"><span class="fimg">'+im+'</span><span class="fn">'+e(p.ar||p.name)+'<small>'+posAr(p)+(s.appearances!=null?' · '+num(s.appearances)+' ظهور':'')+'</small></span></a><button class="fx" data-id="'+p.id+'" aria-label="إلغاء المتابعة">×</button></div>'}).join('');
@@ -648,7 +666,7 @@ function galleryPage(id){var all=galPhotos(),sub='',list=all,back='';
  +'<p class="sm" style="margin-top:16px">المزيد من الصور الحرة على <a class="src" href="https://commons.wikimedia.org/wiki/Category:FC_Barcelona" target="_blank" rel="noopener">تصنيف نادي برشلونة في ويكيميديا كومنز</a>.</p>'}
 pages['/gallery']=function(){return galleryPage()};pages['/table']=tablePageLive;pages['/squad']=squadPage;
 var tabs=[['/','الرئيسية','⌂'],['/news','الأخبار','▤'],['/fixtures','المباريات','◷'],['/results','النتائج','✓'],['/videos','فيديوهات','▷'],['/stories','قصص','★'],['/analysis','التحليل','✎'],['/games','ألعاب','▶']];
-function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}setTimeout(initBrk,0);setTimeout(initFollow,0);setTimeout(initCal,0);setTimeout(lgRender,0);if(LANG!=='ar')trTree(document.getElementById('app'))}
+function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}setTimeout(initBrk,0);setTimeout(initBrkPoll,0);setTimeout(initFollow,0);setTimeout(initCal,0);setTimeout(lgRender,0);if(LANG!=='ar')trTree(document.getElementById('app'))}
 function ST(){return window.STATS||{standings:[],squad:[],updated:'',season:'',sources:{}}}
 function stDate(){var s=ST();if(!s.updated)return '';try{return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,numberingSystem:'latn',calendar:'gregory'}).format(new Date(s.updated))+' بتوقيت مكة'}catch(x){return ''}}
 function num(v){return (v===null||v===undefined||isNaN(v))?'—':Math.round(v)}
@@ -677,7 +695,7 @@ h+='<p class="sm" style="margin-top:18px">صور اللاعبين من ويكي�
 return h}
 function playerPage(id){var p=pById(id);if(!p)return '<a class="back" href="#/squad">الفريق</a>'+sec('لاعب','لم يُعثر على اللاعب');
 var s=p.s||{};var img=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.ar||p.name)+'">':'<span class="mono big"><b>'+e(p.jersey||'')+'</b><i>'+e(posAr(p))+'</i></span>';
-var news=(D.news||[]).filter(function(n){var nm=gNorm(String((p.ar||'').split(' ').pop()));return nm&&nm.length>2&&gNorm(n.title).indexOf(nm)>-1}).slice(0,3);
+var news=nNew().filter(function(n){var nm=gNorm(String((p.ar||'').split(' ').pop()));return nm&&nm.length>2&&gNorm(n.title).indexOf(nm)>-1}).slice(0,3);
 var tiles=[['مباريات',s.appearances],['دقائق',s.minutes],['أهداف',s.totalGoals],['صناعة',s.goalAssists],['بطاقات صفراء',s.yellowCards],['بطاقات حمراء',s.redCards]];
 if(p.pos==='G')tiles=[['مباريات',s.appearances],['دقائق',s.minutes],['شباك نظيفة',s.cleanSheet],['تصديات',s.saves],['أهداف عليه',null],['بطاقات صفراء',s.yellowCards]];
 return '<a class="back" href="#/squad">الفريق</a><article class="pl"><header class="plh"><div class="plimg">'+img+'<span class="pnum big">'+(p.jersey||'')+'</span></div><div class="plt"><span class="kick">'+posAr(p)+'</span><h1>'+e(p.ar||p.name)+'</h1><p class="plm">'+e(p.name||'')+(p.age?' · '+p.age+' سنة':'')+'</p>'+'<button class="fbtn'+(fHas(p.id)?' on':'')+'" id="fbtn" data-id="'+p.id+'">'+(fHas(p.id)?'\u2605 \u0645\u062a\u0627\u0628\u064e\u0639':'\u2606 \u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0644\u0627\u0639\u0628')+'</button>'+'<div class="pltiles">'+tiles.map(function(t){return '<div><b>'+num(t[1])+'</b><span>'+t[0]+'</span></div>'}).join('')+'</div></div></header>'
@@ -700,7 +718,7 @@ tr.addEventListener('scroll',function(){var w=tr.clientWidth||1;var k=Math.round
 ['touchstart','mousedown','pointerdown'].forEach(function(ev){tr.addEventListener(ev,function(){paused=true;clearTimeout(window.__cp);window.__cp=setTimeout(function(){paused=false},9000)},{passive:true})});
 clearInterval(window.__ci);window.__ci=setInterval(function(){if(!paused&&!document.hidden&&document.getElementById('track')===tr)go(idx+1)},4500)}
 app.querySelectorAll('.chips button').forEach(function(b){b.onclick=function(){cat=b.dataset.c;lim=15;render()}});var ss=document.getElementById('srcsel');if(ss)ss.onchange=function(){src=ss.value;lim=15;render()};var mb=document.getElementById('more');if(mb)mb.onclick=function(){lim+=15;var y=window.scrollY;render();window.scrollTo(0,y)};
-var dr=document.getElementById('dr'),dov=document.getElementById('dov');function dopen(o){dr.className='dr'+(o?' on':'');dov.className='dov'+(o?' on':'');dr.setAttribute('aria-hidden',o?'false':'true')}document.getElementById('mb').onclick=function(){dopen(true)};document.getElementById('dx').onclick=function(){dopen(false)};dov.onclick=function(){dopen(false)};dr.querySelectorAll('a').forEach(function(x){x.addEventListener('click',function(){dopen(false)})});clearInterval(window.__cdi);tickCD();if(document.querySelector('.cd,[data-lv]'))window.__cdi=setInterval(tickCD,1000);window.scrollTo(0,0)}
+var dr=document.getElementById('dr'),dov=document.getElementById('dov');function dopen(o){dr.className='dr'+(o?' on':'');dov.className='dov'+(o?' on':'');dr.setAttribute('aria-hidden',o?'false':'true')}document.getElementById('mb').onclick=function(){dopen(true)};var mb2=document.getElementById('mb2');if(mb2)mb2.onclick=function(){dopen(true)};document.getElementById('dx').onclick=function(){dopen(false)};dov.onclick=function(){dopen(false)};dr.querySelectorAll('a').forEach(function(x){x.addEventListener('click',function(){dopen(false)})});clearInterval(window.__cdi);tickCD();if(document.querySelector('.cd,[data-lv]'))window.__cdi=setInterval(tickCD,1000);window.scrollTo(0,0)}
 try{history.scrollRestoration='manual'}catch(x){}var SP={},curKey=location.hash||'#/',lastY=0,fwd=false,lastSc=0,RK='';
 window.addEventListener('scroll',function(){lastY=window.scrollY;lastSc=Date.now()},{passive:true});
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#/"]');if(a)fwd=true},true);
