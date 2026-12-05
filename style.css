@@ -784,3 +784,65 @@ html.light .srcf select{background:#ffffff;border-color:#e2ded4;color:#12161f}
 
 /* the live centre already shows the nearest match: drop the duplicate countdown card on every width */
 .has-live .fxc{display:none}
+/* ===== daily audio summary ===== */
+.auband{display:flex;align-items:center;gap:14px;margin:20px 0 0;padding:15px 18px;border-radius:18px;text-decoration:none;color:#eaf0fa;background:linear-gradient(135deg,rgba(0,77,152,.55),rgba(165,0,68,.45));border:1px solid rgba(255,255,255,.12)}
+.auband .abico{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex:none}
+.auband .abico svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round}
+.auband .abt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.auband .abt b{font-size:16.5px;color:#fff}
+.auband .abt span{font-size:12.5px;color:#c7d3e6}
+.auband .abgo{margin-inline-start:auto;background:#fff;color:#0b1730;font-weight:700;font-size:13px;border-radius:999px;padding:8px 18px;flex:none;white-space:nowrap}
+.auband:hover{border-color:rgba(255,255,255,.28)}
+.auwrap{background:#101725;border:1px solid #1c2638;border-radius:18px;padding:18px;margin:6px 0 18px;box-shadow:0 20px 40px -30px #000}
+.auplay{display:flex;align-items:center;gap:16px}
+.aubig{width:58px;height:58px;border-radius:50%;border:0;background:linear-gradient(135deg,#004D98,#A50044);color:#fff;font-size:18px;line-height:1;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.aubig:hover{transform:scale(1.04)}
+.aubig:focus-visible{outline:2px solid #e8b64a;outline-offset:3px}
+.auinfo{flex:1;min-width:0}
+.auinfo b{display:block;font-size:15.5px;color:#fff}
+.auinfo span{display:block;font-size:12px;color:#9aabc6;margin-top:2px}
+.aubar{height:5px;border-radius:99px;background:rgba(255,255,255,.1);margin-top:14px;overflow:hidden;direction:ltr}
+.aubar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#004D98,#A50044);border-radius:99px;transition:width .3s}
+.auend{margin-inline-start:auto;font-size:12.5px;color:#9aabc6;white-space:nowrap;padding-inline-start:10px}
+.auchips{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.auchips button{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#c9d4e6;border-radius:999px;padding:5px 14px;font:inherit;font-size:12.5px;cursor:pointer}
+.auchips button.on{background:#e8b64a;color:#0b1730;border-color:#e8b64a;font-weight:700}
+.aunote{font-size:12.5px;color:#e8b64a;margin:12px 0 0;line-height:1.7}
+.aumeta{font-size:12.5px;color:#9aabc6;margin:0 0 12px}
+.aulist{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0;padding:0}
+.aulist li{background:#0e1522;border:1px solid #1a2334;border-radius:14px;padding:13px 16px 14px;cursor:pointer;transition:border-color .18s,background .18s}
+.aulist li:hover{border-color:#2c3d5c}
+.aulist li.on{border-color:#e8b64a;background:#141d2d}
+.aulist .auk{display:inline-block;font-size:10.5px;font-weight:700;color:#e8b64a;letter-spacing:.1em;margin-bottom:4px}
+.aulist p{font-size:14px;line-height:1.85;color:#dbe3f0}
+.aulist .src{display:inline-block;margin-top:6px;color:#8fb4ea;font-size:12.5px;font-weight:600;text-decoration:none}
+.ausrcs{border-top:1px solid #1c2638;margin-top:18px;padding-top:14px;font-size:12.5px;color:#9aabc6;display:flex;flex-wrap:wrap;gap:10px 18px}
+.ausrcs a{color:#8fb4ea;text-decoration:none;font-weight:600}
+html.light .auband{background:linear-gradient(135deg,rgba(0,77,152,.12),rgba(165,0,68,.1));border:1px solid #e2ded4;color:#12161f}
+html.light .auband .abt b{color:#12161f}
+html.light .auband .abt span{color:#5b6472}
+html.light .auband .abico{background:rgba(0,77,152,.1)}
+html.light .auband .abico svg{stroke:#004D98}
+html.light .auband .abgo{background:#004D98;color:#fff}
+html.light .auwrap{background:#fff;border-color:#e2ded4;box-shadow:0 1px 2px rgba(16,20,32,.04)}
+html.light .auinfo b{color:#12161f}
+html.light .auinfo span,html.light .aumeta,html.light .ausrcs{color:#5b6472}
+html.light .aubar{background:#ece8e0}
+html.light .auchips button{border-color:#ddd8cd;background:#fff;color:#3c4453}
+html.light .auchips button.on{background:#004D98;border-color:#004D98;color:#fff}
+html.light .aulist li{background:#fff;border-color:#e2ded4}
+html.light .aulist li.on{border-color:#c98f16;background:#fdf8ea}
+html.light .aulist .auk{color:#a3103f}
+html.light .aulist p{color:#2b3340}
+html.light .ausrcs{border-color:#e2ded4}
+html.light .ausrcs a,html.light .aulist .src{color:#004D98}
+@media (max-width:560px){
+.auend{display:none}
+.auband{gap:11px;padding:13px 14px}
+.auband .abt b{font-size:15px}
+.auband .abt span{font-size:11.5px}
+.auband .abgo{padding:7px 13px;font-size:12px}
+.auwrap{padding:15px}
+.aubig{width:52px;height:52px}
+.aulist p{font-size:13.5px}
+}

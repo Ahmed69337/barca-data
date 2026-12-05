@@ -162,13 +162,13 @@ if(o.an.length)h+='<h3 class="sh">التحليل</h3>'+o.an.map(function(x){retu
 return h}
 var lastQ='';
 function searchPage(){setTimeout(function(){var i=document.getElementById('qi');if(!i)return;i.value=lastQ;i.focus();i.oninput=function(){lastQ=i.value;document.getElementById('qr').innerHTML=searchHTML(lastQ)};document.getElementById('qr').innerHTML=searchHTML(lastQ)},0);return sec('بحث','ابحث في الموقع')+'<div class="qbox"><input id="qi" type="search" placeholder="اسم لاعب أو فريق أو كلمة من خبر" autocomplete="off" enterkeyhint="search"></div><div id="qr"></div>'}
-var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
+var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
 function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" class="dr" aria-hidden="true"><div class="dh"><b>القائمة</b><button id="dx" class="hb" aria-label="إغلاق">✕</button></div>'+MENU.map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'<a class="fbl" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a></aside>'}
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
 '/':function(){var L=D.news.slice().sort(function(x,y){var ax=Date.parse(x.at)||0,ay=Date.parse(y.at)||0;return ay-ax||(y.id||0)-(x.id||0)}).slice(0,6);var R=D.news.filter(function(x){return !x.featured});
 return '<section class="lead"><div class="lead-car"><section class="car" id="car"><div class="track" id="track">'+L.map(function(n,i){var p=D.photos[n.photo];return '<a class="slide" href="#/article/'+n.id+'" data-i="'+i+'">'+img(p)+'<div class="cb"><span class="kick">'+e(n.category)+'</span><h2>'+e(n.title)+'</h2><span class="cs">'+e(n.source)+' · '+e(swhen(n))+'</span></div></a>'}).join('')+'</div><div class="dots" id="dots">'+L.map(function(n,i){return '<i class="'+(i?'':'on')+'"></i>'}).join('')+'</div></section><p class="ccred">'+e(D.photos[L[0].photo].who)+' · الصور من ويكيميديا كومنز، المصوّر والترخيص في أسفل صفحة الأخبار</p></div><aside class="lead-side"><div class="side-h"><b>أحدث الأخبار</b><a href="#/news">الكل</a></div><ol class="headlines">'+R.slice(0,6).map(headline).join('')+'</ol></aside></section>'
-+'<div class="matchband">'+match(D.fixtures[0],dayLbl(D.fixtures[0]))+'</div>'
++'<div class="matchband">'+match(D.fixtures[0],dayLbl(D.fixtures[0]))+'</div>'+audioband()
 +sec('الأخبار','آخر الأخبار','/news','كل الأخبار')+'<div class="newsgrid">'+(R[0]?card(R[0],'feat'):'')+R.slice(1,7).map(function(n){return card(n)}).join('')+'</div>'
 +sec('المباريات','القادمة','/fixtures','كل المباريات')+'<div class="rows">'+fx(D.fixtures.slice(1,4))+'</div>'
 +sec('النتائج','آخر النتائج','/results','كل النتائج')+'<div class="rows">'+rs(D.results.slice(0,3))+'</div>'
@@ -197,6 +197,76 @@ function videosPage(){var V=(window.VIDEOS&&window.VIDEOS.videos)||[],up=(window
 function initVideos(){Array.prototype.forEach.call(document.querySelectorAll('[data-play]'),function(b){b.onclick=function(){var id=b.getAttribute('data-play'),box=b.parentNode;box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="فيديو" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';box.classList.add('playing')}})}
 pages['/videos']=videosPage;
 
+/* ===== daily audio summary ===== */
+function aISO(){try{var d=new Date(Date.now()+108e5);return d.getUTCFullYear()+'-'+('0'+(d.getUTCMonth()+1)).slice(-2)+'-'+('0'+d.getUTCDate()).slice(-2)}catch(x){return ''}}
+function aLbl(){try{return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',weekday:'long',day:'numeric',month:'long',year:'numeric',numberingSystem:'latn',calendar:'gregory'}).format(new Date()).replace('،',' ').replace(/\s+/g,' ')}catch(x){return ''}}
+function audioband(){return '<a class="auband" href="#/audio"><span class="abico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.5" width="4" height="6" rx="2"/><rect x="17.5" y="13.5" width="4" height="6" rx="2"/></svg></span><span class="abt"><b>ملخص اليوم الصوتي</b><span>أهم أخبار اليوم في دقيقتين، تسمعها من الموقع</span></span><span class="abgo">استمع</span></a>'}
+function aRecent(){var n=(D.news||[]).slice().sort(function(x,y){var ax=Date.parse(x.at)||0,ay=Date.parse(y.at)||0;return ay-ax||(y.id||0)-(x.id||0)});var cut=Date.now()-36*36e5,out=[];n.forEach(function(x){var t=Date.parse(x.at);if(!isNaN(t)&&t>=cut&&out.length<5)out.push(x)});if(out.length<4)out=n.slice(0,5);return out.slice(0,5)}
+function aBarca(){var s=(window.STATS&&window.STATS.standings)||[];for(var i=0;i<s.length;i++){if(String(s[i].id)==='83'||/barcelona/i.test(s[i].name||''))return s[i]}return null}
+function aSegs(){var S=[],L=aRecent();
+S.push({t:'ملخص أخبار برشلونة. '+aLbl()+'.',k:'مقدمة'});
+L.forEach(function(n){S.push({t:n.category+'. '+n.title+'. '+(n.summary||'')+' المصدر: '+n.source+'.',k:n.category,href:'#/article/'+n.id,src:n.source,shref:n.href})});
+var f=(D.fixtures||[])[0];
+if(f)S.push({t:'المباراة القادمة. '+f.home+' ضد '+f.away+'، '+f.comp+'، '+(f.date||'')+' الساعة '+t12(mc(f))+' بتوقيت مكة.',k:'المباريات',href:'#/fixtures',src:'جدول النادي الرسمي',shref:(D.sources||{}).schedule});
+var r=(D.results||[])[0];
+if(r)S.push({t:'آخر نتيجة. '+r.home+' '+String(r.score||'').replace(/\s*-\s*/,' مقابل ')+' '+r.away+'، '+r.comp+'.',k:'النتائج',href:'#/results',src:'نتائج النادي الرسمي',shref:(D.sources||{}).results});
+var b=aBarca();
+if(b)S.push({t:'وفي ترتيب الليجا، برشلونة في المركز '+b.rank+' بـ'+b.pts+' نقطة بعد '+b.p+' مباريات.',k:'الترتيب',href:'#/table',src:'ESPN',shref:'https://www.espn.com/soccer/standings/_/league/esp.1'});
+S.push({t:'انتهى الملخص. المصادر كلها مذكورة أسفل الصفحة.',k:'ختام'});
+return S}
+function aChars(){return aSegs().reduce(function(a,s){return a+s.t.length},0)}
+function aMins(){return Math.max(1,Math.round(aChars()/850))}
+function aFile(){var A=(window.AUDIO&&window.AUDIO.episodes)||[],d=aISO();for(var i=0;i<A.length;i++){if(A[i]&&A[i].file&&String(A[i].date||'').slice(0,10)===d)return A[i]}return null}
+function auSrcs(S){var seen={},out=[];S.forEach(function(s){if(s.shref&&!seen[s.shref]){seen[s.shref]=1;out.push(s)}});return out}
+function auList(S){return '<ol class="aulist" id="aulist">'+S.map(function(s,i){return '<li data-i="'+i+'"><span class="auk">'+e(s.k)+'</span><p>'+e(s.t)+'</p>'+(s.href?'<a class="src" href="'+e(s.href)+'">اقرأ التفاصيل</a>':'')+'</li>'}).join('')+'</ol>'}
+function auSrcBox(S){var L=auSrcs(S);return '<div class="ausrcs"><b>المصادر:</b>'+L.map(function(s){return '<a href="'+e(s.shref)+'" target="_blank" rel="noopener">'+e(s.src)+'</a>'}).join('')+'</div>'}
+function audioPage(){var S=aSegs(),F=aFile();
+ var head=sec('صوتيات','ملخص اليوم الصوتي');
+ var meta='<p class="aumeta">'+e(aLbl())+' · '+S.length+' فقرة · نحو '+aMins()+' دقيقة · يُقرأ من نص أخبار الموقع نفسه</p>';
+ var player;
+ if(F){player='<div class="auwrap"><audio controls preload="metadata" style="width:100%" src="'+e(F.file)+'"></audio><p class="sm">تسجيل صوتي جاهز'+(F.secs?' · '+Math.round(F.secs/60*10)/10+' دقيقة':'')+'.</p></div>'}
+ else{player='<div class="auwrap"><div class="auplay"><button id="aubtn" class="aubig" type="button" aria-label="تشغيل الملخص الصوتي">▶</button><div class="auinfo"><b>ملخص اليوم الصوتي</b><span id="austat">اضغط للاستماع · نحو '+aMins()+' دقيقة</span></div><span class="auend">'+aMins()+' دقيقة تقريبًا</span></div><div class="aubar"><i id="aubar"></i></div><div class="auchips" id="auchips"><button type="button" data-r="1">1×</button><button type="button" data-r="1.25">1.25×</button><button type="button" data-r="1.5">1.5×</button></div><p class="aunote" id="aunote" hidden></p></div>'}
+ setTimeout(initAudio,0);
+ return head+meta+player+auList(S)+'<div class="note"><b>كيف يعمل</b><br>الملخص مبني على أخبار الموقع نفسها، ويُقرأ بصوت عربي مثبت على جهازك، فلا يُحمَّل أي ملف صوتي من خارج الموقع. اضغط أي فقرة لتقرأها وحدها. وإذا لم يكن على جهازك صوت عربي، فالنص كامل بالأسفل وتستطيع قراءته.</div>'+auSrcBox(S)}
+var AU={qi:0,i:0,on:false,paused:false,rate:1,q:[],segs:[],voice:null};
+try{var ar=parseFloat(localStorage.getItem('barca-audio-rate'));if(ar>0&&ar<=2)AU.rate=ar}catch(x){}
+function auWarn(t){var el=document.getElementById('aunote');if(el){el.textContent=t;el.hidden=false}}
+function auPick(v){var want=(LANGS[LANG]||LANGS.ar).h,pfx=want.split('-')[0],best=null,i;for(i=0;i<v.length;i++){if(String(v[i].lang||'').toLowerCase().replace('_','-')===want.toLowerCase()){best=v[i];break}}if(!best)for(i=0;i<v.length;i++){if(String(v[i].lang||'').toLowerCase().indexOf(pfx)===0){best=v[i];break}}return best}
+function auVoices(cb){var sy=window.speechSynthesis;if(!sy){cb([]);return}var v=sy.getVoices();if(v&&v.length){cb(v);return}var done=false;try{sy.onvoiceschanged=function(){if(done)return;done=true;cb(sy.getVoices()||[])}}catch(x){}setTimeout(function(){if(!done){done=true;cb(sy.getVoices()||[])}},1200)}
+function aChunks(t){var raw=String(t).replace(/\s+/g,' ').split('. '),out=[],buf='';raw.forEach(function(pt){var piece=/[.!؟]$/.test(pt)?pt:pt+'.';if(buf&&(buf+' '+piece).length>150){out.push(buf);buf=piece}else buf=buf?buf+' '+piece:piece});if(buf)out.push(buf);return out}
+function aQueue(){var S=aSegs(),Q=[];S.forEach(function(sg,si){aChunks(sg.t).forEach(function(c){Q.push({t:c,si:si})})});return Q}
+function auPaint(){var b=document.getElementById('aubtn'),st=document.getElementById('austat'),bar=document.getElementById('aubar'),ls=document.getElementById('aulist');
+ if(!b)return;
+ b.textContent=AU.on?'❚❚':'▶';
+ b.setAttribute('aria-label',AU.on?'إيقاف مؤقت':'تشغيل');
+ if(st)st.textContent=AU.on?('يقرأ الفقرة '+(AU.i+1)+' من '+AU.segs.length):(AU.paused?'متوقف مؤقتًا · اضغط للمتابعة':'اضغط للاستماع · نحو '+aMins()+' دقيقة');
+ if(bar)bar.style.width=Math.round((AU.on||AU.paused?AU.qi:0)/Math.max(1,AU.q.length)*100)+'%';
+ if(ls)Array.prototype.forEach.call(ls.children,function(li,k){li.classList.toggle('on',(AU.on||AU.paused)&&k===AU.i)});
+ if((AU.on||AU.paused)&&ls&&ls.children[AU.i]){try{ls.children[AU.i].scrollIntoView({block:'nearest'})}catch(x){}}}
+function auSpeak(qi){if(!window.speechSynthesis)return;AU.q=aQueue();AU.segs=aSegs();
+ if(qi>=AU.q.length){AU.on=false;AU.paused=false;AU.qi=0;AU.i=0;auPaint();return}
+ AU.qi=qi;AU.i=AU.q[qi].si;
+ var u;try{u=new SpeechSynthesisUtterance(AU.q[qi].t);u.lang=(LANGS[LANG]||LANGS.ar).h;u.rate=AU.rate;if(!AU.voice)AU.voice=auPick(window.speechSynthesis.getVoices()||[]);if(AU.voice){try{u.voice=AU.voice}catch(ve){}}}catch(ue){auWarn('تعذّر تشغيل الصوت على هذا المتصفح. النص كامل بالأسفل.');return}
+ u.onend=function(){if(AU.on)auSpeak(qi+1)};
+ u.onerror=function(){AU.on=false;auPaint()};
+ window.__AUU=u;AU.on=true;AU.paused=false;auPaint();
+ try{window.speechSynthesis.speak(u)}catch(x){AU.on=false;auPaint()}}
+function auToggle(){if(!window.speechSynthesis){auWarn('متصفحك لا يدعم القراءة الصوتية. النص كامل بالأسفل.');return}
+ if(AU.on){try{window.speechSynthesis.pause()}catch(x){}AU.on=false;AU.paused=true;auPaint();return}
+ if(AU.paused){try{window.speechSynthesis.resume()}catch(x){}AU.on=true;AU.paused=false;auPaint();return}
+ auSpeak(AU.qi)}
+function auJump(i){try{window.speechSynthesis.cancel()}catch(x){}AU.paused=false;AU.q=aQueue();var qi=0;for(var k=0;k<AU.q.length;k++){if(AU.q[k].si===i){qi=k;break}}AU.qi=qi;AU.i=i;setTimeout(function(){auSpeak(qi)},90)}
+function initAudio(){var b=document.getElementById('aubtn');if(!b)return;AU.segs=aSegs();AU.q=aQueue();
+ if(!window.speechSynthesis){auWarn('متصفحك لا يدعم القراءة الصوتية. النص كامل بالأسفل.')}
+ else{auVoices(function(v){var pfx=(LANGS[LANG]||LANGS.ar).h.split('-')[0],has=false;for(var i=0;i<v.length;i++){if(String(v[i].lang||'').toLowerCase().indexOf(pfx)===0){has=true;break}}if(!has)auWarn('لا يوجد صوت عربي مثبت على هذا الجهاز، وقد تُقرأ الفقرة بصوت غير عربي. النص كامل بالأسفل.');AU.voice=auPick(v)})}
+ b.onclick=auToggle;
+ var ch=document.getElementById('auchips');
+ if(ch)Array.prototype.forEach.call(ch.querySelectorAll('button'),function(x){x.classList.toggle('on',+x.getAttribute('data-r')===AU.rate);x.onclick=function(){AU.rate=+x.getAttribute('data-r');try{localStorage.setItem('barca-audio-rate',String(AU.rate))}catch(e){}Array.prototype.forEach.call(ch.querySelectorAll('button'),function(y){y.classList.toggle('on',y===x)});if(AU.on||AU.paused){auJump(AU.i)}}});
+ var ls=document.getElementById('aulist');
+ if(ls)Array.prototype.forEach.call(ls.children,function(li){li.onclick=function(ev){if(ev.target&&ev.target.tagName==='A')return;auJump(+li.getAttribute('data-i'))}});
+ auPaint()}
+window.addEventListener('hashchange',function(){if((location.hash||'').indexOf('/audio')<0){try{window.speechSynthesis&&window.speechSynthesis.cancel()}catch(x){}AU.on=false;AU.paused=false;AU.qi=0;AU.i=0}});
+pages['/audio']=audioPage;
 pages['/table']=tablePageLive;pages['/squad']=squadPage;
 var tabs=[['/','الرئيسية','⌂'],['/news','الأخبار','▤'],['/fixtures','المباريات','◷'],['/results','النتائج','✓'],['/videos','فيديوهات','▷'],['/stories','قصص','★'],['/analysis','التحليل','✎'],['/games','ألعاب','▶']];
 function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}if(LANG!=='ar')trTree(document.getElementById('app'))}
