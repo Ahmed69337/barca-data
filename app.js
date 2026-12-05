@@ -89,7 +89,7 @@ var sc=String(r.score).split('-').map(function(x){return x.trim()});
 var h='<a class="back" href="#/results">‹ كل النتائج</a><a class="back" href="#/gallery/'+r.id+'">صور اللاعبين</a><div class="mhead"><span class="badge">'+e(r.comp)+'</span><div class="mscore"><b>'+e(r.home)+'</b><div class="big"><span>'+e(sc[0]||'')+'</span><i>-</i><span>'+e(sc[1]||'')+'</span></div><b>'+e(r.away)+'</b></div><div class="mmeta"><span>'+e(r.date)+'</span>'+(d.venue?'<span>'+e(d.venue)+'</span>':'')+'<span class="'+(r.outcome==='فوز'?'w':'l')+'">'+e(r.outcome)+' لبرشلونة</span></div></div>';
 if(d.summary)h+=sec('ملخص','ملخص المباراة').replace('class="sec"','class="sec sm"')+'<div class="card"><div class="b"><p>'+e(d.summary)+'</p></div></div>';
 if(d.scorers&&d.scorers.length)h+=sec('الأهداف','ما جرى في المباراة')+'<div class="card"><div class="b"><ul class="gl">'+d.scorers.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul></div></div>';
-var lk=findLU(r.home,r.away);if(lk>=0)h+=sec('التشكيلة','التشكيلة الرسمية')+luBox(D.lineups[lk]);var reps=(d.reports||[]).concat([{source:'موقع النادي الرسمي: كل النتائج',href:D.sources.results}]);
+h+=matchStats(r.id);var lk=findLU(r.home,r.away);if(lk>=0)h+=sec('التشكيلة','التشكيلة الرسمية')+luBox(D.lineups[lk]);var reps=(d.reports||[]).concat([{source:'موقع النادي الرسمي: كل النتائج',href:D.sources.results}]);
 h+=sec('المصادر','تقارير المباراة')+reps.map(function(x){return '<a class="row rep" href="'+e(x.href)+'" target="_blank" rel="noopener"><div class="m"><b>'+e(x.source)+'</b><span>تقرير خارجي، يُفتح في صفحة جديدة</span></div><span class="chev">↗</span></a>'}).join('');
 if(!d.summary&&!(d.scorers&&d.scorers.length))h+='<div class="note">لا توجد تفاصيل إضافية مسجّلة لهذه المباراة بعد. تجد التفاصيل في التقارير أعلاه.</div>';
 return h}
@@ -555,6 +555,24 @@ function initCal(){var b=document.getElementById('icsdl');if(!b||b.onclick)retur
   setTimeout(function(){URL.revokeObjectURL(u)},5000);
   b.textContent='تم تحميل الملف';setTimeout(function(){b.textContent='تحميل ملف التقويم (.ics)'},2500);
  }}
+/* ===== per-match team stats (item 15) ===== */
+var MSTL=[['possession','الاستحواذ','%'],['shots','تسديدات',''],['onTarget','على المرمى',''],['corners','ركنيات',''],['fouls','أخطاء',''],['offsides','تسلل',''],['yellow','بطاقات صفراء',''],['red','بطاقات حمراء',''],['saves','تصديات',''],['passes','تمريرات',''],['passPct','دقة التمرير','%']];
+function MSM(){var m=window.MATCHSTATS||{};return (m&&m.matches)||{}}
+function matchStats(id){
+ var m=MSM(),x=m[String(id)];if(!x||!x.stats)return '';
+ var hh=x.stats.home||{},aa=x.stats.away||{},rows='';
+ MSTL.forEach(function(t){
+  var k=t[0],a=hh[k],b=aa[k];if(a==null&&b==null)return;
+  a=(a==null?0:+a);b=(b==null?0:+b);
+  var tot=a+b,hp=tot?Math.round(a/tot*100):50;
+  rows+='<div class="msr"><div class="msv"><b>'+num(a)+(t[2]||'')+'</b><span>'+t[1]+'</span><b>'+num(b)+(t[2]||'')+'</b></div><div class="msb"><i class="h" style="width:'+hp+'%"></i><i class="a" style="width:'+(100-hp)+'%"></i></div></div>';
+ });
+ if(!rows)return '';
+ function msDate(v){if(!v)return '';try{var d=new Date(v);if(isNaN(d.getTime()))return '';return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric',hour12:true,numberingSystem:'latn'}).format(d)}catch(y){return ''}}
+ var when=(window.MATCHSTATS&&window.MATCHSTATS.updated)?(' · آخر تحديث '+msDate(window.MATCHSTATS.updated)):'';
+ var md=msDate(x.date);
+ return sec('الأرقام','إحصائيات المباراة')+'<div class="card"><div class="b"><div class="mst"><span>'+e(x.home||'')+'</span><span>'+e(x.away||'')+'</span></div>'+rows+'<p class="mss">الأرقام: ESPN'+(md?' · '+md:'')+when+'</p></div></div>';
+}
 pages['/table']=tablePageLive;pages['/squad']=squadPage;
 /* ===== player photo gallery (licensed only) ===== */
 function gNorm(s){return String(s||'').replace(/[إأآا]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\u064B-\u0652\u0640]/g,'').replace(/\s+/g,' ').trim()}
