@@ -1009,3 +1009,35 @@ html.light .fbtn.on{color:#fff}
 .shbtn.fbb{background:#1877f2;border-color:#1877f2;color:#fff}
 .shbtn.fbb:hover{color:#fff;opacity:.92;border-color:#1877f2}
 @media (max-width:560px){.shcard{padding:13px;border-radius:16px}.shbtn{padding:8px 13px;font-size:13px}}
+
+/* ===== fixtures calendar ===== */
+.calb{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin:16px 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.calb b{display:block;font-size:15px;margin-bottom:3px;color:var(--ink)}
+.calb span{display:block;font-size:13px;line-height:1.55;color:var(--mut);max-width:60ch}
+.calb .shbtn{flex:none}
+@media (max-width:560px){.calb{padding:13px}.calb .shbtn{width:100%}}
+
+/* ===== followed players: light reading mode ===== */
+html.light .fstrip{background:#fff;border-color:#e2ded4;box-shadow:0 1px 2px rgba(16,20,32,.04);color:#12161f}
+html.light .fstrip h2{color:#12161f}
+html.light .fstrip .fct{background:#efebe2;color:#5b6472}
+html.light .fchip{background:#f7f5f0;border-color:#e2ded4}
+html.light .fchip .fl,html.light .fchip .fn,html.light .fchip .fmono{color:#12161f}
+html.light .fchip .fn small{color:#5b6472}
+html.light .fchip .fimg{background:#efebe2}
+html.light .fchip .fx{background:rgba(18,22,31,.6);color:#fff}
+html.light .fchip .fx:hover{background:#a50044}
+html.light .fnews a{color:#12161f;border-color:#e2ded4}
+html.light .fnews a:hover{color:#a3103f}
+html.light .fnews .fsrc{color:#5b6472}
+html.light .femp{color:#5b6472}
+html.light .fbtn{color:#12161f;border-color:#d2cdc0}
+html.light .fbtn:hover{color:#a3103f;border-color:#a3103f}
+html.light .fbtn.on{background:#a50044;border-color:#a50044;color:#fff}
+html.light .shcard,html.light .calb{background:#fff;border-color:#e2ded4}
+html.light .shcard h2{color:#12161f}
+html.light .shcn,html.light .calb span{color:#5b6472}
+html.light .calb b{color:#12161f}
+html.light .shbtn{color:#12161f;border-color:#d2cdc0}
+html.light .shbtn:hover{color:#a3103f;border-color:#a3103f}
+html.light .shbtn.fbb{background:#1877f2;border-color:#1877f2;color:#fff}
