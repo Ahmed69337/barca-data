@@ -186,6 +186,17 @@ const S1 = '<!-- seo-splash:end -->';
 const splashCss = S0 + '<style>@keyframes seo-splash-out{to{opacity:0;visibility:hidden}}#splash{animation:seo-splash-out .4s ease 2.2s forwards}</style>' + S1;
 if (idx.includes(S0)) idx = idx.replace(new RegExp(S0 + '[\\s\\S]*?' + S1), splashCss);
 else idx = idx.replace('</head>', splashCss + '\n</head>');
+// Search Console verification: the property is verified off this exact meta
+// tag in the head. Every regeneration must keep it, so re-add it if a future
+// template or edit drops it, and stop the build if the head itself is gone.
+const VERIFY_TAG = '<meta name="google-site-verification" content="UMtQUTqZ96gi3mfJOHq_kZeMY70cRA_VPE6xCemc074" />';
+if (!idx.includes('google-site-verification')) {
+  if (!idx.includes('<meta charset="utf-8">')) {
+    throw new Error('index.html lost its <meta charset="utf-8">; refusing to publish without the Search Console verification tag');
+  }
+  idx = idx.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + VERIFY_TAG);
+  console.log('build-static: WARNING re-added the Search Console verification tag to index.html');
+}
 if (fs.readFileSync(idxPath, 'utf8') !== idx) { fs.writeFileSync(idxPath, idx); CHANGED.push('index.html'); }
 
 // ads.js: publisher id only, ads stay off
