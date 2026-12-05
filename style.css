@@ -481,3 +481,14 @@ html.en .slide h2,html.en .card h3,html.en .art-t{line-height:1.3}
  .tbl{font-size:13.5px}
  .tbl th,.tbl td{padding:9px 6px}
 }
+@media (max-width:600px){
+ .tbl{min-width:0;font-size:13px}
+ .tbl th,.tbl td{padding:9px 4px}
+ .tbl th:nth-child(6),.tbl td:nth-child(6),
+ .tbl th:nth-child(7),.tbl td:nth-child(7),
+ .tbl th:nth-child(8),.tbl td:nth-child(8),
+ .tbl th:nth-child(9),.tbl td:nth-child(9){display:none}
+ .tbl td.tm{white-space:nowrap;font-size:12.5px;max-width:150px;overflow:hidden;text-overflow:ellipsis}
+ .tbl .ab{display:none}
+ .tbl td.pos{width:22px}
+}
