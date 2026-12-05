@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:08:55Z",
+ "updated": "2026-12-05T18:06:38Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-08d6c75c",
+   "team": "real",
+   "title": "عودة إندريك إلى قائمة ريال مدريد أمام أتلتيك بلباو",
+   "summary": "أنهى ريال مدريد حصته التدريبية الأخيرة قبل مواجهة أتلتيك بلباو، وكان الجديد عودة إندريك إلى القائمة بعد غيابات عدة بسبب الإصابة.",
+   "at": "2026-12-05T17:56:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259579/real-madrid-suma-efectivos-convocatoria-frente-athletic-club.html",
+   "comp": "الليجا"
+  },
   {
    "id": "atletico-55885a73",
    "team": "atletico",
