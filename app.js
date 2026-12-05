@@ -162,7 +162,7 @@ if(o.an.length)h+='<h3 class="sh">التحليل</h3>'+o.an.map(function(x){retu
 return h}
 var lastQ='';
 function searchPage(){setTimeout(function(){var i=document.getElementById('qi');if(!i)return;i.value=lastQ;i.focus();i.oninput=function(){lastQ=i.value;document.getElementById('qr').innerHTML=searchHTML(lastQ)};document.getElementById('qr').innerHTML=searchHTML(lastQ)},0);return sec('بحث','ابحث في الموقع')+'<div class="qbox"><input id="qi" type="search" placeholder="اسم لاعب أو فريق أو كلمة من خبر" autocomplete="off" enterkeyhint="search"></div><div id="qr"></div>'}
-var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/gallery','صور اللاعبين'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
+var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/podcast','بودكاست'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/gallery','صور اللاعبين'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
 function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" class="dr" aria-hidden="true"><div class="dh"><b>القائمة</b><button id="dx" class="hb" aria-label="إغلاق">✕</button></div>'+MENU.map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'<a class="fbl" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a></aside>'}
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
@@ -267,6 +267,32 @@ function initAudio(){var b=document.getElementById('aubtn');if(!b)return;AU.segs
  auPaint()}
 window.addEventListener('hashchange',function(){if((location.hash||'').indexOf('/audio')<0){try{window.speechSynthesis&&window.speechSynthesis.cancel()}catch(x){}AU.on=false;AU.paused=false;AU.qi=0;AU.i=0}});
 pages['/audio']=audioPage;
+/* ===== weekly podcast ===== */
+var POD={data:null,busy:false,err:false};
+function podShow(){return (POD.data&&POD.data.show)||{}}
+function podDateLbl(d){try{return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',weekday:'long',day:'numeric',month:'long',year:'numeric',numberingSystem:'latn',calendar:'gregory'}).format(new Date(String(d).slice(0,10)+'T09:00:00+03:00')).replace(/،/g,' ').replace(/\s+/g,' ')}catch(x){return String(d||'')}}
+function podDur(s){s=Math.round(+s||0);if(!s)return '';var m=Math.floor(s/60),x=s%60;return m+':'+('0'+x).slice(-2)}
+function podEps(){var A=(POD.data&&POD.data.episodes)||[],t=aISO(),out=[];
+ A.forEach(function(x){if(x&&x.date&&String(x.date).slice(0,10)<=t)out.push(x)});
+ out.sort(function(a,b){return String(b.date).localeCompare(String(a.date))});return out}
+function podLoad(cb){if(POD.data||POD.busy){if(cb&&POD.data)cb();return}
+ POD.busy=true;
+ fetch('podcast.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){POD.data=j||{};POD.busy=false;if(cb)cb()}).catch(function(){POD.err=true;POD.busy=false;if(cb)cb()})}
+function podRow(ep,i){return '<div class="pod"><div class="podh"><b>'+e(ep.title||'حلقة')+'</b><span>'+e(podDateLbl(ep.date))+(ep.secs?' · '+podDur(ep.secs):'')+'</span></div>'+(ep.summary?'<p class="podsum">'+e(ep.summary)+'</p>':'')+'<div class="podp" id="podp'+i+'"><span class="podwait">جارٍ التحقق من الملف…</span></div>'+(ep.script?'<details class="podtx"><summary>نص الحلقة</summary><div class="podtxb" data-src="'+e(ep.script)+'">…</div></details>':'')+'</div>'}
+function podInit(){podEps().forEach(function(ep,i){var box=document.getElementById('podp'+i);if(!box)return;
+ if(!ep.file||!ep.bytes){box.innerHTML='<span class="podno">الملف غير متاح الآن</span>';return}
+ fetch(ep.file,{method:'HEAD',cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;var L=r.headers.get('content-length');if(L&&String(L)!==String(ep.bytes))throw 0;return 1}).then(function(){
+  box.innerHTML='<audio controls preload="none" src="'+e(ep.file)+'"></audio><a class="src poddl" href="'+e(ep.file)+'" download>تحميل الحلقة</a>'}).catch(function(){box.innerHTML='<span class="podno">الملف غير متاح الآن</span>'})});
+ Array.prototype.forEach.call(document.querySelectorAll('.podtx'),function(d){d.addEventListener('toggle',function(){if(!d.open)return;var b=d.querySelector('.podtxb');if(!b||b.getAttribute('data-loaded'))return;fetch(b.getAttribute('data-src')).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){b.textContent=t;b.setAttribute('data-loaded','1')}).catch(function(){b.textContent='تعذّر تحميل النص.'})})})}
+function podcastPage(){var S=podShow(),E=podEps(),body;
+ if(!POD.data&&!POD.err){body='<div class="note">جارٍ تحميل الحلقات…</div>'}
+ else if(POD.err){body='<div class="note">تعذّر تحميل قائمة الحلقات الآن.</div>'}
+ else if(!E.length){body='<div class="note"><b>أول حلقة قريبًا</b><br>نسجّل حلقة كل أسبوع بعد نهاية الجولة. أول حلقة تظهر هنا وتُضاف إلى تطبيق البودكاست تلقائيًا.</div>'}
+ else{body='<div class="podlist">'+E.map(podRow).join('')+'</div>'}
+ setTimeout(function(){podInit();if(!POD.data&&!POD.err){podLoad(function(){if((location.hash||'').indexOf('/podcast')>-1)render()})}},0);
+ return sec('صوتيات','بودكاست برشلونة اليوم')+'<p class="podsub">'+e(S.description||'ملخص أسبوعي لبرشلونة بالعربي: النتائج والأخبار والأرقام من موقع برشلونة اليوم.')+'</p>'+body+'<p class="podfeed">أضف البودكاست إلى تطبيقك: <a class="src" href="podcast.xml">رابط الـ RSS</a></p>'+'<div class="note"><b>كيف يعمل</b><br>كل حلقة ملف صوتي حقيقي مسجّل ويُشغَّل من الموقع مباشرة، وتُضاف إلى تطبيق البودكاست من رابط الـ RSS. الحلقة تنزل بعد نهاية الجولة، ولا تُعرض حلقة قبل نهايتها.</div>'}
+pages['/podcast']=podcastPage;
+
 /* ===== scorers and player rankings ===== */
 var SCK={goals:'totalGoals',assists:'goalAssists',apps:'appearances',mins:'minutes'};
 var SCLBL={goals:'الأهداف',assists:'الصناعة',apps:'المشاركات',mins:'الدقائق'};
@@ -292,7 +318,7 @@ function initScorers(){var ch=document.getElementById('scchips'),tb=document.get
 pages['/scorers']=scorersPage;
 /* ===== SEO: per-page meta and structured data ===== */
 var BASE='https://barcatoday.github.io/barca-data/',SITE='برشلونة اليوم',FBURL='https://www.facebook.com/profile.php?id=100090815015369';
-var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
+var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/podcast':'بودكاست برشلونة اليوم الأسبوعي','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
 function absImg(x){if(!x)return BASE+'og.png';if(/^https?:/.test(x))return x;return BASE+String(x).replace(/^\.?\//,'')}
 function setAttr(sel,attr,val){var el=document.querySelector(sel);if(el&&val!=null)el.setAttribute(attr,val)}
 function ldSet(o){var el=document.getElementById('ldx');if(!el){el=document.createElement('script');el.id='ldx';el.type='application/ld+json';document.head.appendChild(el)}el.textContent=JSON.stringify(o)}

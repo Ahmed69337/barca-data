@@ -1086,3 +1086,28 @@ html.light .lgr.on{background:rgba(165,0,68,.05)}
 .pv p:last-of-type{margin-bottom:0}
 .pvsrc{font-size:11.5px;color:var(--mut);margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
 html.light .pvsrc{color:#5b6472;border-color:#e2ded4}
+/* weekly podcast */
+.podsub{color:#c7d3e6;margin:-4px 0 16px;font-size:14.5px;line-height:1.85}
+.podlist{display:flex;flex-direction:column;gap:14px}
+.pod{background:#101725;border:1px solid #1c2638;border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -30px #000}
+.podh{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.podh b{font-size:16.5px;line-height:1.6;color:#fff}
+.podh span{color:#9fb0c8;font-size:12.5px}
+.podsum{margin:8px 0 12px;font-size:14px;line-height:1.9;color:#d9e1ee}
+.podp{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.podp audio{width:100%;max-width:520px;height:38px}
+.podwait,.podno{font-size:13px;color:#9fb0c8}
+.podno{background:#182238;border:1px solid #26344b;border-radius:10px;padding:7px 12px;display:inline-block}
+.poddl{font-size:12.5px;color:#ff8fb0}
+.podtx{margin-top:12px}
+.podtx summary{cursor:pointer;font-size:13.5px;color:#9fb0c8}
+.podtxb{white-space:pre-wrap;font-size:14px;line-height:2;margin-top:10px;border-top:1px solid #26344b;padding-top:12px;color:#dbe4f1}
+.podfeed{font-size:13.5px;color:#9fb0c8;margin:16px 0}
+html.light .podsub,html.light .podfeed{color:#5b6472}
+html.light .pod{background:#ffffff;border-color:#e2ded4;box-shadow:var(--sh)}
+html.light .podh b{color:#12161f}
+html.light .podh span,html.light .podtx summary{color:#5b6472}
+html.light .podsum{color:#2b3340}
+html.light .podno{background:#f2efe8;border-color:#e2ded4;color:#5b6472}
+html.light .podtxb{border-top-color:#e2ded4;color:#2b3340}
+@media(max-width:520px){.pod{padding:14px}.podh b{font-size:15.5px}.podp audio{max-width:100%}}

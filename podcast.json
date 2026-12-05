@@ -1,0 +1,13 @@
+{
+  "show": {
+    "title": "برشلونة اليوم — بودكاست أسبوعي",
+    "description": "ملخص أسبوعي لبرشلونة بالعربي: النتائج والأخبار والأرقام، من موقع برشلونة اليوم.",
+    "author": "برشلونة اليوم",
+    "link": "https://barcatoday.github.io/barca-data/",
+    "image": "https://barcatoday.github.io/barca-data/icon-512.png",
+    "language": "ar",
+    "category": "Sports",
+    "explicit": false
+  },
+  "episodes": []
+}
