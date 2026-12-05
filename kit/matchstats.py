@@ -5,7 +5,7 @@ Writes window.MATCHSTATS={updated,source:"ESPN",matches:{"<our id>":{...}}}.
 An entry is written only when the ESPN event agrees with our result row on
 date (Cairo), both teams and score. Unknown stats are omitted, never 0.
 """
-import json, re, sys, unicodedata, urllib.request
+import json, os, re, sys, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
@@ -187,16 +187,22 @@ def main():
             'stats': {'home': hs, 'away': as_},
         }
 
+    path = ROOT + '/matchstats.js'
+    old = open(path, encoding='utf-8').read() if os.path.exists(path) else ''
+    try:
+        prev = json.loads(old[old.find('{'):old.rfind('}') + 1]).get('matches') or {}
+    except Exception:
+        prev = None
+    # No change in the numbers means no write, so no empty commit every five
+    # minutes. updated then means the last time the data actually changed.
+    if prev == matches:
+        print('unchanged (%d matches)' % len(matches))
+        return
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
     body = ('window.MATCHSTATS={"updated":"%s","source":"ESPN","matches":%s};\n'
             % (now, json.dumps(matches, ensure_ascii=False, separators=(',', ':'), sort_keys=True)))
-    path = ROOT + '/matchstats.js'
-    old = open(path, encoding='utf-8').read() if __import__('os').path.exists(path) else ''
-    if old == body:
-        print('unchanged')
-        return
     open(path, 'w', encoding='utf-8').write(body)
-    print('wrote %d matches: %s' % (len(matches), ','.join(matches)))
+    print('wrote %d matches: %s' % (len(matches), ','.join(sorted(matches, key=int))))
 
 
 main()
