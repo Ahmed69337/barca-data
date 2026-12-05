@@ -86,3 +86,7 @@ rivals.json
 kit/rivals.mjs
 kit/rivals-feeds.json
 kit/rivals-drafts.json
+podcast.json
+podcast.xml
+audio/podcast/ep-2026-12-05.mp3
+podcast/ep-2026-12-05.txt

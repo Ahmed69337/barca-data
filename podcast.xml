@@ -11,6 +11,15 @@
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://barcatoday.github.io/barca-data/podcast.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 16:28:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:40:43 GMT</lastBuildDate>
+    <item>
+      <title>الحلقة 1: خماسية في لاكورونيا وأرقام رافينيا</title>
+      <description>نتائج الأسبوع وأهم أخباره وأرقام الفريق، والمباراة القادمة أمام سيلتا فيغو في سبوتيفاي كامب نو.</description>
+      <pubDate>Sat, 05 Dec 2026 03:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://barcatoday.github.io/barca-data/podcast/ep-2026-12-05</guid>
+      <enclosure url="https://barcatoday.github.io/barca-data/audio/podcast/ep-2026-12-05.mp3" length="1722453" type="audio/mpeg"/>
+      <itunes:duration>3:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
