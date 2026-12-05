@@ -1,7 +1,7 @@
 (function(){
 var D=window.BARCA,app=document.getElementById('app');
 var LANGS={ar:{n:'العربية الفصحى',c:'ع',h:'ar',d:'rtl'},arz:{n:'العامية المصرية',c:'مص',h:'ar-EG',d:'rtl'},ary:{n:'الدارجة المغربية',c:'مغ',h:'ar-MA',d:'rtl'},arq:{n:'الدارجة الجزائرية',c:'جز',h:'ar-DZ',d:'rtl'},en:{n:'English',c:'EN',h:'en',d:'ltr'},fr:{n:'Français',c:'FR',h:'fr',d:'ltr'}};var CHAIN={en:['en'],fr:['fr','en'],arz:['arz'],ary:['ary'],arq:['arq']};
-var LANG='ar';try{var sl=localStorage.getItem('barca-lang');if(sl&&LANGS[sl])LANG=sl;else{var nl=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'ar']),f=String(nl[0]||'ar').toLowerCase();LANG=/^ar[-_](eg|sd)/.test(f)?'arz':/^ar[-_]ma/.test(f)?'ary':/^ar[-_]dz/.test(f)?'arq':/^ar/.test(f)?'ar':/^fr/.test(f)?'fr':'en'}}catch(x){}var qm=/[?&]lang=(ar|arz|ary|arq|en|fr)/.exec(location.search);if(qm){LANG=qm[1];try{localStorage.setItem('barca-lang',LANG)}catch(x){}}
+var LANG='ar';try{var sl=localStorage.getItem('barca-lang');if(sl&&LANGS[sl])LANG=sl}catch(x){}var qm=/[?&]lang=(ar|arz|ary|arq|en|fr)/.exec(location.search);if(qm){LANG=qm[1];try{localStorage.setItem('barca-lang',LANG)}catch(x){}}
 var TWIN=/_(en|fr|arz|ary|arq)$/;function loc(o){if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o){r[k]=loc(o[k]);if(!TWIN.test(k)){var ch=CHAIN[LANG]||[];for(var i=0;i<ch.length;i++){var v=o[k+'_'+ch[i]];if(v!=null&&v!==''&&!(Array.isArray(v)&&!v.length)){r[k]=loc(v);break}}}}return r}return o}
 function nt(n){var e=n.nodeType===1?n:n.parentNode;return e&&e.closest&&e.closest('[data-nt]')}
 function trNode(n){if(nt(n))return;var v=n.nodeValue;if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)n.nodeValue=t}}
