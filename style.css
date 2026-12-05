@@ -613,3 +613,11 @@ h1,h2,h3,h4{letter-spacing:-.4px}
 .rows .row .m span,.rows .row .e span{color:#9aa8bf}
 .tblfoot{background:#0d1420;border-top:1px solid #1c2638}
 .tblcard .tblfoot,.tblcard .tblfoot span,.tblcard .tblfoot a{color:#9aa8bf}
+
+/* dark-theme surface fixes: these panels kept the light-theme white */
+.dr{background:var(--card)}
+.fts{background:var(--card)}
+.more{background:var(--card)}
+.srcf select{background:var(--card);color:var(--ink)}
+.qbox input{background:var(--card);color:var(--ink)}
+.lgm{background:var(--card)}
