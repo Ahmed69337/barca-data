@@ -175,7 +175,7 @@ return '<section class="lead"><div class="lead-car"><section class="car" id="car
 +sec('فيديوهات','أحدث الفيديوهات','/videos','كل الفيديوهات')+'<div class="vgrid vrow">'+((window.VIDEOS&&window.VIDEOS.videos)||[]).slice(0,3).map(vcard).join('')+'</div>'+'<div class="fbbox"><div class="fbb"><h2>تابعنا على فيسبوك</h2><p>مزيد من الأخبار والتحديثات على صفحتنا.</p><a class="fbbtn" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></div></div>'},
 '/news':function(){var items=D.news.filter(function(n){return(cat==='الكل'||n.category===cat)&&(src==='الكل'||n.source===src)});var srcs=Array.from(new Set(D.news.map(function(n){return n.source})));var shown=items.slice(0,lim);
 return sec('الأخبار','أخبار برشلونة')+'<div class="chips">'+D.newsCategories.map(function(c){return '<button data-c="'+e(c)+'"'+(c===cat?' class="on"':'')+'>'+e(c)+'</button>'}).join('')+'</div><div class="srcf"><label>المصدر: <select id="srcsel"><option>الكل</option>'+srcs.map(function(s){return '<option'+(s===src?' selected':'')+'>'+e(s)+'</option>'}).join('')+'</select></label><span>'+items.length+' خبر</span></div>'+(shown.length?'<div class="newsgrid">'+shown.slice(0,3).map(card).join('')+'</div>'+'<div class="minis">'+shown.slice(3).map(mini).join('')+'</div>':'<p>لا توجد أخبار في هذا القسم الآن.</p>')+adSlot('news')+(items.length>lim?'<button class="more" id="more">عرض المزيد ('+(items.length-lim)+' متبقٍ)</button>':'')},
-'/fixtures':function(){return liveCentre()+'<div style="height:22px"></div>'+sec('المباريات','المباريات القادمة')+'<div class="fxc">'+match(D.fixtures[0],'الأقرب')+'</div>'+'<div style="height:12px"></div>'+fx(D.fixtures.slice(1))+calBlock()+'<div class="note"><b>لم يُحدَّد بعد</b><br>'+e(D.copaNote)+' '+e(D.januaryNote)+'</div><a class="src" href="'+e(D.sources.schedule)+'" target="_blank" rel="noopener">الجدول الرسمي على موقع النادي</a>'},
+'/fixtures':function(){return liveCentre()+previewBlock()+'<div class="fxc">'+match(D.fixtures[0],'الأقرب')+'</div>'+'<div style="height:22px"></div>'+sec('المباريات','المباريات القادمة')+'<div style="height:12px"></div><div class="rows fxl">'+fx(D.fixtures)+'</div>'+calBlock()+'<div class="note"><b>لم يُحدَّد بعد</b><br>'+e(D.copaNote)+' '+e(D.januaryNote)+'</div><a class="src" href="'+e(D.sources.schedule)+'" target="_blank" rel="noopener">الجدول الرسمي على موقع النادي</a>'},
 '/results':function(){return lgStrip()+sec('النتائج','آخر 8 نتائج')+rs(D.results)+'<p style="font-size:13px;margin:10px 0">تُضاف نتيجة المباراة القادمة بعد انتهائها.</p><a class="src" href="'+e(D.sources.results)+'" target="_blank" rel="noopener">كل النتائج على موقع النادي الرسمي</a>'},
 '/stories':storiesPage,'/games':gamesPage,'/search':searchPage,'/analysis':function(){return sec('التحليل','تحليل وأرقام وتوقعات')+previewBox()+playersBox()+predBox()+sec('قراءات','قراءات من برشلونة')+'<div class="note">هذا تحليل وليس خبرًا. الأرقام من المصادر المذكورة، والرأي رأينا.</div>'+D.analysis.map(function(a){var p=D.photos[a.photo];return '<article class="card an">'+img(p)+'<div class="b"><span class="badge">'+e(a.date)+'</span><h3>'+e(a.title)+'</h3><p>'+e(a.intro)+'</p><ul>'+a.points.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul><div class="key">'+e(a.key)+'</div>'+a.links.map(function(l){return '<a class="src" style="margin-inline-end:12px" href="'+e(l.href)+'" target="_blank" rel="noopener">المصدر: <bdi>'+e(l.label)+'</bdi></a>'}).join('')+cred(p)+'</div></article>'}).join('')}
 };
@@ -604,6 +604,37 @@ function lgRender(){
   var y=new Date(Date.now()-864e5),ds=''+y.getUTCFullYear()+('0'+(y.getUTCMonth()+1)).slice(-2)+('0'+y.getUTCDate()).slice(-2);
   get(ds,function(k){if(!k){lgHide();return}draw(k)});
  });
+}
+/* ===== auto pre-match analysis (item 17) ===== */
+var LGTR={};try{for(var _k in LGTM){if(!LGTR[LGTM[_k]])LGTR[LGTM[_k]]=_k}}catch(_e){}
+function pvRow(arName){var st=(window.STATS&&window.STATS.standings)||[],en=LGTR[arName]||arName;
+ for(var i=0;i<st.length;i++){var x=st[i];if(x.name===en||x.short===en||x.abbr===en)return x}return null}
+function pvBarca(){var st=(window.STATS&&window.STATS.standings)||[];for(var i=0;i<st.length;i++){if(String(st[i].id)==='83')return st[i]}return null}
+function pvTop(){var sq=(window.STATS&&window.STATS.squad)||[],best=null;
+ sq.forEach(function(p){var g=(p.s||{}).totalGoals;if(g==null||+g<=0)return;if(!best||+g>+best.g)best={ar:p.ar||p.name,g:+g}});return best}
+function pvW(n){return n===1?'فوز':(n===2?'فوزان':(n<=10?n+' انتصارات':n+' انتصارًا'))}
+function pvD(n){return n===1?'تعادل':(n===2?'تعادلان':(n<=10?n+' تعادلات':n+' تعادلًا'))}
+function pvL(n){return n===1?'خسارة':(n===2?'خسارتان':(n<=10?n+' خسائر':n+' خسارة'))}
+function pvG(n){return n===1?'هدف واحد':(n===2?'هدفين':(n<=10?n+' أهداف':n+' هدفًا'))}
+function pv12(t){var m=String(t||'').match(/^(\d{1,2}):(\d{2})$/);if(!m)return String(t||'');var h=+m[1],mi=m[2],ap=h>=12?'م':'ص';h=h%12||12;return h+':'+mi+' '+ap}
+function pvForm(){var rs=(D.results||[]).slice(0,5);if(rs.length<3)return null;
+ var w=0,d=0,l=0;rs.forEach(function(r){var o=String(r.outcome||'');if(o.indexOf('فوز')>-1)w++;else if(o.indexOf('تعادل')>-1)d++;else if(o.indexOf('خسارة')>-1)l++});
+ return {n:rs.length,w:w,d:d,l:l}}
+function previewBlock(){
+ var f=(D.fixtures||[])[0];if(!f)return '';
+ var opp=(f.home==='برشلونة')?f.away:(f.away==='برشلونة'?f.home:'');
+ var B=pvBarca(),O=opp?pvRow(opp):null,lines=[];
+ if(B&&O){lines.push('برشلونة يدخل المباراة في المركز '+num(B.rank)+' بـ'+num(B.pts)+' نقطة من '+num(B.p)+' مباراة، و'+opp+' في المركز '+num(O.rank)+' بـ'+num(O.pts)+' نقطة.')}
+ else if(B){lines.push('برشلونة يدخل المباراة في المركز '+num(B.rank)+' بـ'+num(B.pts)+' نقطة من '+num(B.p)+' مباراة.')}
+ var F=pvForm();
+ if(F){var parts=[];if(F.w)parts.push(pvW(F.w));if(F.d)parts.push(pvD(F.d));if(F.l)parts.push(pvL(F.l));
+  lines.push('في آخر '+num(F.n)+' مباريات: '+parts.join('، ')+'.')}
+ var T=pvTop();
+ if(T)lines.push('هداف الفريق في الدوري حتى الآن: '+T.ar+' بـ'+pvG(T.g)+'.');
+ var when=[];if(f.venue)when.push(f.venue);if(f.date)when.push(f.date);if(f.mecca)when.push('الساعة '+pv12(f.mecca)+' بتوقيت مكة');
+ if(when.length)lines.push('المباراة على '+when.join(' · ')+'.');
+ if(!lines.length)return '';
+ return sec('قبل المباراة','تحليل: '+f.home+' ضد '+f.away)+'<div class="card pv"><div class="b">'+lines.map(function(x){return '<p>'+e(x)+'</p>'}).join('')+'<p class="pvsrc">مكتوب آليًا من أرقام الموقع: ترتيب الدوري وأرقام اللاعبين من ESPN، والنتائج من صفحة النتائج.</p></div></div>';
 }
 pages['/table']=tablePageLive;pages['/squad']=squadPage;
 /* ===== player photo gallery (licensed only) ===== */
