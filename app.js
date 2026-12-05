@@ -162,7 +162,7 @@ if(o.an.length)h+='<h3 class="sh">التحليل</h3>'+o.an.map(function(x){retu
 return h}
 var lastQ='';
 function searchPage(){setTimeout(function(){var i=document.getElementById('qi');if(!i)return;i.value=lastQ;i.focus();i.oninput=function(){lastQ=i.value;document.getElementById('qr').innerHTML=searchHTML(lastQ)};document.getElementById('qr').innerHTML=searchHTML(lastQ)},0);return sec('بحث','ابحث في الموقع')+'<div class="qbox"><input id="qi" type="search" placeholder="اسم لاعب أو فريق أو كلمة من خبر" autocomplete="off" enterkeyhint="search"></div><div id="qr"></div>'}
-var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
+var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
 function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" class="dr" aria-hidden="true"><div class="dh"><b>القائمة</b><button id="dx" class="hb" aria-label="إغلاق">✕</button></div>'+MENU.map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'<a class="fbl" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a></aside>'}
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
@@ -267,6 +267,29 @@ function initAudio(){var b=document.getElementById('aubtn');if(!b)return;AU.segs
  auPaint()}
 window.addEventListener('hashchange',function(){if((location.hash||'').indexOf('/audio')<0){try{window.speechSynthesis&&window.speechSynthesis.cancel()}catch(x){}AU.on=false;AU.paused=false;AU.qi=0;AU.i=0}});
 pages['/audio']=audioPage;
+/* ===== scorers and player rankings ===== */
+var SCK={goals:'totalGoals',assists:'goalAssists',apps:'appearances',mins:'minutes'};
+var SCLBL={goals:'الأهداف',assists:'الصناعة',apps:'المشاركات',mins:'الدقائق'};
+var SCSORT='goals';
+function scVal(p,k){var x=(p&&p.s)||{};return x[SCK[k]]||0}
+function scSorted(k){return (ST().squad||[]).slice().sort(function(a,b){return scVal(b,k)-scVal(a,k)||scVal(b,'goals')-scVal(a,'goals')||scVal(b,'assists')-scVal(a,'assists')})}
+function scInit(p){var n=String(p.ar||p.name||'?');return n.slice(0,1)}
+function scRow(p,i,k){var s=p.s||{},me=k==='goals'?' pts':'',ma=k==='assists'?' pts':'';
+ return '<tr><td class="pos"><span class="sc-r'+(i<3?' r'+(i+1):'')+'">'+(i+1)+'</span></td>'
+ +'<td class="tm"><a class="sc-p" href="#/player/'+e(p.id)+'">'+(p.img?'<img src="'+e(p.img)+'" alt="'+e(p.ar||p.name)+'" loading="lazy" decoding="async">':'<span class="sc-i">'+e(scInit(p))+'</span>')+'<span class="sc-n"><b>'+e(p.ar||p.name)+'</b><small>'+e(p.name||'')+'</small></span></a></td>'
+ +'<td class="pos sc-x">'+e(posAr(p))+'</td><td class="sc-c-apps">'+num(s.appearances)+'</td><td class="'+me.trim()+'">'+num(s.totalGoals)+'</td><td class="'+ma.trim()+'">'+num(s.goalAssists)+'</td><td class="sc-x sc-c-mins">'+num(s.minutes)+'</td></tr>'}
+function scHero(){var L=scSorted('goals'),p=L[0];if(!p)return '';var s=p.s||{};
+ return '<div class="schero"><a class="schimg" href="#/player/'+e(p.id)+'">'+(p.img?'<img src="'+e(p.img)+'" alt="'+e(p.ar||p.name)+'" loading="lazy" decoding="async">':'<span class="sc-i big">'+e(scInit(p))+'</span>')+'</a><div class="schb"><span class="badge">هداف الفريق</span><h3><a href="#/player/'+e(p.id)+'">'+e(p.ar||p.name)+'</a></h3><div class="schn"><div><b>'+num(s.totalGoals)+'</b><span>هدف</span></div><div><b>'+num(s.goalAssists)+'</b><span>صناعة</span></div><div><b>'+num(s.appearances)+'</b><span>مباراة</span></div><div><b>'+num(s.minutes)+'</b><span>دقيقة</span></div></div></div></div>'}
+function scChips(){var out='';for(var k in SCK){out+='<button type="button" data-k="'+k+'"'+(k===SCSORT?' class="on"':'')+'>'+SCLBL[k]+'</button>'}return '<div class="chips" id="scchips">'+out+'</div>'}
+function scTable(){return '<div class="tblcard"><div class="tblwrap"><table class="tbl sctbl'+(SCSORT==='mins'?' mins':'')+'" id="sctbl"><thead><tr><th>#</th><th>اللاعب</th><th class="sc-x">المركز</th><th class="sc-c-apps">لعب</th><th>أهداف</th><th>صناعة</th><th class="sc-x sc-c-mins">دقائق</th></tr></thead><tbody id="scbody">'+scSorted(SCSORT).map(function(p,i){return scRow(p,i,SCSORT)}).join('')+'</tbody></table></div><div class="tblfoot"><span>المصدر: ESPN · إحصائيات الدوري الإسباني</span><span>'+e(stDate())+'</span></div></div>'}
+function scorersPage(){setTimeout(initScorers,0);
+ return sec('الفريق','هدافو الفريق وترتيب اللاعبين')
+ +'<p class="scnote">أرقام هذا الموسم في الدوري الإسباني، من ESPN عبر ملف إحصائيات الموقع. رتّب الجدول بالضغط على أي عمود، واضغط اسم اللاعب لصفحته.</p>'
+ +scHero()+scChips()+scTable()
+ +'<p class="sm" style="margin-top:14px">هدافو الدوري كله وصنّاع الأهداف على مستوى الليجا تجدهم في <a class="src" href="https://www.espn.com/soccer/stats/_/league/esp.1" target="_blank" rel="noopener">صفحة إحصائيات ESPN</a>.</p>'}
+function initScorers(){var ch=document.getElementById('scchips'),tb=document.getElementById('scbody');if(!ch||!tb)return;
+ Array.prototype.forEach.call(ch.querySelectorAll('button'),function(b){b.classList.toggle('on',b.getAttribute('data-k')===SCSORT);b.onclick=function(){SCSORT=b.getAttribute('data-k');var tb2=document.getElementById('sctbl');if(tb2)tb2.classList.toggle('mins',SCSORT==='mins');Array.prototype.forEach.call(ch.querySelectorAll('button'),function(x){x.classList.toggle('on',x===b)});tb.innerHTML=scSorted(SCSORT).map(function(p,i){return scRow(p,i,SCSORT)}).join('')}})}
+pages['/scorers']=scorersPage;
 pages['/table']=tablePageLive;pages['/squad']=squadPage;
 var tabs=[['/','الرئيسية','⌂'],['/news','الأخبار','▤'],['/fixtures','المباريات','◷'],['/results','النتائج','✓'],['/videos','فيديوهات','▷'],['/stories','قصص','★'],['/analysis','التحليل','✎'],['/games','ألعاب','▶']];
 function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}if(LANG!=='ar')trTree(document.getElementById('app'))}
@@ -291,7 +314,7 @@ function tablePageLive(){var h=tablePage();setTimeout(liveTable,0);return h}
 function pcard(p){var pos=posAr(p);var img=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.ar||p.name)+'" loading="lazy" decoding="async">':'<span class="mono"><b>'+e(p.jersey||'')+'</b><i>'+e(posAr(p))+'</i></span>';
 return '<a class="pcard'+(p.photo?'':' nophoto')+'" href="#/player/'+p.id+'">'+img+'<span class="pnum">'+(p.jersey||'')+'</span><span class="pb"><b>'+e(p.ar||p.name)+'</b><small>'+e(pos)+'</small><span class="pst"><i>'+num(p.s&&p.s.appearances)+'</i> مباراة · <i>'+num(p.s&&p.s.totalGoals)+'</i> هدف</span></span></a>'}
 function squadPage(){var S=ST().squad||[];var G={G:'حراس المرمى',D:'الدفاع',M:'الوسط',F:'الهجوم'};
-var h=sec('الفريق','لاعبو الفريق الأول')+'<p class="sm" style="margin:-6px 0 16px">الأرقام في الدوري الإسباني هذا الموسم، من ESPN. اضغط على أي لاعب لصفحته.</p>';
+var h=sec('الفريق','لاعبو الفريق الأول','/scorers','الهدافون')+'<p class="sm" style="margin:-6px 0 16px">الأرقام في الدوري الإسباني هذا الموسم، من ESPN. اضغط على أي لاعب لصفحته.</p>';
 ['G','D','M','F'].forEach(function(k){var L=S.filter(function(p){return p.pos===k});if(!L.length)return;
  h+='<h3 class="sh">'+G[k]+'</h3><div class="pgrid">'+L.sort(function(a,b){return (a.jersey||99)-(b.jersey||99)}).map(pcard).join('')+'</div>'});
 h+='<p class="sm" style="margin-top:18px">صور اللاعبين من ويكيميديا كومنز بتراخيص حرة، والمصوّر مذكور في صفحة كل لاعب.</p>';
