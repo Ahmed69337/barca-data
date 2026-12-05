@@ -492,3 +492,11 @@ html.en .slide h2,html.en .card h3,html.en .art-t{line-height:1.3}
  .tbl .ab{display:none}
  .tbl td.pos{width:22px}
 }
+/* number tile for players without a photo */
+.pcard .mono{background:linear-gradient(155deg,#0d1c38 0%,#16335f 55%,#3a0f2a 100%);color:#fff;flex-direction:column;gap:6px}
+.pcard .mono b{font-size:46px;font-weight:700;color:#fff;line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.pcard .mono i{font-style:normal;font-size:11px;color:#c3cee2;letter-spacing:.4px}
+.pcard.nophoto .pnum{display:none}
+.plimg .mono.big{background:linear-gradient(155deg,#0d1c38 0%,#16335f 55%,#3a0f2a 100%);flex-direction:column;gap:10px}
+.plimg .mono.big b{font-size:84px;color:#fff;line-height:1}
+.plimg .mono.big i{font-style:normal;font-size:14px;color:#c3cee2}
