@@ -54,10 +54,19 @@ def fetch(url):
 
 
 def our_results():
+    """Results as the site shows them: content.json wins when it has more rows,
+    because app.js adopts it over data.js."""
+    out = []
     s = open(ROOT + '/data.js', encoding='utf-8').read()
     i = s.find('"results":[') + len('"results":')
-    arr, _ = json.JSONDecoder().raw_decode(s[i:])
-    return arr
+    out, _ = json.JSONDecoder().raw_decode(s[i:])
+    try:
+        c = json.load(open(ROOT + '/content.json', encoding='utf-8'))
+        if len(c.get('results') or []) >= len(out):
+            out = c['results']
+    except Exception:
+        pass
+    return out
 
 
 def our_date(txt):
