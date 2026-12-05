@@ -26,7 +26,14 @@ const draws = (n) => { n = +n || 0; if (n === 0) return 'بدون تعادل'; i
 const losses = (n) => { n = +n || 0; if (n === 0) return 'بدون خسارة'; if (n === 1) return 'خسارة واحدة'; if (n === 2) return 'خسارتين'; if (n <= 10) return n + ' خسائر'; return n + ' خسارة'; };
 const rank = (n) => { n = +n || 0; return n === 1 ? 'الأول' : String(n); };
 const assists = (n) => { n = +n || 0; if (n === 1) return 'تمريرة حاسمة واحدة'; if (n === 2) return 'تمريرتين حاسمتين'; if (n <= 10) return n + ' تمريرات حاسمة'; return n + ' تمريرة حاسمة'; };
-const cut = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; const i = s.lastIndexOf(' ', n); return (i > 40 ? s.slice(0, i) : s.slice(0, n)) + '…'; };
+const cut = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s;
+  if (s.length <= n + 140) return s;
+  const after = s.indexOf('. ', n);
+  if (after > -1 && after < n + 140) return s.slice(0, after + 1).trim();
+  const head = s.slice(0, n), end = head.lastIndexOf('. ');
+  if (end > 40) return head.slice(0, end + 1).trim();
+  const i = s.lastIndexOf(' ', n);
+  return (i > 40 ? s.slice(0, i) : head).replace(/[،,؛;:]\s*$/, '').trim() + '.'; };
 const first = (s) => { s = String(s || '').replace(/\s+/g, ' ').trim(); const i = s.indexOf('. '); return i > 40 ? s.slice(0, i + 1) : s; };
 
 const C = JSON.parse(fs.readFileSync(path.join(root, 'content.json'), 'utf8'));
