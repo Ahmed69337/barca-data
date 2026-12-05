@@ -611,3 +611,5 @@ h1,h2,h3,h4{letter-spacing:-.4px}
 .ftc p,.ftc span,.ftc a{color:#9aa8bf}
 .src,.lulink{color:#e8b64a}
 .rows .row .m span,.rows .row .e span{color:#9aa8bf}
+.tblfoot{background:#0d1420;border-top:1px solid #1c2638}
+.tblcard .tblfoot,.tblcard .tblfoot span,.tblcard .tblfoot a{color:#9aa8bf}
