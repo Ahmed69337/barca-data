@@ -162,7 +162,7 @@ if(o.an.length)h+='<h3 class="sh">التحليل</h3>'+o.an.map(function(x){retu
 return h}
 var lastQ='';
 function searchPage(){setTimeout(function(){var i=document.getElementById('qi');if(!i)return;i.value=lastQ;i.focus();i.oninput=function(){lastQ=i.value;document.getElementById('qr').innerHTML=searchHTML(lastQ)};document.getElementById('qr').innerHTML=searchHTML(lastQ)},0);return sec('بحث','ابحث في الموقع')+'<div class="qbox"><input id="qi" type="search" placeholder="اسم لاعب أو فريق أو كلمة من خبر" autocomplete="off" enterkeyhint="search"></div><div id="qr"></div>'}
-var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/podcast','بودكاست'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/gallery','صور اللاعبين'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
+var MENU=[['/','الرئيسية'],['/news','الأخبار'],['/audio','ملخص صوتي'],['/podcast','بودكاست'],['/history','تاريخ البارسا'],['/fixtures','المباريات'],['/results','النتائج'],['/table','الترتيب'],['/squad','اللاعبون'],['/scorers','الهدافون'],['/gallery','صور اللاعبين'],['/stories','قصص'],['/analysis','التحليل'],['/games','ألعاب'],['/search','بحث'],['/about','عن الموقع'],['/privacy','سياسة الخصوصية'],['/contact','تواصل معنا'],['/disclaimer','إخلاء مسؤولية']];
 function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" class="dr" aria-hidden="true"><div class="dh"><b>القائمة</b><button id="dx" class="hb" aria-label="إغلاق">✕</button></div>'+MENU.map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'<a class="fbl" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a></aside>'}
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
@@ -292,6 +292,18 @@ function podcastPage(){var S=podShow(),E=podEps(),body;
  setTimeout(function(){podInit();if(!POD.data&&!POD.err){podLoad(function(){if((location.hash||'').indexOf('/podcast')>-1)render()})}},0);
  return sec('صوتيات','بودكاست برشلونة اليوم')+'<p class="podsub">'+e(S.description||'ملخص أسبوعي لبرشلونة بالعربي: النتائج والأخبار والأرقام من موقع برشلونة اليوم.')+'</p>'+body+'<p class="podfeed">أضف البودكاست إلى تطبيقك: <a class="src" href="podcast.xml">رابط الـ RSS</a></p>'+'<div class="note"><b>كيف يعمل</b><br>كل حلقة ملف صوتي حقيقي مسجّل ويُشغَّل من الموقع مباشرة، وتُضاف إلى تطبيق البودكاست من رابط الـ RSS. الحلقة تنزل بعد نهاية الجولة، ولا تُعرض حلقة قبل نهايتها.</div>'}
 pages['/podcast']=podcastPage;
+/* ===== club history ===== */
+function histSrc(k){var S=(window.HISTORY&&HISTORY.meta&&HISTORY.meta.sources)||{};return S[k]||''}
+function histLbl(k){return ({club:'موقع النادي الرسمي',honours:'موقع النادي — صفحة الألقاب',wiki:'ويكيبيديا — FC Barcelona'})[k]||k}
+function histLink(k){var u=histSrc(k);return u?'<a class="hsrc" href="'+e(u)+'" target="_blank" rel="noopener">المصدر: '+e(histLbl(k))+'</a>':''}
+function historyPage(){var H=window.HISTORY||{},T=H.timeline||[],P=H.pieces||[],TR=H.trophies||[],asof=(H.meta&&H.meta.asof)||'';
+ if(!T.length)return sec('تاريخ','تاريخ البارسا')+'<div class="note">لا توجد بيانات تاريخية محمّلة الآن.</div>';
+ var tr=TR.length?'<div class="histtr">'+TR.map(function(x){return '<div class="htr"><b>'+x.n+'</b><span>'+e(x.k)+'</span></div>'}).join('')+'</div>'+'<p class="histsrc">أرقام الألقاب كما ينشرها موقع النادي، محدَّثة حتى '+e(asof)+'. '+histLink('honours')+'</p>':'';
+ var tl='<ol class="histl">'+T.map(function(x){return '<li class="hitem"><span class="hy">'+e(x.y)+'</span><div class="hbody"><b>'+e(x.t)+'</b><p>'+e(x.d)+'</p>'+histLink(x.s)+'</div></li>'}).join('')+'</ol>';
+ var pc=P.map(function(x){return '<div class="histp"><b>'+e(x.t)+'</b>'+x.p.map(function(q){return '<p>'+e(q)+'</p>'}).join('')+histLink(x.s)+'</div>'}).join('');
+ return sec('تاريخ','تاريخ البارسا')+'<p class="histsub">من إعلان غامبر في صحيفة سنة 1899 إلى اليوم: محطات النادي الأساسية، كل واحدة مع مصدرها. التواريخ والأرقام منقولة كما وردت في المصدر، وما لا يستند إلى مصدر لا يُنشر هنا.</p>'+tr+tl+'<div class="sec"><div><small>لحظات</small><h2>ثلاث لحظات صنعت النادي</h2></div></div>'+pc+'<div class="note"><b>عن المصادر</b><br>صفحة التاريخ وصفحة الألقاب من موقع النادي الرسمي، وبقية التواريخ من مقالة النادي على ويكيبيديا، وكل بند يذكر مصدره تحته. أرقام الألقاب تخصّ ما ينشره النادي في تاريخ التحديث المذكور، وقد تتغيّر بعد كل موسم.</div>'}
+pages['/history']=historyPage;
+
 
 /* ===== scorers and player rankings ===== */
 var SCK={goals:'totalGoals',assists:'goalAssists',apps:'appearances',mins:'minutes'};
@@ -318,7 +330,7 @@ function initScorers(){var ch=document.getElementById('scchips'),tb=document.get
 pages['/scorers']=scorersPage;
 /* ===== SEO: per-page meta and structured data ===== */
 var BASE='https://barcatoday.github.io/barca-data/',SITE='برشلونة اليوم',FBURL='https://www.facebook.com/profile.php?id=100090815015369';
-var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/podcast':'بودكاست برشلونة اليوم الأسبوعي','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
+var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/podcast':'بودكاست برشلونة اليوم الأسبوعي','/history':'تاريخ نادي برشلونة','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
 function absImg(x){if(!x)return BASE+'og.png';if(/^https?:/.test(x))return x;return BASE+String(x).replace(/^\.?\//,'')}
 function setAttr(sel,attr,val){var el=document.querySelector(sel);if(el&&val!=null)el.setAttribute(attr,val)}
 function ldSet(o){var el=document.getElementById('ldx');if(!el){el=document.createElement('script');el.id='ldx';el.type='application/ld+json';document.head.appendChild(el)}el.textContent=JSON.stringify(o)}

@@ -1111,3 +1111,33 @@ html.light .podsum{color:#2b3340}
 html.light .podno{background:#f2efe8;border-color:#e2ded4;color:#5b6472}
 html.light .podtxb{border-top-color:#e2ded4;color:#2b3340}
 @media(max-width:520px){.pod{padding:14px}.podh b{font-size:15.5px}.podp audio{max-width:100%}}
+
+/* club history */
+.histsub{color:#c7d3e6;margin:-4px 0 18px;font-size:14.5px;line-height:1.9}
+.histtr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 8px}
+.htr{background:#101725;border:1px solid #1c2638;border-radius:14px;padding:12px 10px;text-align:center}
+.htr b{display:block;font-size:26px;line-height:1.2;color:#e8b64a}
+.htr span{display:block;font-size:12px;color:#9fb0c8;margin-top:4px;line-height:1.5}
+.histsrc{font-size:12.5px;color:#9fb0c8;margin:0 0 18px}
+.histl{list-style:none;padding:0;margin:10px 0 0;position:relative}
+.hitem{display:flex;gap:14px;padding:0 0 20px;position:relative}
+.hitem::before{content:"";position:absolute;inset-inline-start:37px;top:26px;bottom:0;width:1px;background:#26344b}
+.hitem:last-child::before{display:none}
+.hy{flex:none;width:75px;text-align:center;font-size:12.5px;font-weight:700;color:#e8b64a;background:#141d2e;border:1px solid #26344b;border-radius:999px;padding:5px 6px;height:26px;line-height:16px;white-space:nowrap}
+.hbody b{display:block;font-size:16px;color:#fff;margin-bottom:4px}
+.hbody p{font-size:14px;line-height:1.95;color:#d9e1ee;margin:0 0 6px}
+.hsrc{font-size:12px;color:#ff8fb0;text-decoration:none}
+.histp{background:#101725;border:1px solid #1c2638;border-radius:18px;padding:16px 18px;margin:14px 0;box-shadow:0 20px 40px -30px #000}
+.histp b{display:block;font-size:17px;color:#fff;margin-bottom:8px}
+.histp p{font-size:14px;line-height:2;color:#d9e1ee;margin:0 0 10px}
+html.light .histsub,html.light .histsrc{color:#5b6472}
+html.light .htr{background:#fff;border-color:#e2ded4}
+html.light .htr b{color:#8a6a12}
+html.light .htr span{color:#5b6472}
+html.light .hitem::before{background:#e2ded4}
+html.light .hy{background:#f2efe8;border-color:#e2ded4;color:#8a6a12}
+html.light .hbody b,html.light .histp b{color:#12161f}
+html.light .hbody p,html.light .histp p{color:#2b3340}
+html.light .histp{background:#fff;border-color:#e2ded4;box-shadow:var(--sh)}
+html.light .hsrc{color:#a50044}
+@media(max-width:520px){.histtr{grid-template-columns:repeat(2,minmax(0,1fr))}.hy{width:64px;font-size:11.5px}.hitem::before{inset-inline-start:32px}.hitem{gap:10px}}
