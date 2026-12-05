@@ -43,7 +43,48 @@ function dayLbl(f){var k=fxMs(f);if(isNaN(k))return f.date||'القادمة';var
 function match(f,l){var li=findLU(f.home,f.away);var LV=liveOn();if(LV&&(String(LV.id)===String(f.id)||(LV.home===f.home&&LV.away===f.away)))return liveBox(LV)+(li>=0?'<p><a class="lulink" href="#/lineup/'+li+'">عرض التشكيلة الرسمية ‹</a></p>':'');return '<div class="match"><span class="badge">'+l+' · '+e(f.comp)+'</span><div class="teams"><b>'+e(f.home)+'</b><i>ضد</i><b>'+e(f.away)+'</b></div>'+cdBox(f)+'<div class="mm"><span>'+e(f.date)+'</span><span class="t">'+e(t12(mc(f)))+'</span></div><div class="sub">بتوقيت مكة المكرمة · القاهرة '+e(t12(f.cairo))+' · '+e(f.venue)+'</div>'+(li>=0?'<a class="lulink" href="#/lineup/'+li+'">عرض التشكيلة الرسمية ‹</a>':'')+'</div>'}
 function fx(a){return a.map(function(f){var li=findLU(f.home,f.away);return (li>=0?'<a class="row lurow" href="#/lineup/'+li+'"><span class="badge">صدرت التشكيلة الرسمية ‹</span></a>':'')+'<div class="row"><div class="m"><b>'+e(f.home)+' ضد '+e(f.away)+'</b><span>'+e(f.comp)+' · '+e(f.date)+' · '+e(f.venue)+'</span>'+(f.note?'<span>'+e(f.note)+'</span>':'')+'</div><div class="e"><b>'+e(t12(mc(f)))+'</b><span>القاهرة '+e(t12(f.cairo))+'</span></div></div>'}).join('')}
 function rs(a){return a.map(function(r){return '<a class="row rlink" href="#/match/'+r.id+'"><div class="m"><b>'+e(r.home)+' ضد '+e(r.away)+'</b><span>'+e(r.comp)+' · '+e(r.date)+'</span></div><div class="e"><b>'+e(r.score)+'</b><span class="'+(r.outcome==='فوز'?'w':'l')+'">'+e(r.outcome)+'</span></div><span class="chev">‹</span></a>'}).join('')}
-function matchPage(id){if(id==='live'){var LV=liveOn();return sec('مباشر','المباراة الآن')+(LV?liveBox(LV,1):'<div class="note">لا توجد مباراة جارية الآن.</div>')+'<p><a class="src" href="#/fixtures">المباريات القادمة</a></p>'}var r=D.results.filter(function(x){return String(x.id)===String(id)})[0];if(!r)return sec('المباراة','لم يُعثر على المباراة')+'<p><a class="src" href="#/results">رجوع للنتائج</a></p>';var d=r.detail||{};
+
+/* ---------- live match centre: ESPN, self-updating ---------- */
+var ESPN_API='https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/',BARCA_ID='83',LVTIMER=null;
+function arP(n){try{var S=window.STATS,sq=(S&&S.squad)||[];for(var i=0;i<sq.length;i++){if(String(sq[i].name).toLowerCase()===String(n).toLowerCase())return sq[i].ar||n}}catch(x){}return n}
+function lvKick(iso){try{var t=new Date(iso);if(isNaN(t))return '';var m=new Date(t.getTime()+108e5),h=m.getUTCHours(),mi=m.getUTCMinutes(),ap=h>=12?'م':'ص';h=h%12||12;return h+':'+(mi<10?'0':'')+mi+' '+ap+' بتوقيت مكة'}catch(x){return ''}}
+function lvStateAr(st){var n=(st.type||{}).name||'',map={STATUS_SCHEDULED:'لم تبدأ',STATUS_FIRST_HALF:'الشوط الأول',STATUS_HALFTIME:'استراحة بين الشوطين',STATUS_SECOND_HALF:'الشوط الثاني',STATUS_IN_PROGRESS:'جارية الآن',STATUS_FULL_TIME:'انتهت المباراة',STATUS_FINAL:'انتهت المباراة',STATUS_POSTPONED:'مؤجلة',STATUS_CANCELED:'ملغاة'};return map[n]||(st.type||{}).detail||''}
+function lvMinute(st){var n=(st.type||{}).name||'',cl=st.displayClock||'';if(n==='STATUS_HALFTIME')return 'استراحة';if(n==='STATUS_FIRST_HALF'||n==='STATUS_SECOND_HALF'||n==='STATUS_IN_PROGRESS'||n==='STATUS_EXTRA_TIME')return cl?String(cl).replace(/['\u2032\u2019]/g,'')+"'":'';return ''}
+function lvCard(ev,sum){
+  var c=(ev.competitions||[])[0]||{},st=c.status||{},comp=c.competitors||[];
+  var hm=comp.filter(function(x){return x.homeAway==='home'})[0]||comp[0]||{},aw=comp.filter(function(x){return x.homeAway==='away'})[0]||comp[1]||{};
+  var live=((st.type||{}).state==='in'),min=lvMinute(st),rows='';
+  var hasXI=!!(sum&&sum.rosters&&sum.rosters.length===2&&sum.rosters.some(function(t){return (t.roster||[]).some(function(p){return p.starter})}));
+  if(hasXI){
+    rows='<div class="lvx">'+sum.rosters.map(function(t){
+      var nm=(t.team||{}).displayName||'',f=t.formation||'',all=t.roster||[];
+      var xi=all.filter(function(p){return p.starter}),subs=all.filter(function(p){return !p.starter});
+      return '<div class="lvxt"><h4>'+e(nm)+(f?' <span class="fm">'+e(f)+'</span>':'')+'</h4>'+
+        (xi.length?'<ol class="lvxi">'+xi.map(function(p){var a=p.athlete||{};return '<li><b>'+e(p.jersey||'')+'</b> '+e(arP(a.displayName||''))+'</li>'}).join('')+'</ol>':'<p class="sm">لم تُعلن التشكيلة بعد.</p>')+
+        (subs.length?'<details class="lvsub"><summary>البدلاء ('+subs.length+')</summary><p class="sm">'+subs.map(function(p){return e(arP(((p.athlete||{}).displayName)||''))}).join('، ')+'</p></details>':'')+
+      '</div>'}).join('')+'</div>';
+  } else rows='<div class="note">لم تُعلن التشكيلة بعد. تُنشر عادة قبل المباراة بنحو ساعة.</div>';
+  var stamp='';try{stamp=new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true,numberingSystem:'latn'}).format(new Date())+' بتوقيت مكة'}catch(x){}
+  return '<div class="lvc2'+(live?' islive':'')+'"><div class="lvch"><span class="lvpill">'+(live?'<i></i>مباشر':e(lvStateAr(st)))+'</span>'+(min?'<span class="lvmin2">'+e(min)+'</span>':'')+'<span class="lvco">'+e((((c.notes||[])[0]||{}).headline)||'الدوري الإسباني')+'</span></div>'+
+   '<div class="lvsc2"><b>'+e(((hm.team||{}).displayName)||'')+'</b><div class="lvn2"><span>'+e(hm.score==null?'0':hm.score)+'</span><em>–</em><span>'+e(aw.score==null?'0':aw.score)+'</span></div><b>'+e(((aw.team||{}).displayName)||'')+'</b></div>'+
+   '<div class="lvmeta"><span>'+e(lvKick(ev.date))+'</span>'+((ev.venue&&ev.venue.fullName)?' · '+e(ev.venue.fullName):'')+'</div>'+rows+
+   '<div class="lvfoot">المصدر: ESPN · آخر تحديث '+e(stamp)+'</div></div>';
+}
+function liveCentre(){setTimeout(initLive,0);
+  return sec('مباشر','مركز المباراة')+'<div id="liveC"><div class="note">جارٍ تحميل بيانات المباراة من ESPN…</div></div><p class="sm">النتيجة والدقيقة والتشكيلة تُحدَّث تلقائيًا كل ٣٠ ثانية ما دامت الصفحة مفتوحة، والمصدر ESPN. الأسماء العربية للاعبي برشلونة من قائمة الفريق في الموقع.</p>'}
+function stopLive(){if(LVTIMER){clearInterval(LVTIMER);LVTIMER=null}}
+function initLive(){stopLive();loadLive();LVTIMER=setInterval(function(){if((location.hash||'').indexOf('/match/live')<0){stopLive();return}loadLive()},3e4)}
+function loadLive(){
+  var box=document.getElementById('liveC');if(!box)return;
+  fetch(ESPN_API+'scoreboard').then(function(r){return r.json()}).then(function(d){
+    var evs=d.events||[],ev=null,i,j,cs;
+    for(i=0;i<evs.length;i++){cs=(((evs[i].competitions||[])[0]||{}).competitors)||[];for(j=0;j<cs.length;j++){if(String((cs[j].team||{}).id)===BARCA_ID){ev=evs[i];break}}if(ev)break}
+    if(!ev){box.innerHTML='<div class="note">لا توجد مباراة لبرشلونة في الدوري الإسباني اليوم.</div>';return}
+    fetch(ESPN_API+'summary?event='+encodeURIComponent(ev.id)).then(function(r){return r.json()}).catch(function(){return null}).then(function(sum){box.innerHTML=lvCard(ev,sum)});
+  }).catch(function(){box.innerHTML='<div class="note">تعذّر تحديث بيانات المباراة الآن، وسنعيد المحاولة تلقائيًا.</div>'});
+}
+
+function matchPage(id){if(id==='live'){return liveCentre()}var r=D.results.filter(function(x){return String(x.id)===String(id)})[0];if(!r)return sec('المباراة','لم يُعثر على المباراة')+'<p><a class="src" href="#/results">رجوع للنتائج</a></p>';var d=r.detail||{};
 var sc=String(r.score).split('-').map(function(x){return x.trim()});
 var h='<a class="back" href="#/results">‹ كل النتائج</a><div class="mhead"><span class="badge">'+e(r.comp)+'</span><div class="mscore"><b>'+e(r.home)+'</b><div class="big"><span>'+e(sc[0]||'')+'</span><i>-</i><span>'+e(sc[1]||'')+'</span></div><b>'+e(r.away)+'</b></div><div class="mmeta"><span>'+e(r.date)+'</span>'+(d.venue?'<span>'+e(d.venue)+'</span>':'')+'<span class="'+(r.outcome==='فوز'?'w':'l')+'">'+e(r.outcome)+' لبرشلونة</span></div></div>';
 if(d.summary)h+=sec('ملخص','ملخص المباراة').replace('class="sec"','class="sec sm"')+'<div class="card"><div class="b"><p>'+e(d.summary)+'</p></div></div>';
@@ -140,7 +181,7 @@ function posAr(p){var m={G:'حارس مرمى',D:'مدافع',M:'وسط',F:'مه
 function monogram(name){var w=String(name||'').trim().split(/\s+/);return (w[0]||'').charAt(0)+(w[1]?w[1].charAt(0):'')}
 function trow(r){var me=(r.name||'').toLowerCase().indexOf('barcelona')>-1;return '<tr class="'+(me?'me':'')+'"><td class="pos">'+e(r.rank)+'</td><td class="tm"><span class="ab">'+e(r.abbr||'')+'</span> '+e(r.name)+'</td><td>'+num(r.p)+'</td><td>'+num(r.w)+'</td><td>'+num(r.d)+'</td><td>'+num(r.l)+'</td><td>'+num(r.gf)+'</td><td>'+num(r.ga)+'</td><td>'+(r.gd>0?'+':'')+num(r.gd)+'</td><td class="pts">'+num(r.pts)+'</td></tr>'}
 function espnRows(d){var g=(d.children&&d.children[0]&&d.children[0].standings)||d.standings;var E=(g&&g.entries)||[];var out=[];E.forEach(function(e){var t=e.team||{},m={};e.stats.forEach(function(x){m[x.name]=x.value});out.push({id:t.id,name:t.displayName||t.name,short:t.shortDisplayName,abbr:t.abbreviation,rank:Math.round(m.rank||0),p:Math.round(m.gamesPlayed||0),w:Math.round(m.wins||0),d:Math.round(m.ties||0),l:Math.round(m.losses||0),gf:Math.round(m.pointsFor||0),ga:Math.round(m.pointsAgainst||0),gd:Math.round(m.pointDifferential||0),pts:Math.round(m.points||0)})});out.sort(function(a,b){return a.rank-b.rank||b.pts-a.pts});return out}
-function liveTable(){var tb=document.querySelector('.tbl tbody');if(!tb)return;var el=document.getElementById('tbltime');if(el)el.textContent='جارٍ التحديث…';fetch('https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var rows=espnRows(d);if(!rows.length)throw 0;var S=ST();S.standings=rows;S.updated=new Date().toISOString();window.STATS=S;tb.innerHTML=rows.map(trow).join('');var e2=document.getElementById('tbltime');if(e2)e2.textContent=stDate()}).catch(function(){var e2=document.getElementById('tbltime');if(e2)e2.textContent='تعذّر التحديث الآن · '+stDate()})}
+function liveTable(){var tb=document.querySelector('.tbl tbody');if(!tb)return;var el=document.getElementById('tbltime');if(el)el.textContent='جارٍ التحديث…';fetch('https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var rows=espnRows(d);if(!rows.length)throw 0;var S=ST();S.standings=rows;S.updated=new Date().toISOString();window.STATS=S;tb.innerHTML=rows.map(trow).join('');var e2=document.getElementById('tbltime');if(e2)e2.textContent=stDate()}).catch(function(){var e2=document.getElementById('tbltime');if(e2)e2.textContent='تعذّر التحديث الآن · '+stDate()})}
 function tablePage(){var s=ST();var R=(s.standings||[]).slice().sort(function(a,b){return (a.rank||99)-(b.rank||99)||b.pts-a.pts});
 var rows=R.map(trow).join('');
 return sec('الدوري','ترتيب الدوري الإسباني ⁦2026-27⁩')

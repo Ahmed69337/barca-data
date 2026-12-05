@@ -686,3 +686,30 @@ small,.cm-t,.cm-s,.ccred,.hl-m,.cred,.art-meta,.srcbox,.srcbox span,.tblfoot,.tb
 
 /* video titles: let each title pick its own direction so Latin titles with leading numbers keep their order */
 .vcard h3,.vcard .vk{unicode-bidi:plaintext}
+/* live match centre */
+.lvc2{background:#0e1524;border:1px solid #26344b;border-radius:20px;padding:18px 20px;margin-top:12px;box-shadow:0 30px 60px -40px #000}
+.lvc2.islive{border-color:#3a1226;background:linear-gradient(160deg,#1a0d17,#0e1524 55%)}
+.lvch{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.lvpill{display:inline-flex;align-items:center;gap:6px;background:rgba(232,182,74,.16);color:#e8b64a;border-radius:999px;padding:4px 12px;font-size:11px;font-weight:700}
+.lvc2.islive .lvpill{background:rgba(224,18,89,.92);color:#fff}
+.lvpill i{width:7px;height:7px;border-radius:50%;background:#fff;animation:lvpulse 1.4s infinite}
+@keyframes lvpulse{0%,100%{opacity:1}50%{opacity:.25}}
+.lvmin2{background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.lvco{margin-inline-start:auto;font-size:11px;color:#c9d4e4}
+.lvsc2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:6px 0 4px}
+.lvsc2 b{font-size:19px;color:#fff;line-height:1.3}
+.lvsc2 b:last-child{text-align:end}
+.lvn2{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.lvn2 span{font-size:40px;font-weight:800;color:#fff;line-height:1}
+.lvn2 em{font-size:20px;color:#7f8da3;font-style:normal}
+.lvmeta{font-size:12px;color:#c9d4e4;margin-bottom:10px}
+.lvx{display:grid;grid-template-columns:1fr 1fr;gap:18px;border-top:1px solid #26344b;padding-top:14px;margin-top:8px}
+.lvxt h4{font-size:14px;color:#fff;margin-bottom:8px}
+.lvxt h4 .fm{color:#e8b64a;font-size:11px;font-weight:600}
+.lvxi{list-style:none;padding:0;margin:0;display:grid;gap:5px}
+.lvxi li{font-size:12.5px;color:#dbe4f1;line-height:1.5}
+.lvxi b{color:#8d9bb2;font-weight:600;font-size:11px;min-width:16px;display:inline-block}
+.lvsub{margin-top:10px}
+.lvsub summary{font-size:11.5px;color:#e8b64a;cursor:pointer}
+.lvfoot{border-top:1px solid #26344b;margin-top:14px;padding-top:10px;font-size:11px;color:#9aa8bf}
+@media(max-width:700px){.lvx{grid-template-columns:1fr}.lvsc2 b{font-size:15px}.lvn2 span{font-size:32px}}
