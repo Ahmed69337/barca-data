@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:38:54Z",
+ "updated": "2026-12-05T16:46:08Z",
  "teams": [
   {
    "id": "real",
@@ -14,6 +14,16 @@
  ],
  "items": [
   {
+   "id": "atletico-289ef832",
+   "team": "atletico",
+   "title": "كورديرو فيغا حكمًا لمباراة أتلتيكو وبيتيس",
+   "summary": "أُعلن تعيين أدريان كورديرو فيغا حكمًا لمباراة أتلتيكو مدريد وبيتيس في الليجا، التي تُلعب غدًا الأحد في ملعب ميتروبوليتانو.",
+   "at": "2026-12-05T15:28:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259519/adrian-cordero-vega-pita-atletico-madrid-betis.html",
+   "comp": "الليجا"
+  },
+  {
    "id": "real-f686ae40",
    "team": "real",
    "title": "مورينيو: \"ديكو سعيد بعمل لا يقوم به هو بل يقوم به غيره\"",
@@ -21,6 +31,16 @@
    "at": "2026-12-05T14:53:16.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259497/mourinho-deco-feliz-trabajo-no-alguien.html",
+   "comp": "الليجا"
+  },
+  {
+   "id": "atletico-3d98ffb2",
+   "team": "atletico",
+   "title": "بيتيس يصل إلى الميتروبوليتانو بتحذير لأتلتيكو",
+   "summary": "يستقبل أتلتيكو مدريد بيتيس يوم الأحد 6 ديسمبر، ويأتي الفريق الأندلسي إلى الميتروبوليتانو بما حدث في الموسم الماضي كتحذير للمضيف.",
+   "at": "2026-12-05T14:44:18.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259513/aviso-betis-atletico-hito-quieren-evitar-equipo-colchonero.html",
    "comp": "الليجا"
   },
   {
@@ -32,6 +52,16 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259502/simeone-vuelve-enfriar-tema-renovacion.html",
    "comp": "الليجا"
+  },
+  {
+   "id": "real-59af2586",
+   "team": "real",
+   "title": "أرقام طريفة قبل مواجهة ريال آبيلا وريال مدريد في الكأس",
+   "summary": "تجاوز عدد سكان آبيلا 60 ألف نسمة للمرة الأولى بحسب بيانات المعهد الوطني للإحصاء، وهو رقم لا يملأ سانتياغو برنابيو، في معطى طريف قبل مواجهة الفريقين في كأس الملك.",
+   "at": "2026-12-05T13:05:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259458/curiosidades-real-avila-real-madrid-inedito-historia.html",
+   "comp": "كأس الملك"
   },
   {
    "id": "atletico-69845bd9",
@@ -51,6 +81,16 @@
    "at": "2026-12-05T12:08:25.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259473/vuelve-cuti-romero-numeros-atletico-hablan-solos.html",
+   "comp": "الليجا"
+  },
+  {
+   "id": "atletico-0a8074cb",
+   "team": "atletico",
+   "title": "سيميوني: \"البعض كان مختبئًا في الرمل ينتظر، وأنا هادئ\"",
+   "summary": "علّق دييغو بابلو سيميوني في مؤتمر صحفي قبل مواجهة بيتيس على الجدل الذي أثارته تصريحاته بعد الخسارة أمام برشلونة، وقال إن البعض كان مختبئًا في الرمل ينتظر وإنه هو هادئ.",
+   "at": "2026-12-05T11:49:22.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259466/simeone-sobre-revuelo-palabras-estaban-escondidos-arena-esperando-tranquilo.html",
    "comp": "الليجا"
   },
   {
