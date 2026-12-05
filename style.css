@@ -683,3 +683,6 @@ small,.cm-t,.cm-s,.ccred,.hl-m,.cred,.art-meta,.srcbox,.srcbox span,.tblfoot,.tb
 .vrow{margin-bottom:8px}
 .vrow .vb h3{font-size:14.5px}
 .vrow .vm{display:none}
+
+/* video titles: let each title pick its own direction so Latin titles with leading numbers keep their order */
+.vcard h3,.vcard .vk{unicode-bidi:plaintext}
