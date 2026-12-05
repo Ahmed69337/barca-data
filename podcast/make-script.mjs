@@ -26,6 +26,30 @@ const draws = (n) => { n = +n || 0; if (n === 0) return 'بدون تعادل'; i
 const losses = (n) => { n = +n || 0; if (n === 0) return 'بدون خسارة'; if (n === 1) return 'خسارة واحدة'; if (n === 2) return 'خسارتين'; if (n <= 10) return n + ' خسائر'; return n + ' خسارة'; };
 const rank = (n) => { n = +n || 0; return n === 1 ? 'الأول' : String(n); };
 const assists = (n) => { n = +n || 0; if (n === 1) return 'تمريرة حاسمة واحدة'; if (n === 2) return 'تمريرتين حاسمتين'; if (n <= 10) return n + ' تمريرات حاسمة'; return n + ' تمريرة حاسمة'; };
+
+/* spoken news: one passage per item, written for the ear.
+   No category label, no headline read aloud, no summary that repeats its headline. */
+const stripLabels = (t) => String(t || '').replace(/^((تقرير|مباريات|انتقالات|إصابات|إشاعة|شائعة|تحليل|عاجل|رسمي|مباراة)\s*[:：]\s*)+/, '').trim();
+const normAr = (t) => String(t || '').replace(/[\u064B-\u0652\u0670]/g, '').replace(/[إأآا]/g, 'ا').replace(/[ةه]/g, 'ه').replace(/[ىي]/g, 'ي').replace(/[^\u0621-\u064Aa-zA-Z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
+const passage = (n) => {
+  let s = String(n.summary || '').replace(/\s+/g, ' ').trim();
+  if (s.length < 40) return '';
+  const t = normAr(n.title), y = normAr(s);
+  if (t.length > 20 && (y.indexOf(t) > -1 || t.indexOf(y.slice(0, 30)) > -1)) return '';
+  const rumour = /إشاعة|شائعة|تقارير/.test(String(n.category || '') + ' ' + String(n.title || '').slice(0, 40));
+  s = stripLabels(s).replace(/^\(?إشاعة\)?\s*[:：-]?\s*/, '');
+  let out = '';
+  for (const part of s.split(/(?<=\.)\s+/)) {
+    if (!part) continue;
+    if (out && (out + ' ' + part).length > 190) break;
+    out = out ? out + ' ' + part : part;
+    if (out.length > 110) break;
+  }
+  out = out.trim();
+  if (!out) return '';
+  if (!/[.!؟]$/.test(out)) out += '.';
+  return (rumour ? 'بحسب تقرير، ' : '') + out;
+};
 const cut = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= n) return s;
   if (s.length <= n + 140) return s;
   const after = s.indexOf('. ', n);
@@ -45,7 +69,22 @@ const labels = new Set(window.map((d) => arLbl(new Date(d + 'T09:00:00+03:00')))
 
 const weekNews = (C.news || []).filter((n) => { const t = Date.parse(n.at); return !isNaN(t) && wset.has(iso(new Date(t))); })
   .sort((a, b) => (Date.parse(b.at) || 0) - (Date.parse(a.at) || 0));
-const weekRes = (C.results || []).filter((r) => labels.has(String(r.date || '').trim()));
+const droppedResults = [];
+const weekRes = [];
+{
+  const seenRounds = new Set();
+  for (const r of (C.results || [])) {
+    if (!labels.has(String(r.date || '').trim())) continue;
+    if (!r.score || !String(r.score).match(/\d/)) { droppedResults.push((r.id || '?') + ': no score'); continue; }
+    if (/مقدمة|معاينة/.test(String(r.comp || ''))) { droppedResults.push((r.id || '?') + ': preview row, not a played match (' + r.comp + ')'); continue; }
+    const round = (String(r.comp || '').match(/الجولة\s*(\d+)/) || [])[1];
+    if (round) {
+      if (seenRounds.has(round)) { droppedResults.push((r.id || '?') + ': duplicate round ' + round); continue; }
+      seenRounds.add(round);
+    }
+    weekRes.push(r);
+  }
+}
 const next = (C.fixtures || [])[0] || null;
 const bar = (S.standings || []).find((r) => String(r.id) === '83' || /barcelona/i.test(r.name || '')) || null;
 const top = (S.squad || []).filter((p) => p && p.s && +p.s.totalGoals > 0).sort((a, b) => +b.s.totalGoals - +a.s.totalGoals)[0] || null;
@@ -70,11 +109,9 @@ if (weekRes.length) {
 }
 
 H('أخبار الأسبوع');
-if (weekNews.length) {
-  weekNews.slice(0, 6).forEach((n) => {
-    L.push(n.category + ': ' + n.title + '.');
-    if (n.summary) L.push(cut(first(n.summary), 170));
-  });
+const newsPassages = weekNews.map((n) => passage(n)).filter(Boolean).slice(0, 7);
+if (newsPassages.length) {
+  newsPassages.forEach((p) => L.push(p));
 } else {
   L.push('لم يُنشر خبر جديد على الموقع في آخر سبعة أيام.');
 }
@@ -117,4 +154,5 @@ if (words > 800) { console.error('script is ' + words + ' words, over the 800 li
 const out = path.join(root, 'podcast', 'ep-' + date + '.txt');
 fs.writeFileSync(out, L.join('\n') + '\n');
 console.log(out + ' — ' + spoken.length + ' sentences, ' + words + ' words, about ' + Math.round(words / 130) + ' min');
-console.log('week: ' + window[window.length - 1] + ' to ' + date + ' | results ' + weekRes.length + ', news ' + weekNews.length);
+console.log('week: ' + window[window.length - 1] + ' to ' + date + ' | results ' + weekRes.length + ', news ' + weekNews.length + ', spoken news ' + newsPassages.length);
+droppedResults.forEach((d) => console.log('  dropped result ' + d));
