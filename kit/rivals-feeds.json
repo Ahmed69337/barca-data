@@ -1,0 +1,8 @@
+[
+ {"name":"Mundo Deportivo","url":"https://www.mundodeportivo.com/rss/futbol/real-madrid"},
+ {"name":"Mundo Deportivo","url":"https://www.mundodeportivo.com/rss/futbol/atletico-madrid"},
+ {"name":"Marca","url":"https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml"},
+ {"name":"Marca","url":"https://e00-marca.uecdn.es/rss/futbol/primera-division.xml"},
+ {"name":"Football España","url":"https://www.football-espana.net/feed"},
+ {"name":"ESPN","url":"https://www.espn.com/espn/rss/soccer/news"}
+]

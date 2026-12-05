@@ -82,3 +82,7 @@ sw.js
 kit/files.txt
 kit/matchstats.py
 kit/sync-data.py
+rivals.json
+kit/rivals.mjs
+kit/rivals-feeds.json
+kit/rivals-drafts.json
