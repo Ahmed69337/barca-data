@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:46:08Z",
+ "updated": "2026-12-05T17:08:55Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,15 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-55885a73",
+   "team": "atletico",
+   "title": "غريمالدو بلا راحة: \"نخاطر به لكننا نحتاج الأفضل لنفوز\"",
+   "summary": "من بين كل تعاقدات أتلتيكو مدريد في سوق الصيف الماضي، كان أليخاندرو غريمالدو الأكثر حضورًا في الفريق، ولا راحة له في الحساب.",
+   "at": "2026-12-05T17:01:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259517/grimaldo-descanso-arriesgamos-necesitamos-mejores-ganar.html"
+  },
   {
    "id": "atletico-289ef832",
    "team": "atletico",
