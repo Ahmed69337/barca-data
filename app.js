@@ -134,7 +134,7 @@ function previewBox(){var p=D.preview;if(!p)return '';return '<article class="ca
 function playersBox(){var p=D.players;if(!p)return '';return sec('أرقام','أرقام الفريق واللاعبين')+'<article class="card an"><div class="b"><span class="badge">'+e(p.asOf||'')+'</span><h3>'+e(p.title||'الهدافين')+'</h3><table class="tb"><thead><tr><th>اللاعب</th><th>أهداف</th><th>ملاحظة</th></tr></thead><tbody>'+p.rows.map(function(r){return '<tr><td>'+e(r.name)+'</td><td>'+e(r.goals)+'</td><td>'+e(r.note||'')+'</td></tr>'}).join('')+'</tbody></table>'+(p.team?'<ul>'+p.team.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul>':'')+(p.note?'<p class="sm">'+e(p.note)+'</p>':'')+(p.sources||[]).map(function(l){return '<a class="src" style="margin-inline-end:12px" href="'+e(l.href)+'" target="_blank" rel="noopener">المصدر: <bdi>'+e(l.label)+'</bdi></a>'}).join('')+'</div></article>'}
 function predBox(){var P=D.predictions;if(!P||!P.length)return '';return sec('توقعات','توقعاتنا للمباريات القادمة')+'<div class="note">هذا رأينا بناءً على الأرقام، وليس معلومة مؤكدة ولا نصيحة مراهنة.</div>'+P.map(function(x){return '<article class="card an"><div class="b"><span class="badge">رأينا · '+e(x.date||'')+'</span><h3>'+e(x.match)+'</h3><div class="key">'+e(x.pick)+'</div><p>'+e(x.why)+'</p></div></article>'}).join('')}
 
-function gamesPage(){setTimeout(initGame,0);var best=+(localStorage.getItem('pk_best')||0);return sec('ألعاب','ركلات الترجيح')+'<div class="card gm"><div class="b"><p class="gmin">تسدّد 5 ركلات وتتصدّى لـ5 ركلات، ومن يسجّل أكثر يفوز. لعبة ترفيهية فقط.</p><div class="gscore"><div><small>أنت</small><b id="gs1">0</b></div><div class="gst" id="gst">اضغط على «ابدأ»</div><div><small>الخصم</small><b id="gs2">0</b></div></div><div class="goal" id="goal"><div class="keeper" id="kp">حارس</div><div class="ball" id="bl"></div><div class="zones" id="zn"><button data-z="0" aria-label="يسار"></button><button data-z="1" aria-label="وسط"></button><button data-z="2" aria-label="يمين"></button></div></div><div class="gdots" id="gd"></div><button class="gbtn" id="gb">ابدأ اللعب</button><p class="sm" id="gbest">أفضل نتيجة لك: '+best+' من 5 أهداف</p></div></div>'}
+function gamesPage(){setTimeout(initGame,0);setTimeout(initGuess,0);setTimeout(initQuiz,0);var best=+(localStorage.getItem('pk_best')||0);return sec('ألعاب','ألعاب برشلونة')+'<div class="card gm"><div class="b"><h3 class="gt">ركلات الترجيح</h3><p class="gmin">تسدّد 5 ركلات وتتصدّى لـ5 ركلات، ومن يسجّل أكثر يفوز. لعبة ترفيهية فقط.</p><div class="gscore"><div><small>أنت</small><b id="gs1">0</b></div><div class="gst" id="gst">اضغط على «ابدأ»</div><div><small>الخصم</small><b id="gs2">0</b></div></div><div class="goal" id="goal"><div class="keeper" id="kp">حارس</div><div class="ball" id="bl"></div><div class="zones" id="zn"><button data-z="0" aria-label="يسار"></button><button data-z="1" aria-label="وسط"></button><button data-z="2" aria-label="يمين"></button></div></div><div class="gdots" id="gd"></div><button class="gbtn" id="gb">ابدأ اللعب</button><p class="sm" id="gbest">أفضل نتيجة لك: '+best+' من 5 أهداف</p></div></div>'+guessCard()+quizCard()+'<p class="sm" style="margin-top:14px">القرائن والأسئلة مبنية على أرقام الموقع نفسها، من إحصائيات ESPN. الألعاب ترفيهية وغير رسمية.</p>'}
 function initGame(){var goal=document.getElementById('goal');if(!goal)return;var kp=document.getElementById('kp'),bl=document.getElementById('bl'),st=document.getElementById('gst'),s1=document.getElementById('gs1'),s2=document.getElementById('gs2'),gb=document.getElementById('gb'),gd=document.getElementById('gd'),zn=document.getElementById('zn');var X=[-30,0,30];var round,me,cpu,phase,busy,hist;
 function dots(){gd.innerHTML=hist.map(function(h){return '<i class="'+(h?'g':'x')+'">'+(h?'✓':'✕')+'</i>'}).join('')}
 function reset(){kp.style.transform='translateX(0)';bl.style.transform='translate(0,0) scale(1)';kp.className='keeper'}
@@ -336,6 +336,60 @@ function adSlot(name){var A=window.ADS;if(!A||!A.enabled||!A.client||!A.slots||!
 function initAds(){var A=window.ADS;if(!A||!A.enabled||!A.client)return;
  if(!document.getElementById('adsjs')){var sc=document.createElement('script');sc.id='adsjs';sc.async=true;sc.crossOrigin='anonymous';sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(A.client);document.head.appendChild(sc)}
  Array.prototype.forEach.call(document.querySelectorAll('.adsbygoogle'),function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(x){}})}
+/* ===== extra games: guess the player, quick quiz ===== */
+function gShuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function gPool(){return (ST().squad||[]).filter(function(p){return p&&p.ar&&p.s&&(p.s.appearances||0)>0})}
+function gBest(k){return +(localStorage.getItem(k)||0)}
+function gSetBest(k,v){if(v>gBest(k)){try{localStorage.setItem(k,String(v))}catch(x){}}return gBest(k)}
+var CCAR={Belgium:'بلجيكا',Brazil:'البرازيل',Croatia:'كرواتيا',Denmark:'الدنمارك',Egypt:'مصر',England:'إنجلترا',France:'فرنسا',Germany:'ألمانيا',Israel:'إسرائيل',Netherlands:'هولندا',Poland:'بولندا',Portugal:'البرتغال',Spain:'إسبانيا',Sweden:'السويد'};
+function ctar(c){return CCAR[c]||''}
+var GQN=5;
+function guessCard(){return '<div class="card gm"><div class="b"><h3 class="gt">من هو اللاعب؟</h3><p class="gmin">خمسة لاعبين من الفريق الأول. اقرأ القرائن الثلاثة واختر الاسم الصحيح.</p><div class="gq" id="gq">اضغط «ابدأ» للعب</div><div class="gopts" id="gopts"></div><p class="gfb" id="gfb"></p><button class="gbtn" id="gnext">ابدأ</button><p class="sm" id="gbest2">أفضل نتيجة لك: '+gBest('gq_best')+' من '+GQN+'</p></div></div>'}
+function initGuess(){var q=document.getElementById('gq');if(!q)return;var op=document.getElementById('gopts'),fb=document.getElementById('gfb'),nx=document.getElementById('gnext'),bs=document.getElementById('gbest2');
+ var pool=gPool(),round=0,score=0,target=null,opts=[],locked=false;
+ function paint(){q.innerHTML='<span class="gprog">سؤال '+(round+1)+' من '+GQN+'</span><b>'+e(target.ar)+'؟</b>';q.innerHTML='<span class="gprog">لاعب '+(round+1)+' من '+GQN+' · النتيجة '+score+'</span>';var cl=['المركز: '+e(posAr(target)),'القميص: '+e(target.jersey||'—'),'البلد: '+e(ctar(target.cc)||target.cc||'—'),'مباريات هذا الموسم: '+num(target.s.appearances),'أهداف هذا الموسم: '+num(target.s.totalGoals)];q.innerHTML+='<ul class="gclues">'+cl.slice(0,3).map(function(c){return '<li>'+c+'</li>'}).join('')+'</ul>';
+  op.innerHTML=opts.map(function(nm,i){return '<button type="button" data-i="'+i+'">'+e(nm)+'</button>'}).join('')}
+ function nextRound(){if(round>=GQN){finish();return}locked=false;fb.textContent='';nx.style.display='none';
+  var rest=pool.filter(function(p){return p!==target});target=rest[Math.floor(Math.random()*rest.length)]||pool[0];
+  var others=gShuffle(pool.filter(function(p){return p!==target})).slice(0,3).map(function(p){return p.ar});
+  opts=gShuffle([target.ar].concat(others));paint();
+  Array.prototype.forEach.call(op.querySelectorAll('button'),function(b){b.onclick=function(){
+   if(locked)return;locked=true;var ok=b.textContent===target.ar;if(ok)score++;
+   Array.prototype.forEach.call(op.querySelectorAll('button'),function(x){if(x.textContent===target.ar)x.classList.add('ok')});
+   if(!ok)b.classList.add('no');
+   fb.innerHTML=ok?'<b class="ok">صحيح.</b> ':'<b class="no">خطأ.</b> الجواب: '+e(target.ar)+'. ';
+   fb.innerHTML+=e(target.ar)+' — '+e(posAr(target))+'، '+num(target.s.totalGoals)+' هدف في '+num(target.s.appearances)+' مباراة.';
+   round++;nx.style.display='';nx.textContent=round>=GQN?'شاهد النتيجة':'السؤال التالي'}})}
+ function finish(){var b=gSetBest('gq_best',score);q.innerHTML='<span class="gprog">انتهت الجولة</span><b>نتيجتك: '+score+' من '+GQN+'</b>';op.innerHTML='';fb.textContent=score===GQN?'كل الأسماء صحيحة. ما شاء الله.':score>=3?'نتيجة جيدة، جرّب مرة أخرى.':'لا بأس، الأسماء تثبت مع التكرار.';bs.textContent='أفضل نتيجة لك: '+b+' من '+GQN;nx.textContent='العب مجددًا';nx.onclick=function(){round=0;score=0;nx.onclick=nextRound;nextRound()}}
+ nx.onclick=nextRound;nextRound()}
+var QQN=6;
+function quizCard(){return '<div class="card gm"><div class="b"><h3 class="gt">اختبار سريع</h3><p class="gmin">ستة أسئلة من أرقام الفريق هذا الموسم. كل الأرقام من إحصائيات ESPN نفسها التي في صفحات الموقع.</p><div class="gq" id="zq">اضغط «ابدأ» للعب</div><div class="gopts" id="zopts"></div><p class="gfb" id="zfb"></p><button class="gbtn" id="znext">ابدأ</button><p class="sm" id="zbest">أفضل نتيجة لك: '+gBest('qq_best')+' من '+QQN+'</p></div></div>'}
+function quizBank(){var Q=[],S=ST(),sq=gPool(),st=(S.standings||[]).filter(function(r){return String(r.id)==='83'||/barcelona/i.test(r.name||'')})[0],res=(D.results||[])[0],fx=(D.fixtures||[])[0];
+ if(sq.length>=4){var top=sq.slice().sort(function(a,b){return (b.s.totalGoals||0)-(a.s.totalGoals||0)})[0];var bad=gShuffle(sq.filter(function(p){return p!==top})).slice(0,3).map(function(p){return p.ar});
+  Q.push({q:'من هو هداف الفريق في الدوري هذا الموسم؟',o:gShuffle([top.ar].concat(bad)),a:top.ar,why:top.ar+' سجّل '+num(top.s.totalGoals)+' هدفًا.'});
+  var most=sq.slice().sort(function(a,b){return (b.s.appearances||0)-(a.s.appearances||0)})[0];var bad2=gShuffle(sq.filter(function(p){return p!==most})).slice(0,3).map(function(p){return p.ar});
+  Q.push({q:'من لعب أكثر مباريات هذا الموسم؟',o:gShuffle([most.ar].concat(bad2)),a:most.ar,why:most.ar+' لعب '+num(most.s.appearances)+' مباراة.'});
+  var as=sq.slice().sort(function(a,b){return (b.s.goalAssists||0)-(a.s.goalAssists||0)})[0];var bad3=gShuffle(sq.filter(function(p){return p!==as})).slice(0,3).map(function(p){return p.ar});
+  Q.push({q:'من أكثر لاعب صناعةً للأهداف هذا الموسم؟',o:gShuffle([as.ar].concat(bad3)),a:as.ar,why:as.ar+' صنع '+num(as.s.goalAssists)+' هدفًا.'});
+  var rp=sq[Math.floor(Math.random()*sq.length)];var posAr1=posAr(rp);var others=gShuffle(['حارس مرمى','مدافع','وسط','مهاجم'].filter(function(x){return x!==posAr1})).slice(0,3);
+  Q.push({q:'في أي مركز يلعب '+rp.ar+'؟',o:gShuffle([posAr1].concat(others)),a:posAr1,why:rp.ar+' — '+posAr1+'.'})}
+ if(st&&st.pts!=null){var v=st.pts;Q.push({q:'كم نقطة جمعها برشلونة في الليجا هذا الموسم؟',o:gShuffle([String(v),String(v+3),String(v-3),String(v+6)]),a:String(v),why:'برشلونة جمع '+v+' نقطة في '+st.p+' مباراة.'})}
+ if(st&&st.gf!=null){var g=st.gf;Q.push({q:'كم هدفًا سجّل برشلونة في الليجا هذا الموسم؟',o:gShuffle([String(g),String(g+4),String(g-5),String(g+9)]),a:String(g),why:'سجّل '+g+' هدفًا واستقبل '+st.ga+'.'})}
+ if(res){var sc=String(res.score||'').split('-').map(function(x){return parseInt(x,10)});if(sc.length===2&&!isNaN(sc[0])&&!isNaN(sc[1])){var win=sc[0]>sc[1]?res.home:sc[1]>sc[0]?res.away:'تعادل';var others2=gShuffle([res.home,res.away,'تعادل'].filter(function(x){return x!==win}));
+  Q.push({q:'من فاز في آخر مباراة رسمية لبرشلونة؟',o:gShuffle([win].concat(others2)),a:win,why:res.home+' '+res.score+' '+res.away+' — '+res.comp+'.'})}}
+ if(fx){var who=fx.home+' ضد '+fx.away;var alt=gShuffle([(D.fixtures||[])[1],(D.fixtures||[])[2]].filter(Boolean).map(function(f){return f.home+' ضد '+f.away})).slice(0,3);
+  if(alt.length===3)Q.push({q:'من هو الخصم القادم لبرشلونة؟',o:gShuffle([who].concat(alt)),a:who,why:who+'، '+fx.comp+'.'})}
+ return gShuffle(Q).slice(0,QQN)}
+function initQuiz(){var q=document.getElementById('zq');if(!q)return;var op=document.getElementById('zopts'),fb=document.getElementById('zfb'),nx=document.getElementById('znext'),bs=document.getElementById('zbest');
+ var bank=quizBank(),i=0,score=0,locked=false;
+ if(!bank.length){q.textContent='لا توجد بيانات كافية الآن.';nx.style.display='none';return}
+ function paint(){var it=bank[i];q.innerHTML='<span class="gprog">سؤال '+(i+1)+' من '+bank.length+' · النتيجة '+score+'</span><b>'+e(it.q)+'</b>';op.innerHTML=it.o.map(function(x,k){return '<button type="button" data-k="'+k+'">'+e(x)+'</button>'}).join('');fb.textContent='';nx.style.display='none';locked=false;
+  Array.prototype.forEach.call(op.querySelectorAll('button'),function(b){b.onclick=function(){if(locked)return;locked=true;var ok=b.textContent===it.a;if(ok)score++;
+   Array.prototype.forEach.call(op.querySelectorAll('button'),function(x){if(x.textContent===it.a)x.classList.add('ok')});if(!ok)b.classList.add('no');
+   fb.innerHTML=(ok?'<b class="ok">صحيح.</b> ':'<b class="no">خطأ.</b> ')+e(it.why);i++;nx.style.display='';nx.textContent=i>=bank.length?'شاهد النتيجة':'السؤال التالي'}})}
+ function finish(){var b=gSetBest('qq_best',score);q.innerHTML='<span class="gprog">انتهى الاختبار</span><b>نتيجتك: '+score+' من '+bank.length+'</b>';op.innerHTML='';fb.textContent=score===bank.length?'كامل العلامة.':'الأرقام في الصفحات تتحدث كل فترة، جرّب بعد التحديث.';bs.textContent='أفضل نتيجة لك: '+b+' من '+QQN;nx.textContent='العب مجددًا';nx.onclick=function(){bank=quizBank();i=0;score=0;nx.onclick=next;next()}}
+ function next(){if(i>=bank.length){finish();return}paint()}
+ nx.onclick=next;next()}
 pages['/table']=tablePageLive;pages['/squad']=squadPage;
 var tabs=[['/','الرئيسية','⌂'],['/news','الأخبار','▤'],['/fixtures','المباريات','◷'],['/results','النتائج','✓'],['/videos','فيديوهات','▷'],['/stories','قصص','★'],['/analysis','التحليل','✎'],['/games','ألعاب','▶']];
 function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}if(LANG!=='ar')trTree(document.getElementById('app'))}

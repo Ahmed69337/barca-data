@@ -912,3 +912,31 @@ html.light .sctbl td.pts{color:#a3103f}
 .adslot{display:block;width:100%;min-height:80px}
 html.light .adwrap{background:#f7f5f0;border-color:#d8d3c7}
 html.light .adlbl{color:#6b7382}
+/* ===== extra games ===== */
+.gm h3.gt{font-size:19px;margin:0 0 4px}
+.gq{background:#0d1420;border:1px solid #1c2638;border-radius:12px;padding:14px 16px;margin:12px 0;font-size:14.5px;line-height:1.9;min-height:96px}
+.gq b{display:block;font-size:16px;color:#fff;margin-top:2px}
+.gprog{display:inline-block;font-size:10.5px;font-weight:700;color:#e8b64a;letter-spacing:.08em;margin-bottom:6px}
+.gclues{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:6px}
+.gclues li{font-size:13.5px;color:#dbe3f0;padding-inline-start:16px;position:relative}
+.gclues li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:6px;height:6px;border-radius:50%;background:#e8b64a}
+.gopts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}
+.gopts button{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#e6ecf7;border-radius:12px;padding:12px 8px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:.15s}
+.gopts button:hover{border-color:#3a4b6b;background:rgba(255,255,255,.09)}
+.gopts button.ok{background:rgba(18,122,61,.35);border-color:#1f9e57;color:#c8f5d9}
+.gopts button.no{background:rgba(179,38,62,.32);border-color:#c33a55;color:#ffd7de}
+.gfb{font-size:13.5px;line-height:1.8;min-height:22px;margin:6px 0 0;color:#c7d3e6}
+.gfb b.ok{color:#4ad18a}
+.gfb b.no{color:#ff8fa3}
+html.light .gq{background:#f7f5f0;border-color:#e2ded4}
+html.light .gq b{color:#12161f}
+html.light .gprog{color:#a3103f}
+html.light .gclues li{color:#2b3340}
+html.light .gclues li::before{background:#c98f16}
+html.light .gopts button{border-color:#d9d4c8;background:#fff;color:#12161f}
+html.light .gopts button.ok{background:#e7f6ec;border-color:#1f9e57;color:#0d5b2c}
+html.light .gopts button.no{background:#fdeaee;border-color:#c33a55;color:#8c1e33}
+html.light .gfb{color:#2b3340}
+html.light .gfb b.ok{color:#127a3d}
+html.light .gfb b.no{color:#b3263e}
+@media (max-width:420px){.gopts{grid-template-columns:1fr}}
