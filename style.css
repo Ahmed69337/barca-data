@@ -955,3 +955,18 @@ html.light .galc:hover{border-color:#c9c2b4}
 html.light .galn b{color:#12161f}
 html.light .galn small{color:#6b7382}
 @media (max-width:560px){.gal{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:9px}.galn{padding:8px 9px 9px}.galn b{font-size:12.5px}.galn small{font-size:9.5px}}
+
+/* ===== breaking news bar ===== */
+.gback::before{content:none}
+.brk{background:linear-gradient(90deg,#A50044,#6d002e);color:#fff;font-size:13px;border-bottom:1px solid rgba(0,0,0,.2)}
+.brkw{display:flex;align-items:center;gap:12px;height:38px;overflow:hidden}
+.brkt{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:12px;letter-spacing:.04em;background:rgba(0,0,0,.22);border-radius:999px;padding:3px 11px;flex:none}
+.brkt i{width:6px;height:6px;border-radius:50%;background:#ffd166;animation:brkp 1.6s ease-in-out infinite}
+@keyframes brkp{0%,100%{opacity:1}50%{opacity:.25}}
+.brkl{flex:1;min-width:0;position:relative;height:38px}
+.brkl a{position:absolute;inset:0;display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.brkl a.off{display:none}
+.brkl a:hover{text-decoration:underline}
+.brks{font-size:11px;font-weight:400;color:#f0c9d6;flex:none}
+html.light .brk{background:linear-gradient(90deg,#8f0b3c,#a50044)}
+@media (max-width:560px){.brk{font-size:12.5px}.brkw{height:36px;gap:9px}.brkl,.brkl a{height:36px}.brks{display:none}}

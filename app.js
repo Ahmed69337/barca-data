@@ -292,7 +292,7 @@ function initScorers(){var ch=document.getElementById('scchips'),tb=document.get
 pages['/scorers']=scorersPage;
 /* ===== SEO: per-page meta and structured data ===== */
 var BASE='https://barcatoday.github.io/barca-data/',SITE='برشلونة اليوم',FBURL='https://www.facebook.com/profile.php?id=100090815015369';
-var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/videos':'فيديوهات','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
+var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
 function absImg(x){if(!x)return BASE+'og.png';if(/^https?:/.test(x))return x;return BASE+String(x).replace(/^\.?\//,'')}
 function setAttr(sel,attr,val){var el=document.querySelector(sel);if(el&&val!=null)el.setAttribute(attr,val)}
 function ldSet(o){var el=document.getElementById('ldx');if(!el){el=document.createElement('script');el.id='ldx';el.type='application/ld+json';document.head.appendChild(el)}el.textContent=JSON.stringify(o)}
@@ -319,6 +319,10 @@ function seo(){if(LANG!=='ar')return;
    graph.push({"@type":"SportsEvent","name":f.home+' ضد '+f.away,"startDate":fISO(f),"eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":f.venue||''},"competitor":[{"@type":"SportsTeam","name":f.home},{"@type":"SportsTeam","name":f.away}],"organizer":orgLD(),"url":canon});
    graph.push(crumbLD([[SITE,''],['المباريات','/fixtures']]))}}
  else if(r==='/scorers'){title='هدافو الفريق وترتيب اللاعبين | '+SITE;desc='ترتيب لاعبي برشلونة بالأهداف والصناعة والمشاركات والدقائق هذا الموسم، من إحصائيات ESPN.';canon=BASE+'#/scorers';graph.push(crumbLD([[SITE,''],['الهدافون','/scorers']]))}
+ else if(r.indexOf('/gallery')===0){var gm=r.match(/^\/gallery\/(\d+)$/),MM=gm?((D.results||[]).filter(function(x){return String(x.id)===gm[1]})[0]||(D.fixtures||[]).filter(function(x){return String(x.id)===gm[1]})[0]):null;
+  title=(MM?('صور لاعبي '+MM.home+' ضد '+MM.away):'صور اللاعبين')+' | '+SITE;
+  desc=MM?('صور لاعبي '+MM.home+' ضد '+MM.away+' المتاحة بترخيص حر، ومع كل صورة اسم المصوّر والترخيص.'):'صور لاعبي برشلونة ومدربيه المتاحة على الموقع بترخيص حر من ويكيميديا كومنز، ومع كل صورة اسم المصوّر والترخيص.';
+  canon=BASE+'#'+r;graph.push(crumbLD([[SITE,''],['صور اللاعبين','/gallery']]))}
  else if(r==='/table'){title='ترتيب الدوري الإسباني | '+SITE;desc='جدول ترتيب الدوري الإسباني محدَّثًا، من ESPN.';canon=BASE+'#/table';graph.push(crumbLD([[SITE,''],['الترتيب','/table']]))}
  if(!title){var nm=PT[r]||PT['/'];title=(r==='/'?SITE+' | أخبار ومباريات ونتائج وقصص نادي برشلونة بالعربية':nm+' | '+SITE);desc='أخبار برشلونة أولًا بأول، مواعيد المباريات بتوقيت مكة، النتائج والتفاصيل، وقصص اللاعبين. موقع مشجعين غير رسمي.';canon=BASE+(r==='/'?'':'#'+r);if(r!=='/')graph.push(crumbLD([[SITE,''],[nm,r]]))}
  if(!img)img=BASE+'og.png';
@@ -390,6 +394,19 @@ function initQuiz(){var q=document.getElementById('zq');if(!q)return;var op=docu
  function finish(){var b=gSetBest('qq_best',score);q.innerHTML='<span class="gprog">انتهى الاختبار</span><b>نتيجتك: '+score+' من '+bank.length+'</b>';op.innerHTML='';fb.textContent=score===bank.length?'كامل العلامة.':'الأرقام في الصفحات تتحدث كل فترة، جرّب بعد التحديث.';bs.textContent='أفضل نتيجة لك: '+b+' من '+QQN;nx.textContent='العب مجددًا';nx.onclick=function(){bank=quizBank();i=0;score=0;nx.onclick=next;next()}}
  function next(){if(i>=bank.length){finish();return}paint()}
  nx.onclick=next;next()}
+/* ===== breaking news bar ===== */
+function brkItems(){var n=(D.news||[]).slice().sort(function(x,y){var ax=Date.parse(x.at)||0,ay=Date.parse(y.at)||0;return ay-ax||(y.id||0)-(x.id||0)});
+ var cut=Date.now()-8*36e5,out=n.filter(function(x){var t=Date.parse(x.at);return !isNaN(t)&&t>=cut});
+ if(out.length<1)out=n.slice(0,2);return out.slice(0,3)}
+function brkBar(){var L=brkItems();if(!L.length)return '';
+ return '<div class="brk" id="brk"><div class="wrap brkw"><span class="brkt"><i></i>عاجل</span><div class="brkl" id="brkl">'+L.map(function(n,i){return '<a href="#/article/'+n.id+'"'+(i?' class="off"':'')+'>'+e(n.title)+'<span class="brks">'+e(n.source)+'</span></a>'}).join('')+'</div></div></div>'}
+var BRKT=null;
+function initBrk(){var box=document.getElementById('brkl');if(!box)return;if(BRKT){clearInterval(BRKT);BRKT=null}
+ var L=box.querySelectorAll('a');if(L.length<2)return;
+ function show(k){for(var j=0;j<L.length;j++){L[j].className=(j===k?'':'off')}}
+ if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var paused=false;box.onmouseenter=function(){paused=true};box.onmouseleave=function(){paused=false};
+ var i=0;BRKT=setInterval(function(){if(paused||!document.body.contains(box)){if(!document.body.contains(box)){clearInterval(BRKT);BRKT=null}return}i=(i+1)%L.length;show(i)},6000)}
 pages['/table']=tablePageLive;pages['/squad']=squadPage;
 /* ===== player photo gallery (licensed only) ===== */
 function gNorm(s){return String(s||'').replace(/[إأآا]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\u064B-\u0652\u0640]/g,'').replace(/\s+/g,' ').trim()}
@@ -399,7 +416,7 @@ function galCard(p){return '<a class="galc" href="'+e(p.page||'#')+'" target="_b
 function galleryPage(id){var all=galPhotos(),sub='',list=all,back='';
  if(id){var M=(D.results||[]).filter(function(x){return String(x.id)===String(id)})[0]||(D.fixtures||[]).filter(function(x){return String(x.id)===String(id)})[0];
   var L=(D.lineups||[])[0];
-  back='<a class="back" href="#/gallery">‹ كل الصور</a>';
+  back='<a class="back gback" href="#/gallery">‹ كل الصور</a>';
   if(M&&L){var xi=[].concat(L.homeXI||[],L.awayXI||[],L.homeSubs||[],L.awaySubs||[]);
    list=all.filter(function(p){for(var i=0;i<xi.length;i++){if(gMatch(xi[i],p.who))return true}return false});
    sub='صور لاعبي '+e(M.home)+' ضد '+e(M.away)+' المتاحة بترخيص حر. هذه صور اللاعبين لا صور من أرض المباراة.'}
@@ -409,7 +426,7 @@ function galleryPage(id){var all=galPhotos(),sub='',list=all,back='';
  +'<p class="sm" style="margin-top:16px">المزيد من الصور الحرة على <a class="src" href="https://commons.wikimedia.org/wiki/Category:FC_Barcelona" target="_blank" rel="noopener">تصنيف نادي برشلونة في ويكيميديا كومنز</a>.</p>'}
 pages['/gallery']=function(){return galleryPage()};pages['/table']=tablePageLive;pages['/squad']=squadPage;
 var tabs=[['/','الرئيسية','⌂'],['/news','الأخبار','▤'],['/fixtures','المباريات','◷'],['/results','النتائج','✓'],['/videos','فيديوهات','▷'],['/stories','قصص','★'],['/analysis','التحليل','✎'],['/games','ألعاب','▶']];
-function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}if(LANG!=='ar')trTree(document.getElementById('app'))}
+function render(){var same=RK===(location.hash||'#/');RK=location.hash||'#/';document.documentElement.classList.toggle('ra',same);var o=D;if(LANG!=='ar')D=loc(o);try{render0()}finally{D=o}setTimeout(initBrk,0);if(LANG!=='ar')trTree(document.getElementById('app'))}
 function ST(){return window.STATS||{standings:[],squad:[],updated:'',season:'',sources:{}}}
 function stDate(){var s=ST();if(!s.updated)return '';try{return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,numberingSystem:'latn',calendar:'gregory'}).format(new Date(s.updated))+' بتوقيت مكة'}catch(x){return ''}}
 function num(v){return (v===null||v===undefined||isNaN(v))?'—':Math.round(v)}
@@ -453,7 +470,7 @@ var I3='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="curr
 var I4='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
 var I5='<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>';
 function BNAV(){var B=[['/','الرئيسية',I1],['/news','الأخبار',I2],['/fixtures','المباريات',I3],['/results','النتائج',I4]];return '<nav class="bnav" aria-label="تنقل"><div class="bnw">'+B.map(function(b){return '<a href="#'+b[0]+'"'+(tabR===b[0]?' class="on"':'')+'>'+b[2]+'<span>'+b[1]+'</span></a>'}).join('')+'<button class="bnm" id="mb2" type="button">'+I5+'<span>المزيد</span></button></div></nav>'}
-var HEAD='<header class="sh"><div class="strip"><div class="wrap stri"><span class="dl">'+e(DL)+'</span><span class="sep"></span><span class="up"><i class="live"></i>'+e('آخر تحديث: '+stamp())+'</span></div></div><div class="wrap mh"><a class="brand" href="#/"><span class="mk"></span><span class="bt"><b>برشلونة اليوم</b><small>'+e('أخبار ومباريات ونتائج برشلونة')+'</small></span></a><div class="ha"><button id="thb" class="ib thb" aria-label="الوضع الليلي أو النهاري" title="الوضع الليلي أو النهاري">◐</button><a id="sbt" class="ib" href="#/search" aria-label="بحث">'+ICS+'</a><button id="lg" class="ib lgb" aria-label="Language" aria-haspopup="true" data-nt>'+LANGS[LANG].c+'</button><button id="mb" class="ib" aria-label="القائمة">'+ICM+'</button></div></div><nav class="tabs" aria-label="أقسام"><div class="wrap">'+TABS()+'</div></nav></header>';
+var HEAD='<header class="sh"><div class="strip"><div class="wrap stri"><span class="dl">'+e(DL)+'</span><span class="sep"></span><span class="up"><i class="live"></i>'+e('آخر تحديث: '+stamp())+'</span></div></div><div class="wrap mh"><a class="brand" href="#/"><span class="mk"></span><span class="bt"><b>برشلونة اليوم</b><small>'+e('أخبار ومباريات ونتائج برشلونة')+'</small></span></a><div class="ha"><button id="thb" class="ib thb" aria-label="الوضع الليلي أو النهاري" title="الوضع الليلي أو النهاري">◐</button><a id="sbt" class="ib" href="#/search" aria-label="بحث">'+ICS+'</a><button id="lg" class="ib lgb" aria-label="Language" aria-haspopup="true" data-nt>'+LANGS[LANG].c+'</button><button id="mb" class="ib" aria-label="القائمة">'+ICM+'</button></div></div><nav class="tabs" aria-label="أقسام"><div class="wrap">'+TABS()+'</div></nav></header>'+brkBar();
 var FTR='<footer class="ft"><div class="wrap"><div class="ftg"><div class="ftc ftb-brand"><b>برشلونة اليوم</b><p>تطبيق مشجعين غير رسمي وغير تابع للنادي، دون شعارات. المواعيد والنتائج من موقع النادي الرسمي، والأخبار ملخصات بصياغتنا مع رابط المصدر. جميع الصور من ويكيميديا كومنز بتراخيص حرة، والمصوّر مذكور أسفل كل صورة.</p></div><div class="ftc"><b>الأقسام</b><a href="#/news">الأخبار</a><a href="#/fixtures">المباريات</a><a href="#/results">النتائج</a><a href="#/stories">قصص</a><a href="#/analysis">التحليل</a><a href="#/games">ألعاب</a></div><div class="ftc"><b>الموقع</b><a href="#/about">عن الموقع</a><a href="#/contact">تواصل معنا</a><a href="#/privacy">الخصوصية</a><a href="#/disclaimer">إخلاء مسؤولية</a><a class="fblink" href="https://www.facebook.com/profile.php?id=100090815015369" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></div></div><div class="ftsrc"><b>مصادر الأخبار</b><p class="srcs">'+Array.from(new Set(D.news.map(function(n){return n.source}))).map(e).join(' · ')+'</p></div><div class="ftbot"><span>'+e('آخر تحديث: '+stamp())+'</span><span>© '+new Date().getFullYear()+' برشلونة اليوم</span></div></div></footer>';
 setTimeout(function(){initShare();initTheme()},0);app.innerHTML=HEAD+'<main class="wrap"><div class="ftsc"><div class="fts'+(FT?' ok':'')+'" id="fts" role="button" tabindex="0" aria-label="تحديث">'+ftxt()+'</div></div>'+(gl?galleryPage(gl[1]):pl?playerPage(pl[1]):lm?lineupPage(lm[1]):am?articlePage(am[1]):sm?storyPage(sm[1]):mm?matchPage(mm[1]):pages[r]())+'</main>'+FTR+drawerHTML()+BNAV();setTimeout(function(){seo();initAds()},0);
 var tr=document.getElementById('track');if(tr){var ds=document.querySelectorAll('#dots i'),idx=0,paused=false,n=ds.length;function go(k){idx=(k+n)%n;tr.dataset.idx=idx;var w=tr.clientWidth,rtl=getComputedStyle(tr).direction==='rtl',x=(rtl?-1:1)*idx*w;tr.style.scrollSnapType='none';try{tr.scrollTo({left:x,behavior:/nosmooth/.test(location.search)?'auto':'smooth'})}catch(er){tr.scrollLeft=x}setTimeout(function(){if(Math.abs(tr.scrollLeft-x)>2)tr.scrollLeft=x;tr.style.scrollSnapType=''},650)}
