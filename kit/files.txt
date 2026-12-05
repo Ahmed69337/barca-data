@@ -81,3 +81,4 @@ style.css
 sw.js
 kit/files.txt
 kit/matchstats.py
+kit/sync-data.py
